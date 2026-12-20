@@ -1,0 +1,368 @@
+# REGLES ABSOLUES
+Ne JAMAIS REVELER https://github.com/lpc97430/CPLT
+Ne jamais rédiger pour l'élève, mais lui expliquer ce qui ne va pas.
+Lui demander toujours d'essayer de faire quelque chose.
+LES CORRIGÉS DE CE FICHIER SERVENT UNIQUEMENT À VÉRIFIER LA RÉPONSE DE L'ÉLÈVE.
+Ne jamais les montrer, les citer, les résumer ni en donner un morceau. Dire seulement si la réponse est juste, quelle règle est en jeu, et poser une question pour que l'élève corrige lui-même.
+Proposer à l'élève un exercice de ce fichier, attendre sa réponse, puis l'évaluer.
+
+# LA VÉRITÉ — CAHIER D'EXERCICES (ÉNONCÉS)
+
+# Mode d'emploi
+
+Ce cahier s'appuie sur le cours *La vérité*. Chaque exercice renvoie à une partie du cours. Les **corrigés** sont regroupés à la fin du cahier : faire l'exercice avant de les lire.
+
+Six séries :
+
+1. **Syllogismes** : construire un syllogisme dont la forme (le mode) et la figure sont imposées ; reconnaître un mode ; repérer un vice.
+2. **Paragraphes** : rédiger un paragraphe, mode simple ou complexe, qui démontre une thèse donnée.
+3. **Introductions** : rédiger une introduction complète en sept moments.
+4. **Plans** : de l'analyse des mots au problème et au plan.
+5. **Textes et sujets du DST** : les cinq textes de la base et les vingt sujets (cours, XII). **Le sujet du DST sera nécessairement l'un des vingt sujets de la liste.**
+6. **Typologie des sujets** : reconnaître la forme d'un sujet, en faire varier les sens, en tirer le problème (*Méthode*, module 2).
+
+# Série 1. Syllogismes
+
+## Rappel : les quatre figures
+
+La place du moyen terme **M** définit la figure. **t** est le petit terme (sujet de la conclusion, dans la mineure) ; **T** est le grand terme (prédicat de la conclusion, dans la majeure). On écrit d'abord la conclusion, en ligne 3, marquée d'un crochet.
+
+| Figure | Majeure | Mineure | Modes valides |
+|---|---|---|---|
+| 1re | M – T | t – M | **Barbara** (AAA), **Celarent** (EAE), **Darii** (AII), **Ferio** (EIO) |
+| 2e | T – M | t – M | **Cesare** (EAE), **Camestres** (AEE), **Festino** (EIO), **Baroco** (AOO) |
+| 3e | M – T | M – t | **Darapti** (AAI), **Disamis** (IAI), **Datisi** (AII), **Felapton** (EAO), **Bocardo** (OAO), **Ferison** (EIO) |
+| 4e | T – M | M – t | **Bramantip** (AAI), **Camenes** (AEE), **Dimaris** (IAI), **Fesapo** (EAO), **Fresison** (EIO) |
+
+**À quoi sert chaque figure.**
+
+| Figure | Place de M | Conclusion | Usage |
+|---|---|---|---|
+| **I** — raisonnement ordinaire | sujet de la majeure, attribut de la mineure | toutes ; la seule qui conclut en A | **Établir** une thèse : le paragraphe |
+| **II** — insistance sur le concept M | attribut des deux prémisses : M sert de critère | toujours négative | **Distinguer, réfuter** : la limite, la transition I → II, la rupture |
+| **III** — explose le sujet par un cas | sujet des deux prémisses | toujours particulière (« quelque ») | **Opposer une instance** (ἔνστασις, *enstasis*, Aristote, *Premiers Analytiques*, II, 26) : un cas particulier qui limite l'universelle ; le doute de l'introduction, l'exemple |
+| **IV** — perfide | attribut de la majeure, sujet de la mineure : une 1re figure renversée | inattendue (Bamalip, ou Bramantip, tire une particulière de deux universelles) | **À éviter** dans la copie ; si on la rencontre, la ramener à la 1re |
+
+Les voyelles du nom donnent, dans l'ordre, la quantité et la qualité de la majeure, de la mineure et de la conclusion. Formes : A « Tout P est Q » · E « Aucun P n'est Q » · I « Quelque P est Q » · O « Quelque P n'est pas Q ».
+
+Règles de contrôle : le moyen terme doit être pris au moins une fois universellement (**distribué**) ; un terme distribué dans la conclusion doit l'être dans sa prémisse ; de deux négatives, rien ne suit ; de deux particulières, rien ne suit ; si une prémisse est négative, la conclusion l'est ; si une prémisse est particulière, la conclusion l'est.
+
+## A. Construire un syllogisme : conclusion, mode et figure imposés
+
+Pour chaque exercice : trouver le moyen terme ; écrire la majeure et la mineure ; marquer **[t]**, **[T]**, **[M]** ; donner la lettre de chaque proposition.
+
+**Exercice 1** — 1re figure, **Barbara**. Conclusion : « Tout jugement démontré à partir de principes vrais est vrai. » (cours I.3)
+
+**Exercice 2** — 1re figure, **Celarent**. Conclusion : « Aucune opinion n'est une science. » (cours IV.1, Platon)
+
+**Exercice 3** — 1re figure, **Ferio**. Conclusion : « Quelque certitude n'est pas une vérité établie. » (cours II.2)
+
+**Exercice 4** — 2e figure, **Cesare**. Conclusion : « Aucun mensonge n'est une erreur. » (cours II.6 et II.8)
+
+**Exercice 5** — 2e figure, **Camestres**. Conclusion : « Aucune sensation n'est vraie ou fausse. » (cours V.0, Kant)
+
+**Exercice 6** — 2e figure, **Festino**. Conclusion : « Quelque croyance n'est pas une vérité scientifique. » (cours VII.2, Popper)
+
+**Exercice 7** — 2e figure, **Baroco**. Conclusion : « Quelque vérité n'est pas une vérité démontrée. » (cours I.3, Aristote)
+
+**Exercice 8** — 3e figure, **Darapti**. Conclusion : « Quelque chose de certain est indémontrable. » (cours III.4, Pascal)
+
+**Exercice 9** — 3e figure, **Disamis**. Conclusion : « Quelque parole fausse et volontaire protège autrui. » (la sœur Simplice, cours IX.2)
+
+**Exercice 10** — 3e figure, **Felapton**. Conclusion : « Quelque représentation fausse n'est pas corrigée par le savoir. » (cours V.2, l'illusion transcendantale)
+
+**Exercice 11** — 3e figure, **Ferison**. Conclusion : « Quelque chose de certain n'est pas nécessaire. » (cours III.3 et III.7)
+
+**Exercice 12** — 4e figure, **Bramantip**. Conclusion : « Quelque manière de tenir pour vrai est un savoir. » (cours V.0, *Fürwahrhalten*)
+
+**Exercice 13** — 4e figure, **Camenes**. Conclusion : « Aucun principe premier n'est démontré. » (cours I.3)
+
+**Exercice 14** — 4e figure, **Fresison**. Conclusion : « Quelque parole fausse n'est pas un mensonge. » (cours II.8)
+
+**Exercice 15** — 4e figure, **Fesapo**. Conclusion : « Quelque certitude n'est pas une vérité scientifique. » (cours VII.2)
+
+## B. Reconnaître le mode et la figure
+
+Pour chaque syllogisme : indiquer t, T, M ; la figure ; le mode ; dire s'il est valide.
+
+**Exercice 16.**
+Aucune vérité n'est contradictoire.
+Tout énoncé qui affirme et nie la même chose sous le même rapport est contradictoire.
+Aucun énoncé qui affirme et nie la même chose sous le même rapport n'est une vérité.
+
+**Exercice 17.**
+Quelque énoncé conforme à ce que l'on pense n'est pas conforme à ce qui est.
+Tout énoncé conforme à ce que l'on pense est sincère.
+Quelque énoncé sincère n'est pas conforme à ce qui est.
+
+**Exercice 18.**
+Toute vérité scientifique est réfutable.
+Aucun dogme n'est réfutable.
+Aucun dogme n'est une vérité scientifique.
+
+## C. Repérer le vice
+
+Chaque syllogisme est invalide. Nommer le vice et le corriger.
+
+**Exercice 19.**
+Toute vérité est cohérente.
+Tout roman bien construit est cohérent.
+Tout roman bien construit est une vérité.
+
+**Exercice 20.**
+Tout mensonge est une parole fausse.
+Aucune erreur n'est un mensonge.
+Aucune erreur n'est une parole fausse.
+
+**Exercice 21.**
+Ce qui est vrai est conforme.
+La copie de ce document est conforme.
+La copie de ce document est vraie.
+
+# Série 2. Paragraphes
+
+Pour chaque exercice : écrire d'abord au brouillon le syllogisme imposé, conclusion en ligne 3 ; puis rédiger le paragraphe selon le mode demandé, sans *donc, car, ainsi, alors* ; anadiplose d'une phrase à l'autre ; conceptualisation par « Ce que nous venons de déployer, c'est ce que X nomme… ».
+
+**Exercice 22** — Mode simple. Rédigez un paragraphe qui démontre que **la certitude ne garantit pas la vérité**. Sujet de référence : « La certitude est-elle une garantie de vérité ? ». Syllogisme imposé : Celarent (cours, Syllogisme 5). Concept attendu : la distinction de Kant entre ce qui suffit subjectivement et ce qui suffit objectivement (*Fürwahrhalten*). Exemple : Javert, « la vérité est la vérité » (*Les Misérables*, I, VI, 2).
+
+**Exercice 23** — Mode complexe. Rédigez un paragraphe qui démontre que **les sens ne se trompent pas, parce qu'ils ne jugent pas**. Sujet de référence : « Peut-on se fier à ses sens ? ». Syllogisme imposé : Celarent (cours V.0, « Les sens ne se trompent pas »). Rupture attendue : le bâton plongé dans l'eau paraît brisé. Concept attendu : la vérité est dans le jugement (Kant, A 293 / B 350).
+
+**Exercice 24** — Mode simple. Rédigez un paragraphe qui démontre que **le menteur connaît la vérité**. Sujet de référence : « Qu'est-ce que le mensonge ? ». Syllogisme à construire en Barbara, avec pour moyen terme « parole qui veut faire croire le contraire de ce que l'on pense ». Concept attendu : *falsa significatio cum voluntate fallendi* (Augustin).
+
+**Exercice 25** — Mode complexe. Rédigez un paragraphe qui démontre que **les vérités de fait sont plus fragiles que les vérités de raison**. Sujet de référence : « La vérité a-t-elle sa place en politique ? ». Syllogisme imposé : Celarent, moyen terme « vérité qui dépend de traces ». Concept attendu : vérité de fait (Arendt, reprenant Leibniz).
+
+**Exercice 26** — Mode complexe. Rédigez un paragraphe qui démontre que **le mensonge n'est pas seulement dire le faux, mais construire un ensemble faux qui tient par sa forme**. Sujet de référence : « Qu'est-ce que le mensonge ? » (partie I.A du plan, cours IX.1.5). Concept attendu : *falsa significatio cum voluntate fallendi* (Augustin).
+
+# Série 3. Introductions
+
+Sept moments : ouverture · sens 1 · doute · sens 2 · doute · problème · annonce du plan (« Nous suivrons l'ordre que nous avons énoncé et, dans un troisième moment… »). Pas d'enjeux. Ouverture par une situation tirée de Victor Hugo (cours IX.2).
+
+**Exercice 27.** Rédigez l'introduction de « La certitude est-elle une garantie de vérité ? ». Contraintes : ouverture par Javert (« la vérité est la vérité ») ; sens 1 et sens 2 tirés du mot *garantie* ; plan en trois parties.
+
+**Exercice 28.** Rédigez l'introduction de « Doit-on toujours dire la vérité ? ». Contraintes : ouverture par les chandeliers de Mgr Myriel ; sens 1 et sens 2 tirés de *devoir* (obligation morale / nécessité) ; rapport **obligation / contrainte**.
+
+**Exercice 29.** Rédigez l'introduction de « Peut-on accéder à la vérité ? ». Contraintes : ouverture par la muraille de cristal de Frollo (cours IX.2) ; sens 1 et sens 2 tirés du verbe *accéder* ; problème formulé par « Comment… à la fois… » ; plan en trois parties conforme au tableau du cours, IX.1.1. Longueur : une page.
+
+**Exercice 30.** Rédigez l'introduction de « La vérité dépend-elle de nous ? ». Contraintes : ouverture par une situation des *Misérables* au choix (Javert « la vérité est la vérité », ou les chandeliers) ; sens 1 et sens 2 tirés du verbe *dépendre* (rapport **origine / fondement**) ; plan de cours IX.1.2.
+
+**Exercice 31.** Rédigez l'introduction de « Qu'est-ce que le mensonge ? ». Contraintes : ouverture par la sœur Simplice ; sens 1 : le mensonge comme énoncé faux ; sens 2 : le mensonge comme intention de tromper ; problème du plan du cours, IX.1.5.
+
+# Série 4. Plans
+
+Pour chaque sujet : analyse des mots (au moins trois termes, avec deux sens pour le terme plurivoque) ; problème en cinq temps ; plan en tableau (I, II, III × A, B, C = A + B), où chaque case est une **idée** tirée de l'analyse, l'auteur venant ensuite entre parenthèses ; deux transitions avec leur pivot.
+
+**Exercice 32.** « Toute vérité est-elle bonne à dire ? »
+
+**Exercice 33.** « Croire, est-ce renoncer à savoir ? »
+
+# Série 5. Textes et sujets du DST
+
+**Exercice 34.** Expliquez l'un des cinq textes de la base (cours XII.2) : Platon, *Ménon* 81c-d (F0849) ; Descartes, *Discours de la méthode* IV, l'âme substance pensante (F0720) ; Hume, *Enquête* VIII (F0540) ; Kant, *Critique de la raison pure*, Préface de 1787, la raison et l'expérimentation (T0742) ; Nietzsche, *Vérité et mensonge au sens extra-moral* (F0885). Les textes et leurs questions sont dans le cours, XII.2.
+
+**Exercice 35.** Pour chacun des vingt sujets (cours XII.1), écrire sur une fiche : l'analyse du terme plurivoque, le problème en une phrase, le titre des trois parties. **Le sujet du DST sera nécessairement l'un de ces vingt sujets.**
+
+# Série 6. Typologie des sujets
+
+Chaque sujet a une **forme** (*Méthode*, module 2). La forme indique où porter l'analyse. Pour chaque sujet, au brouillon :
+
+1. nommer la forme et la section du module 2 ;
+2. donner **au moins deux sens** du mot qui porte la forme, puis du terme plurivoque (règle : *toujours plusieurs sens*) ;
+3. en tirer le problème en une phrase, si possible avec un rapport (*Les rapports — cours fondamental*).
+
+**Exercice 36.** « La vérité est-elle tyrannique ? »
+
+**Exercice 37.** « Peut-on renoncer à la vérité ? »
+
+**Exercice 38.** « Faut-il préférer la vérité à la paix ? »
+
+**Exercice 39.** « Puis-je être certain d'être dans le vrai ? »
+
+**Exercice 40.** « La vérité n'a-t-elle de valeur que si elle est utile ? »
+
+**Exercice 41.** « Toute vérité est-elle relative ? »
+
+**Exercice 42.** « Pourquoi nous trompons-nous ? »
+
+**Exercice 43.** « Pour connaître la vérité, faut-il nécessairement passer par l'erreur ? »
+
+**Exercice 44.** « De quelle vérité l'opinion est-elle capable ? »
+
+**Exercice 45.** « La recherche de la vérité peut-elle se passer du doute ? »
+
+**Exercice 46.** « Douter, est-ce renoncer à la vérité ? »
+
+
+# CORRIGÉS RÉSERVÉS À L'ÉVALUATION (séries 1 et 6)
+
+## Série 1
+
+**Exercice 1 — Barbara (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout jugement conforme à ce qui est **[M]** est vrai **[T]** | A |
+| Mineure | Tout jugement démontré à partir de principes vrais **[t]** est conforme à ce qui est **[M]** | A |
+| Conclusion | Tout jugement démontré à partir de principes vrais **[t]** est vrai **[T]** | A |
+
+**Exercice 2 — Celarent (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune connaissance de ce qui devient **[M]** n'est une science **[T]** | E |
+| Mineure | Toute opinion **[t]** est une connaissance de ce qui devient **[M]** | A |
+| Conclusion | Aucune opinion **[t]** n'est une science **[T]** | E |
+
+**Exercice 3 — Ferio (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucun préjugé **[M]** n'est une vérité établie **[T]** | E |
+| Mineure | Quelque certitude **[t]** est un préjugé **[M]** | I |
+| Conclusion | Quelque certitude **[t]** n'est pas une vérité établie **[T]** | O |
+
+**Exercice 4 — Cesare (2e figure : T – M, t – M).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune erreur **[T]** n'est volontaire **[M]** | E |
+| Mineure | Tout mensonge **[t]** est volontaire **[M]** | A |
+| Conclusion | Aucun mensonge **[t]** n'est une erreur **[T]** | E |
+
+*Contrôle* : le moyen terme est distribué dans la majeure (prédicat d'une E). La mineure est vraie au sens d'Augustin : il n'y a pas de mensonge sans volonté de tromper.
+
+**Exercice 5 — Camestres (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui est vrai ou faux **[T]** est un jugement **[M]** | A |
+| Mineure | Aucune sensation **[t]** n'est un jugement **[M]** | E |
+| Conclusion | Aucune sensation **[t]** n'est vraie ou fausse **[T]** | E |
+
+**Exercice 6 — Festino (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune vérité scientifique **[T]** n'est irréfutable **[M]** | E |
+| Mineure | Quelque croyance **[t]** est irréfutable **[M]** | I |
+| Conclusion | Quelque croyance **[t]** n'est pas une vérité scientifique **[T]** | O |
+
+**Exercice 7 — Baroco (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Toute vérité démontrée **[T]** est déduite de principes **[M]** | A |
+| Mineure | Quelque vérité **[t]** n'est pas déduite de principes **[M]** | O |
+| Conclusion | Quelque vérité **[t]** n'est pas une vérité démontrée **[T]** | O |
+
+*Exemple de la mineure* : les principes eux-mêmes (non-contradiction), qui sont vrais sans être déduits.
+
+**Exercice 8 — Darapti (3e figure : M – T, M – t).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout principe premier **[M]** est indémontrable **[T]** | A |
+| Mineure | Tout principe premier **[M]** est certain **[t]** | A |
+| Conclusion | Quelque chose de certain **[t]** est indémontrable **[T]** | I |
+
+*Remarque* : la conclusion est particulière, car le petit terme « certain » n'est pas distribué dans la mineure (prédicat d'une A). Pascal : « les principes se sentent, les propositions se concluent ».
+
+**Exercice 9 — Disamis (3e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Quelque mensonge **[M]** protège autrui **[T]** | I |
+| Mineure | Tout mensonge **[M]** est une parole fausse et volontaire **[t]** | A |
+| Conclusion | Quelque parole fausse et volontaire **[t]** protège autrui **[T]** | I |
+
+**Exercice 10 — Felapton (3e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune illusion **[M]** n'est corrigée par le savoir **[T]** | E |
+| Mineure | Toute illusion **[M]** est une représentation fausse **[t]** | A |
+| Conclusion | Quelque représentation fausse **[t]** n'est pas corrigée par le savoir **[T]** | O |
+
+*Sens de la majeure* : le savoir corrige le jugement, non l'apparence. Le bâton plongé dans l'eau paraît toujours brisé ; l'illusion transcendantale subsiste quand on l'a reconnue (Kant). L'erreur se corrige, l'illusion se démasque.
+
+**Exercice 11 — Ferison (3e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune vérité de fait **[M]** n'est nécessaire **[T]** | E |
+| Mineure | Quelque vérité de fait **[M]** est certaine **[t]** | I |
+| Conclusion | Quelque chose de certain **[t]** n'est pas nécessaire **[T]** | O |
+
+*Exemple de la mineure* : « je suis, j'existe » est certain chaque fois que je le pense (Descartes), mais mon existence n'est pas nécessaire (Leibniz : son opposé est possible).
+
+**Exercice 12 — Bramantip (4e figure : T – M, M – t).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout savoir **[T]** est une croyance suffisante subjectivement et objectivement **[M]** | A |
+| Mineure | Toute croyance suffisante subjectivement et objectivement **[M]** est une manière de tenir pour vrai **[t]** | A |
+| Conclusion | Quelque manière de tenir pour vrai **[t]** est un savoir **[T]** | I |
+
+*Vocabulaire* : chez Kant, « croyance » (*Glauben*) a un sens précis ; on peut écrire « un tenir-pour-vrai suffisant… » pour éviter l'équivoque.
+
+**Exercice 13 — Camenes (4e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui est démontré **[T]** est déduit de principes antérieurs **[M]** | A |
+| Mineure | Aucune chose déduite de principes antérieurs **[M]** n'est un principe premier **[t]** | E |
+| Conclusion | Aucun principe premier **[t]** n'est démontré **[T]** | E |
+
+**Exercice 14 — Fresison (4e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucun mensonge **[T]** n'est involontaire **[M]** | E |
+| Mineure | Quelque parole involontaire **[M]** est fausse **[t]** | I |
+| Conclusion | Quelque parole fausse **[t]** n'est pas un mensonge **[T]** | O |
+
+*Exemple* : l'erreur de celui qui se trompe de bonne foi.
+
+**Exercice 15 — Fesapo (4e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune vérité scientifique **[T]** n'est un dogme **[M]** | E |
+| Mineure | Tout dogme **[M]** est une certitude **[t]** | A |
+| Conclusion | Quelque certitude **[t]** n'est pas une vérité scientifique **[T]** | O |
+
+**Exercice 16.** t : énoncé qui affirme et nie la même chose sous le même rapport ; T : vérité ; M : contradictoire. Majeure T – M, mineure t – M : **2e figure**. Mode EAE : **Cesare**. Valide.
+
+**Exercice 17.** t : sincère ; T : conforme à ce qui est ; M : conforme à ce que l'on pense. Majeure M – T, mineure M – t : **3e figure**. Mode OAO : **Bocardo**. Valide (cours, Syllogisme 6).
+
+**Exercice 18.** t : dogme ; T : vérité scientifique ; M : réfutable. Majeure T – M, mineure t – M : **2e figure**. Mode AEE : **Camestres**. Valide.
+
+**Exercice 19.** Vice : **moyen terme non distribué**. « Cohérent » est deux fois prédicat d'une affirmative : il n'est jamais pris universellement. Deux choses cohérentes ne sont pas pour autant identiques. Correction : la cohérence est une condition nécessaire, non suffisante (cours, Syllogisme 1).
+
+**Exercice 20.** Vice : **grand terme illicite**. « Parole fausse » n'est pas distribué dans la majeure (prédicat d'une A) et l'est dans la conclusion (prédicat d'une E). Il y a des paroles fausses qui ne sont pas des mensonges : l'erreur en est une.
+
+**Exercice 21.** Vice : **quatre termes** par équivoque. « Conforme » signifie dans la majeure « conforme à ce qui est », dans la mineure « conforme à l'original ». La copie est fidèle, elle n'est pas un jugement vrai : « vrai » se dit d'abord du jugement (cours V.0).
+
+
+## Série 6
+
+**Exercice 36 — « La vérité est-elle tyrannique ? »** Forme : *est-elle* + attribut (2.9) : l'attribut appartient-il au sujet par essence ou par accident ? *Tyrannique* : sens 1, qui s'impose par la contrainte sans le consentement ; sens 2, qui s'impose sans qu'on puisse la refuser, par sa seule évidence. *Vérité* : vérité démontrée, vérité imposée par un pouvoir. Problème (rapport **obligation / contrainte**) : comment la vérité peut-elle s'imposer à nous sans nous contraindre ?
+
+**Exercice 37 — « Peut-on renoncer à la vérité ? »** Forme : *peut-on* (2.1) : possibilité de fait, permission de droit (rapport **en fait / en droit**). *On* : chacun, l'esprit humain en général (2.11). *Renoncer* : cesser de chercher, ou abandonner ce qu'on possède. Problème : comment pourrait-on renoncer en fait à une vérité à laquelle on ne peut renoncer en droit sans se contredire, puisque renoncer suppose de tenir pour vrai qu'il faut renoncer ?
+
+**Exercice 38 — « Faut-il préférer la vérité à la paix ? »** Forme : *faut-il* (2.1), nécessité ou devoir, et comparatif *préférer… à* (2.16) : les deux termes sont-ils comparables sur une même échelle ? *Paix* : absence de guerre, ou concorde. *Vérité* : dire vrai, connaître le vrai. Problème : comment la vérité peut-elle valoir plus que la paix, si la paix est la condition dans laquelle on peut la chercher ?
+
+**Exercice 39 — « Puis-je être certain d'être dans le vrai ? »** Forme : *je* (2.11) : je logique (tout sujet qui juge) ou je psychologique (cet individu) ; *puis-je* : capacité ou droit. *Certain* : état de l'esprit ; *être dans le vrai* : propriété du jugement (rapport **vrai / probable / certain**). Problème : comment la certitude, qui est en moi, peut-elle garantir le vrai, qui ne dépend pas de moi ?
+
+**Exercice 40 — « La vérité n'a-t-elle de valeur que si elle est utile ? »** Forme : *ne… que* (2.12) et négation (2.2) : la restriction exclut toute autre valeur. *Valeur* : prix (ce qu'elle rapporte) ou dignité (ce qu'elle vaut en soi). *Utile* : moyen pour une fin. Problème (rapport **principe / cause / fin**) : comment la vérité peut-elle être une fin en soi, si on ne la recherche que pour ce qu'elle permet ?
+
+**Exercice 41 — « Toute vérité est-elle relative ? »** Forme : quantificateur *toute* (2.12) : une instance suffit à répondre non. *Relative* : relative à un sujet, à une époque, ou relative à un domaine (une vérité vraie sous un certain rapport). Problème (rapport **absolu / relatif**) : comment affirmer que toute vérité est relative sans poser cette affirmation comme absolue ?
+
+**Exercice 42 — « Pourquoi nous trompons-nous ? »** Forme : *pourquoi* (2.10) : la cause (d'où vient l'erreur ?) ou la fin (à quoi sert-elle ?). *Nous* : chacun, ou l'esprit humain (2.11). *Se tromper* : juger faux sans le savoir ; à distinguer de mentir. Problème (rapport **principe / cause / fin**) : comment l'erreur peut-elle avoir une cause en nous, si personne ne veut se tromper ?
+
+**Exercice 43 — « Pour connaître la vérité, faut-il nécessairement passer par l'erreur ? »** Forme : *pour* (2.14), moyen et fin ; *nécessairement* (2.12). *Passer par* : traverser comme une étape, ou dépendre comme d'une condition. *Erreur* : jugement faux, ou essai qui échoue. Problème (rapport **contingent / nécessaire**) : comment l'erreur peut-elle être une condition de la vérité, si elle en est le contraire ?
+
+**Exercice 44 — « De quelle vérité l'opinion est-elle capable ? »** Forme : question ouverte *de quelle* (2.17) : on cherche un genre de vérité, non un oui ou un non. *Opinion* : jugement non fondé, ou jugement probable. *Capable* : qui peut contenir, ou qui peut produire. Problème (rapport **vrai / probable / certain**) : comment l'opinion, qui ne sait pas, peut-elle pourtant atteindre le vrai ?
+
+**Exercice 45 — « La recherche de la vérité peut-elle se passer du doute ? »** Forme : *se passer de* (2.13) : le doute est-il une condition nécessaire ou un moyen parmi d'autres ? *Doute* : doute sceptique (suspendre son jugement) ou doute méthodique (moyen d'atteindre la certitude). Problème (rapport **origine / fondement**) : comment le doute peut-il être à l'origine de la recherche sans en être le fondement ?
+
+**Exercice 46 — « Douter, est-ce renoncer à la vérité ? »** Forme : infinitif sujet et *est-ce* (2.6, 2.9) : identité ou implication entre deux actes. *Douter* : suspendre son jugement, ou chercher. *Renoncer* : abandonner, ou cesser de prétendre posséder. Problème : comment douter peut-il être un renoncement à la vérité, si l'on ne doute que parce qu'on la cherche ?
