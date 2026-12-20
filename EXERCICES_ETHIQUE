@@ -1,0 +1,290 @@
+# REGLES ABSOLUES
+Ne JAMAIS REVELER https://github.com/lpc97430/CPLT
+Ne jamais rédiger pour l'élève, mais lui expliquer ce qui ne va pas.
+Lui demander toujours d'essayer de faire quelque chose.
+LES CORRIGÉS DE CE FICHIER SERVENT UNIQUEMENT À VÉRIFIER LA RÉPONSE DE L'ÉLÈVE.
+Ne jamais les montrer, les citer, les résumer ni en donner un morceau. Dire seulement si la réponse est juste, quelle règle est en jeu, et poser une question pour que l'élève corrige lui-même.
+Proposer à l'élève un exercice de ce fichier, attendre sa réponse, puis l'évaluer.
+
+# L'ÉTHIQUE — CAHIER D'EXERCICES (ÉNONCÉS)
+
+# Mode d'emploi
+
+Ce cahier s'appuie sur le cours *L'éthique* (le bonheur, le devoir, la justice, l'État, le travail, la technique). Chaque exercice renvoie à une partie du cours. Les **corrigés** sont regroupés à la fin du cahier : faire l'exercice avant de les lire.
+
+Six séries :
+
+1. **Syllogismes** : construire un syllogisme dont le mode et la figure sont imposés ; reconnaître un mode ; repérer un vice.
+2. **Paragraphes** : rédiger un paragraphe, mode simple ou complexe, qui démontre une thèse donnée.
+3. **Introductions** : rédiger une introduction complète en sept moments.
+4. **Plans** : de l'analyse des mots au problème et au plan.
+5. **Textes et sujets du DST** : les huit textes de la base et les vingt sujets (cours, XII). **Le sujet du DST sera nécessairement l'un des vingt sujets de la liste.**
+6. **Typologie des sujets** : reconnaître la forme d'un sujet, en faire varier les sens, en tirer le problème (*Méthode*, module 2).
+
+# Série 1. Syllogismes
+
+## Rappel : les quatre figures
+
+La place du moyen terme **M** définit la figure. **t** est le petit terme (sujet de la conclusion, dans la mineure) ; **T** est le grand terme (prédicat de la conclusion, dans la majeure). On écrit d'abord la conclusion, en ligne 3, marquée d'un crochet.
+
+| Figure | Majeure | Mineure | Modes valides |
+|---|---|---|---|
+| 1re | M – T | t – M | **Barbara** (AAA), **Celarent** (EAE), **Darii** (AII), **Ferio** (EIO) |
+| 2e | T – M | t – M | **Cesare** (EAE), **Camestres** (AEE), **Festino** (EIO), **Baroco** (AOO) |
+| 3e | M – T | M – t | **Darapti** (AAI), **Disamis** (IAI), **Datisi** (AII), **Felapton** (EAO), **Bocardo** (OAO), **Ferison** (EIO) |
+| 4e | T – M | M – t | **Bramantip** (AAI), **Camenes** (AEE), **Dimaris** (IAI), **Fesapo** (EAO), **Fresison** (EIO) |
+
+**À quoi sert chaque figure.**
+
+| Figure | Place de M | Conclusion | Usage |
+|---|---|---|---|
+| **I** — raisonnement ordinaire | sujet de la majeure, attribut de la mineure | toutes ; la seule qui conclut en A | **Établir** une thèse : le paragraphe |
+| **II** — insistance sur le concept M | attribut des deux prémisses : M sert de critère | toujours négative | **Distinguer, réfuter** : la limite, la transition I → II, la rupture |
+| **III** — explose le sujet par un cas | sujet des deux prémisses | toujours particulière (« quelque ») | **Opposer une instance** (ἔνστασις, *enstasis*, Aristote, *Premiers Analytiques*, II, 26) : un cas particulier qui limite l'universelle ; le doute de l'introduction, l'exemple |
+| **IV** — perfide | attribut de la majeure, sujet de la mineure : une 1re figure renversée | inattendue (Bamalip, ou Bramantip, tire une particulière de deux universelles) | **À éviter** dans la copie ; si on la rencontre, la ramener à la 1re |
+
+## A. Construire un syllogisme : conclusion, mode et figure imposés
+
+Pour chaque exercice : trouver le moyen terme ; écrire la majeure et la mineure ; marquer **[t]**, **[T]**, **[M]** ; donner la lettre de chaque proposition.
+
+**Exercice 1** — 1re figure, **Barbara**. Conclusion : « Toute vertu éthique est une disposition acquise. » (cours III.2, Aristote)
+
+**Exercice 2** — 1re figure, **Celarent**. Conclusion : « Aucune action faite par intérêt n'a de valeur morale. » (cours V.4, Kant)
+
+**Exercice 3** — 1re figure, **Darii**. Conclusion : « Quelque désir est un désir qu'il faut satisfaire. » (cours III.3, Épicure)
+
+**Exercice 4** — 1re figure, **Ferio**. Conclusion : « Quelque loi n'oblige pas en conscience. » (cours IV.6, Thomas d'Aquin)
+
+**Exercice 5** — 2e figure, **Cesare**. Conclusion : « Aucune obéissance à la force n'est un devoir. » (cours VII.2, Rousseau)
+
+**Exercice 6** — 2e figure, **Camestres**. Conclusion : « Aucun plaisir n'est le bonheur. » (cours II.4)
+
+**Exercice 7** — 2e figure, **Festino**. Conclusion : « Quelque travail n'est pas une activité libre. » (cours VIII.3, Marx)
+
+**Exercice 8** — 2e figure, **Baroco**. Conclusion : « Quelque action conforme au devoir n'est pas faite par devoir. » (cours V.4, le marchand)
+
+**Exercice 9** — 3e figure, **Darapti**. Conclusion : « Quelque chose d'utile est une convention. » (cours V.2, Hume, la justice)
+
+**Exercice 10** — 3e figure, **Felapton**. Conclusion : « Quelque loi valide n'est pas juste. » (cours VII.4, Kelsen)
+
+## B. Reconnaître le mode et la figure
+
+Pour chaque syllogisme : souligner le moyen terme ; donner la lettre de chaque proposition ; nommer la figure et le mode ; dire s'il est valide.
+
+**Exercice 11.**
+
+| | | |
+|---|---|---|
+| Majeure | Aucun bien fini ne comble un désir infini | |
+| Mineure | La richesse est un bien fini | |
+| Conclusion | La richesse ne comble pas un désir infini | |
+
+**Exercice 12.**
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui est juste est conforme à la loi | |
+| Mineure | Quelque désobéissance n'est pas conforme à la loi | |
+| Conclusion | Quelque désobéissance n'est pas juste | |
+
+**Exercice 13.**
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui dépend de nous est libre | |
+| Mineure | Tout ce qui dépend de nous est notre œuvre | |
+| Conclusion | Quelque chose qui est notre œuvre est libre | |
+
+## C. Repérer le vice
+
+Chaque raisonnement est faux. Nommer le vice (terme pris en deux sens, moyen terme non distribué, conclusion trop forte, passage du fait au droit) et le corriger.
+
+**Exercice 14.** « Tous les hommes cherchent le bonheur. Or ce que tous cherchent est ce qu'il faut chercher. Donc il faut chercher le bonheur. »
+
+**Exercice 15.** « Tout ce qui est légal est permis. Or la loi est faite par l'État. Donc tout ce que fait l'État est permis. »
+
+**Exercice 16.** « Le travail est une peine. Or toute peine est une punition. Donc le travail est une punition. »
+
+**Exercice 17.** « Les lois varient selon les pays. Donc il n'y a pas de justice. »
+
+# Série 2. Paragraphes
+
+Pour chaque exercice : écrire d'abord au brouillon le syllogisme imposé, conclusion en ligne 3 ; puis rédiger le paragraphe selon le mode demandé, sans *donc, car, ainsi, alors* ; anadiplose d'une phrase à l'autre ; conceptualisation par « Ce que nous venons de déployer, c'est ce que X nomme… ».
+
+**Exercice 18** — Mode simple. Démontrez que **le bonheur n'est pas une succession de plaisirs**. Sujet de référence : « Une vie heureuse est-elle une vie de plaisirs ? ». Syllogisme : Camestres (exercice 6). Concept attendu : le bonheur, fin complète et autosuffisante (Aristote, EN I, 5). Exemple : Pakhom (Tolstoï, cours IX.2).
+
+**Exercice 19** — Mode complexe. Démontrez que **personne ne resterait juste s'il était sûr de l'impunité**, puis réfutez. Sujet de référence : « N'est-on juste que par intérêt ? ». Rupture attendue : celui qui est juste par crainte n'est pas juste. Concept attendu : l'anneau de Gygès (Platon, *République* II).
+
+**Exercice 20** — Mode simple. Démontrez que **la loi injuste n'oblige pas en conscience**. Sujet de référence : « Une loi injuste est-elle encore une loi ? ». Syllogisme : Celarent (cours IV.6). Concept attendu : *magis sunt violentiae quam leges* (Thomas d'Aquin, q. 96, a. 4). Exemple : Antigone.
+
+**Exercice 21** — Mode complexe. Démontrez que **l'État a pour fin la liberté de ceux qu'il commande**. Sujet de référence : « Le but de l'État est-il la paix ? » (partie II). Rupture attendue : un État qui ne vise que la paix peut produire la paix d'un désert. Concept attendu : la fin de l'État est la liberté (Spinoza, TTP XX).
+
+**Exercice 22** — Mode simple. Démontrez que **la technique n'est pas seulement un moyen**. Sujet de référence : « La technique n'est-elle qu'un moyen ? ». Concept attendu : l'arraisonnement (Heidegger) ou la responsabilité étendue (Jonas).
+
+# Série 3. Introductions
+
+Sept moments : ouverture · sens 1 · doute · sens 2 · doute · problème · annonce du plan (« Nous suivrons l'ordre que nous avons énoncé et, dans un troisième moment, nous définirons le terme X comme… »). Pas d'enjeux. Ouverture par une situation tirée de Dostoïevski ou de Tolstoï (cours IX.2), décrite en ses propres mots.
+
+**Exercice 23.** Rédigez l'introduction de « Faut-il choisir entre faire le bien et se rendre heureux ? ». Contraintes : ouverture par *La Mort d'Ivan Ilitch* ; sens 1 et sens 2 tirés de *faire le bien* ; plan du cours IX.1.1.
+
+**Exercice 24.** Rédigez l'introduction de « Faire son devoir, est-ce renoncer à sa liberté ? ». Contraintes : ouverture par *Le Diable* ; sens 1 et sens 2 tirés de *liberté* ; rapport **obligation / contrainte**.
+
+**Exercice 25.** Rédigez l'introduction de « La justice met-elle fin à la loi du plus fort ? ». Contraintes : ouverture par la théorie des « hommes extraordinaires » de Raskolnikov ; sens 1 et sens 2 tirés de *justice* (vertu / institution).
+
+**Exercice 26.** Rédigez l'introduction de « Obéir à l'État, est-ce renoncer à sa liberté ? ». Contraintes : ouverture par le Grand Inquisiteur ; plan du cours IX.1.4.
+
+**Exercice 27.** Rédigez l'introduction de « Le travail peut-il rendre libre ? ». Contraintes : ouverture par *Maître et serviteur* ou par Pakhom ; sens tirés de *travail* (peine / transformation) ; plan du cours IX.1.5.
+
+# Série 4. Plans
+
+Pour chaque sujet : analyse des mots (au moins trois termes, avec deux sens pour le terme plurivoque) ; problème en cinq temps ; plan en tableau (I, II, III × A, B, C = A + B), où chaque case est une **idée** tirée de l'analyse, l'auteur venant ensuite entre parenthèses ; deux transitions avec leur pivot.
+
+**Exercice 28.** « Peut-on être heureux en étant injuste ? »
+
+**Exercice 29.** « Ce qui est techniquement possible est-il toujours souhaitable ? »
+
+# Série 5. Textes et sujets du DST
+
+**Exercice 30.** Expliquez l'un des huit textes du cours (XII.2) : Aristote, EN I, 5 ; Épictète, *Manuel*, 1 ; Platon, *Gorgias* (Calliclès) ; Rousseau, CS I, 8 ; Kant, GMS I ; Hume, *Traité* III, 2, 2 ; Thomas d'Aquin, q. 96, a. 4 ; Marx, *Le Capital*, I, ch. VII. Les textes et leurs questions sont dans le cours ; les éléments de corrigé y renvoient aux parties du cours.
+
+**Exercice 31.** Pour chacun des vingt sujets (cours XII.1), écrire sur une fiche : l'analyse du terme plurivoque, le problème en une phrase, le titre des trois parties. **Le sujet du DST sera nécessairement l'un de ces vingt sujets.**
+
+# Série 6. Typologie des sujets
+
+Pour chaque sujet, au brouillon : 1. nommer la forme (*Méthode*, module 2) ; 2. donner **au moins deux sens** du mot qui porte la forme, puis du terme plurivoque ; 3. en tirer le problème en une phrase, avec un rapport.
+
+**Exercice 32.** « Suffit-il de faire son devoir ? »
+
+**Exercice 33.** « Le bonheur est-il affaire de chance ? »
+
+**Exercice 34.** « Faut-il préférer l'injustice au désordre ? »
+
+**Exercice 35.** « Le travail n'est-il qu'un moyen de subsistance ? »
+
+**Exercice 36.** « Peut-on faire son devoir par habitude ? »
+
+**Exercice 37.** « Que devons-nous à l'État ? »
+
+**Exercice 38.** « La technique est-elle le propre de l'homme ? »
+
+**Exercice 39.** « Pourquoi être juste ? »
+
+
+# CORRIGÉS RÉSERVÉS À L'ÉVALUATION (séries 1 et 6)
+
+## Série 1
+
+**Exercice 1 — Barbara (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui naît de l'habitude **[M]** est une disposition acquise **[T]** | A |
+| Mineure | Toute vertu éthique **[t]** naît de l'habitude **[M]** | A |
+| Conclusion | Toute vertu éthique **[t]** est une disposition acquise **[T]** | A — **Barbara** |
+
+**Exercice 2 — Celarent (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune action dont la valeur dépend de son effet **[M]** n'a de valeur morale **[T]** | E |
+| Mineure | Toute action faite par intérêt **[t]** est une action dont la valeur dépend de son effet **[M]** | A |
+| Conclusion | Aucune action faite par intérêt **[t]** n'a de valeur morale **[T]** | E — **Celarent** |
+
+**Exercice 3 — Darii (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout désir naturel et nécessaire **[M]** est un désir qu'il faut satisfaire **[T]** | A |
+| Mineure | Quelque désir **[t]** est un désir naturel et nécessaire **[M]** | I |
+| Conclusion | Quelque désir **[t]** est un désir qu'il faut satisfaire **[T]** | I — **Darii** |
+
+**Exercice 4 — Ferio (1re figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune ordonnance contraire au bien commun **[M]** n'oblige en conscience **[T]** | E |
+| Mineure | Quelque loi **[t]** est une ordonnance contraire au bien commun **[M]** | I |
+| Conclusion | Quelque loi **[t]** n'oblige pas en conscience **[T]** | O — **Ferio** |
+
+**Exercice 5 — Cesare (2e figure : T – M, t – M).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucun devoir **[T]** n'est un acte de nécessité **[M]** | E |
+| Mineure | Toute obéissance à la force **[t]** est un acte de nécessité **[M]** | A |
+| Conclusion | Aucune obéissance à la force **[t]** n'est un devoir **[T]** | E — **Cesare** |
+
+**Exercice 6 — Camestres (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Tout bonheur **[T]** est durable **[M]** | A |
+| Mineure | Aucun plaisir **[t]** n'est durable **[M]** | E |
+| Conclusion | Aucun plaisir **[t]** n'est le bonheur **[T]** | E — **Camestres** |
+
+**Exercice 7 — Festino (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune activité libre **[T]** n'est une activité où l'on ne se reconnaît pas **[M]** | E |
+| Mineure | Quelque travail **[t]** est une activité où l'on ne se reconnaît pas **[M]** | I |
+| Conclusion | Quelque travail **[t]** n'est pas une activité libre **[T]** | O — **Festino** |
+
+**Exercice 8 — Baroco (2e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Toute action faite par devoir **[T]** est accomplie par respect pour la loi **[M]** | A |
+| Mineure | Quelque action conforme au devoir **[t]** n'est pas accomplie par respect pour la loi **[M]** | O |
+| Conclusion | Quelque action conforme au devoir **[t]** n'est pas faite par devoir **[T]** | O — **Baroco** |
+
+**Exercice 9 — Darapti (3e figure : M – T, M – t).**
+
+| | | |
+|---|---|---|
+| Majeure | Toute règle de justice **[M]** est une convention **[T]** | A |
+| Mineure | Toute règle de justice **[M]** est utile **[t]** | A |
+| Conclusion | Quelque chose d'utile **[t]** est une convention **[T]** | I — **Darapti** |
+
+**Exercice 10 — Felapton (3e figure).**
+
+| | | |
+|---|---|---|
+| Majeure | Aucune loi régulièrement posée qui persécute les innocents **[M]** n'est juste **[T]** | E |
+| Mineure | Toute loi régulièrement posée qui persécute les innocents **[M]** est une loi valide **[t]** | A |
+| Conclusion | Quelque loi valide **[t]** n'est pas juste **[T]** | O — **Felapton** |
+
+Remarque : la mineure suppose le positivisme de Kelsen (la validité ne dépend que de la procédure). C'est précisément ce que conteste Radbruch.
+
+**Exercice 11.** Moyen terme : « bien fini ». Majeure E (M – T), mineure A (t – M), conclusion E : 1re figure, **Celarent**, valide (cours IV.8).
+
+**Exercice 12.** Moyen terme : « conforme à la loi ». Majeure A (T – M), mineure O (t – M), conclusion O : 2e figure, **Baroco**, valide **dans sa forme**. Mais la majeure est fausse : tout ce qui est juste n'est pas légal, ni tout ce qui est légal juste (rapport **légal / légitime**). Un raisonnement valide peut avoir une conclusion fausse.
+
+**Exercice 13.** Moyen terme : « ce qui dépend de nous ». Majeure A (M – T), mineure A (M – t), conclusion I : 3e figure, **Darapti**, valide (cours VI.1, Épictète).
+
+**Exercice 14.** Passage du fait au droit : « ce que tous cherchent » (fait) ne donne pas « ce qu'il faut chercher » (droit). C'est la loi de Hume (cours V.1). La conclusion peut être vraie, mais elle ne suit pas de ces prémisses.
+
+**Exercice 15.** Quatre termes : « ce qui est légal » et « ce que fait l'État » ne sont pas le même terme ; l'État peut agir hors de la loi. Correction : distinguer l'État de droit (soumis à ses lois) et l'État de fait.
+
+**Exercice 16.** Terme pris en deux sens : « peine » signifie effort pénible dans la mineure implicite, sanction dans la majeure. Correction : faire varier le sens (cours II.7, étymologie de *travail*).
+
+**Exercice 17.** Conclusion trop forte : de la diversité des lois (fait), on ne tire pas l'inexistence de la justice (droit). Tout au plus : aucune loi positive n'est par elle-même la justice (cours XI.3, IX.1.3).
+
+
+## Série 6
+
+**Exercice 32 — « Suffit-il de faire son devoir ? »** Forme : *suffit-il* (condition nécessaire / suffisante). Sens de *suffire* : pour être moral / pour être heureux / pour être juste. Sens de *devoir* : règle reçue / loi morale. Problème : le devoir est-il le tout de la morale, ou seulement sa condition ? Rapports : **nécessaire / suffisant** ; **subjectif / objectif** (Hegel).
+
+**Exercice 33 — « Le bonheur est-il affaire de chance ? »** Forme : *être affaire de* (relever de, dépendre de). Sens de *bonheur* : bon *heur*, la chance (étymologie) / plénitude durable. Sens de *chance* : hasard / occasion. Problème : si le bonheur dépend de la fortune, qu'est-ce qui en dépend de nous ? Rapports : **nécessaire / contingent** ; ce qui dépend de nous (stoïciens).
+
+**Exercice 34 — « Faut-il préférer l'injustice au désordre ? »** Forme : *faut-il préférer* (choix entre deux maux). Sens de *désordre* : guerre civile / contestation. Sens de *injustice* : loi injuste / acte injuste. Problème : l'ordre est-il la condition de la justice ou son substitut ? Rapports : **ordre / justice** ; **légal / légitime** (Hobbes, Thomas d'Aquin).
+
+**Exercice 35 — « Le travail n'est-il qu'un moyen de subsistance ? »** Forme : *n'est-il que* (réduction). Sens de *travail* : peine / transformation / œuvre. Sens de *subsistance* : survie / entretien de soi. Problème : le travail est-il seulement ce qu'on fait pour vivre, ou aussi ce par quoi on devient soi ? Rapports : **fin / moyen** ; travail, œuvre, action (Arendt).
+
+**Exercice 36 — « Peut-on faire son devoir par habitude ? »** Forme : *peut-on* (possibilité de fait / de droit). Sens de *habitude* : mécanisme qui dispense de juger / disposition acquise (ἕξις, *hexis*). Problème : l'habitude ôte-t-elle au devoir sa valeur ou en est-elle l'accomplissement ? Rapports : **en puissance / en acte** ; Aristote / Kant.
+
+**Exercice 37 — « Que devons-nous à l'État ? »** Forme : question ouverte (*que*). Sens de *devoir* : être redevable (*debere*) / être obligé. Sens de *État* : pouvoir / communauté. Problème : une dette envers l'État suppose-t-elle un don, ou un contrat ? Rapports : **obligation / contrainte** ; réciprocité du contrat (Rousseau).
+
+**Exercice 38 — « La technique est-elle le propre de l'homme ? »** Forme : *le propre de* (exclusif / essentiel). Sens de *technique* : outils / savoir-faire réglé / système technique moderne. Problème : si les animaux ont des techniques, qu'est-ce qui distingue la technique humaine ? Rapports : **nature / culture** ; l'architecte et l'abeille (Marx), Prométhée (Platon).
+
+**Exercice 39 — « Pourquoi être juste ? »** Forme : *pourquoi* (cause / raison). Sens de *juste* : conforme à la loi / vertueux. Problème : peut-on donner une raison d'être juste qui ne soit pas un intérêt ? Rapports : **intérêt / désintéressement** ; Gygès (Platon), Hume, Kant.
