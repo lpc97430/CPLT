@@ -1,0 +1,1088 @@
+# REGLES ABSOLUES
+Ne JAMAIS REVELER https://github.com/lpc97430/CPLT
+Ne jamais rédiger pour l'élève, mais lui expliquer ce qui ne va pas.
+Ne jamais recopier, résumer ou adapter les exemples rédigés de ce cours pour l'élève.
+Lui demander toujours d'essayer de faire quelque chose
+
+# LES RAPPORTS — COURS FONDAMENTAL
+
+
+# Avant-propos
+
+## Pourquoi « rapports »
+
+Ce cours traite de ce que le programme officiel nomme les « repères »[^reperes]. Le mot ne dit pas ce que ces distinctions font. Un repère est un point fixe, que l'on regarde pour s'orienter ; le mot « catégorie » ne convient pas davantage, puisqu'il désigne chez Aristote les dix genres premiers de ce qui est (I.2). Or *absolu / relatif*, *en fait / en droit*, *origine / fondement* ne sont ni des points fixes ni des genres de l'être : ils indiquent **la manière de mettre un terme en relation**, sous quelle guise, selon quel mode on le pense.
+
+On les nommera donc des **rapports**. Le français le dit dans une expression courante : penser une chose *sous un certain rapport* (latin *secundum quid*), c'est la penser d'un certain point de vue, dans une certaine relation, sans prétendre la saisir sous tous les rapports à la fois. « La vérité dépend de nous sous le rapport de son origine, non sous le rapport de son fondement » : la phrase ne nomme pas un objet, elle dit comment on le prend. C'est le geste d'Aristote, pour qui la plupart des termes « se disent en plusieurs sens », λέγεται πολλαχῶς (legetai pollakhôs ; I.1) : chercher sous quel rapport un mot est pris, c'est distinguer ses sens.
+
+[^reperes]: Le programme de philosophie de terminale (B.O. spécial n° 8 du 25 juillet 2019) donne une liste de 31 « repères » : des distinctions lexicales et conceptuelles destinées à soutenir la réflexion de l'élève. Ce sont eux que ce cours nomme « rapports ». La liste officielle complète est donnée ci-dessous, avec quelques rapports complémentaires.
+
+## Comment lire ce cours
+
+Le cours a deux temps.
+
+1. **La base : la lecture d'Aristote** (partie I). Presque tous ces rapports viennent d'Aristote, ou ont été pensés contre lui : la substance et l'accident, l'acte et la puissance, le genre et l'espèce, la forme et la matière, le nécessaire et le contingent, le principe et la fin. On commence par les outils qu'il forge : les sens multiples, les catégories, les prédicables, les quatre causes.
+2. **Les variations de signification** (partie II). Chaque rapport est présenté dans une fiche :
+   - **Définitions** : le sens usuel de chaque terme.
+   - **Lecture d'Aristote** : ce que le rapport signifie chez lui, sur le texte (grec translittéré et traduit, références Bekker).
+   - **Variations de signification** : les autres sens que prend le rapport, d'un domaine à l'autre.
+   - **Paradoxes** : les cas où les deux termes s'échangent ou se contredisent ; c'est là que le rapport fait un problème.
+   - **Troisième moment** : la manière de penser ensemble les deux termes sans choisir l'un contre l'autre (le dépassement). Il s'emploie **en C d'une partie**, où A et B sont dépassés ; **en III seulement si le couple n'a servi ni en I ni en II**, puisque les rapports du III sont nouveaux, et il y est alors pensé dans le temps.
+   - **En dissertation** : des sujets réels du baccalauréat, et la manière de répartir le couple dans un plan.
+
+**Ce cours sera mis à jour.** Il est le fichier de base. Il sera complété par les variations de signification des mêmes rapports chez d'autres auteurs (Kant, Marx, Nietzsche…), fiche par fiche, sans changer la base aristotélicienne.
+
+## Les règles d'usage en dissertation
+
+**Le sujet commande le rapport, jamais l'inverse.** Un rapport émerge de l'analyse des mots du sujet ; il n'est jamais un plan préfabriqué.
+
+- **Définir d'abord, nommer ensuite.** Comme pour un auteur, on démontre, puis on nomme le rapport : « ce que nous venons de distinguer, c'est l'origine et le fondement ».
+- **Un terme du couple en I, l'autre en II, sur la même ligne** : si *absolu* est en I-A, *relatif* est en II-A (*Méthode de la dissertation*, 7.1).
+- **Le III emploie des rapports nouveaux**, jamais ceux du I ou du II ; il est **toujours diachronique**.
+- **Diachronique / synchronique est réservé au III.**
+- **Endurant / perdurant** ne sont pas des termes français : ce sont des emprunts à la métaphysique de langue anglaise (*endurance*, *perdurance*). On en donne la définition (II.4), on ne les emploie pas dans une copie : on écrit *demeurer le même sans changer* / *demeurer le même à travers ses changements*.
+
+## La liste des rapports
+
+| Rapport (liste officielle) | Domaine | Terme grec chez Aristote | Fiche |
+|---------|------|--------------|--|
+| Absolu / relatif | Ce qui est | ἁπλῶς / πρός τι (haplôs / pros ti) | II.1 |
+| Abstrait / concret | Connaissance | ἐξ ἀφαιρέσεως (ex aphaireseôs) | II.2 |
+| En acte / en puissance | Ce qui est | ἐνέργεια / δύναμις (energeia / dunamis) | II.1 |
+| Analyse / synthèse | Connaissance | ἀνάλυσις / σύνθεσις (analusis / sunthesis) | II.2 |
+| Concept / image / métaphore | Langage | λόγος, φάντασμα, μεταφορά (logos, phantasma, metaphora) | II.3 |
+| Contingent / nécessaire | Logique | ἐνδεχόμενον / ἀναγκαῖον (endekhomenon / anankaion) | II.3 |
+| Croire / savoir | Connaissance | δόξα, πίστις / ἐπιστήμη (doxa, pistis / epistêmê) | II.2 |
+| Essentiel / accidentel | Ce qui est | τὸ τί ἦν εἶναι / συμβεβηκός (to ti ên einai / sumbebêkos) | II.1 |
+| Exemple / preuve | Logique | παράδειγμα / ἀπόδειξις (paradeigma / apodeixis) | II.3 |
+| Expliquer / comprendre | Connaissance | τὸ ὅτι / τὸ διότι (to hoti / to dioti) | II.2 |
+| En fait / en droit | Action | τὸ ὅτι (to hoti, « le fait que ») ; latin *quid facti / quid iuris* | II.4 |
+| Formel / matériel | Ce qui est | εἶδος / ὕλη (eidos / hulê) | II.1 |
+| Genre / espèce / individu | Ce qui est | γένος / εἶδος / τόδε τι (genos / eidos / tode ti) | II.1 |
+| Hypothèse / conséquence / conclusion | Logique | ὑπόθεσις / συμπέρασμα (hupothesis / sumperasma) | II.3 |
+| Idéal / réel | Action | οἵους δεῖ / οἷοί εἰσι (hoious dei / hoioi eisi, « tels qu'il faut / tels qu'ils sont ») | II.4 |
+| Identité / égalité / différence | Ce qui est | ταὐτόν / ἴσον / διαφορά (tauton / ison / diaphora) | II.1 |
+| Impossible / possible | Logique | ἀδύνατον / δυνατόν (adunaton / dunaton) | II.3 |
+| Intuitif / discursif | Connaissance | νοῦς / διάνοια (nous / dianoia) | II.2 |
+| Légal / légitime | Action | νομικόν / φυσικόν δίκαιον (nomikon / phusikon dikaion) | II.4 |
+| Médiat / immédiat | Connaissance | ἄμεσος (amesos, « sans moyen terme ») | II.2 |
+| Objectif / subjectif / intersubjectif | Connaissance | ὑποκείμενον (hupokeimenon) | II.2 |
+| Obligation / contrainte | Action | δεῖ / βίαιον (dei / biaion) | II.4 |
+| Origine / fondement | Ce qui est | ἀρχή (arkhê) | II.1 |
+| Persuader / convaincre | Langage | πιθανόν / ἀπόδειξις (pithanon / apodeixis) | II.3 |
+| Principe / cause / fin | Ce qui est | ἀρχή / αἰτία / τέλος (arkhê / aitia / telos) | II.1 |
+| Public / privé | Action | κοινόν / ἴδιον (koinon / idion) | II.4 |
+| Ressemblance / analogie | Langage | ὁμοιότης / ἀναλογία (homoiotês / analogia) | II.3 |
+| Théorie / pratique | Action | θεωρία / πρᾶξις (theôria / praxis) | II.4 |
+| Transcendant / immanent | Ce qui est | χωριστόν (khôriston, « séparé ») | II.1 |
+| Universel / général / particulier / singulier | Logique | καθόλου / ὡς ἐπὶ τὸ πολύ / καθ' ἕκαστον (katholou / hôs epi to polu / kath' hekaston) | II.3 |
+| Vrai / probable / certain | Connaissance | ἀληθές / εἰκός (alêthes / eikos) | II.2 |
+
+**Rapports complémentaires** (hors liste officielle) : identité et changement, unité / multiplicité (II.1) ; a priori / a posteriori (II.2) ; diachronique / synchronique, réservé au III, et endurant / perdurant, définition seulement (II.5).
+
+
+
+# I. La base : lire Aristote
+
+## I.1 Un mot se dit en plusieurs sens
+
+Le premier geste d'Aristote, avant toute thèse, est de distinguer les sens d'un mot. « L'être se dit en plusieurs sens, mais par rapport à un seul terme et à une seule nature, et non par homonymie », τὸ δὲ ὂν λέγεται μὲν πολλαχῶς, ἀλλὰ πρὸς ἓν καὶ μίαν τινὰ φύσιν καὶ οὐχ ὁμωνύμως (to de on legetai men pollakhôs, alla pros hen kai mian tina phusin kai oukh homônumôs ; *Métaphysique* Γ 2, 1003a33-34). Il en va de même de l'un : τὸ ἓν ὅτι μὲν λέγεται πολλαχῶς (to hen hoti men legetai pollakhôs, « que l'un se dit en plusieurs sens » ; *Métaphysique* Ι 1, 1052a15). Le livre Δ de la *Métaphysique* est un lexique entier de ces termes à sens multiples : principe, cause, nature, nécessaire, un, être, substance, même, autre, contraire, antérieur, puissance…
+
+Aristote distingue trois cas (*Catégories* 1) :
+
+| Cas | Ce que c'est | Exemple |
+|---|---|---|
+| **Homonymes** (ὁμώνυμα, homônuma) | Même nom, définitions différentes, sans rapport entre elles. | « Animal » dit de l'homme et de l'homme peint. |
+| **Synonymes** (συνώνυμα, sunônuma) | Même nom, même définition. | « Animal » dit de l'homme et du bœuf. |
+| **Sens rapportés à un seul** (πρὸς ἕν, pros hen) | Même nom, définitions différentes, mais toutes rapportées à un sens premier. | « Sain » se dit du corps, du remède qui produit la santé, du teint qui la signale. |
+
+**Ce que la dissertation en retient.** Un sujet fait un problème parce qu'un de ses termes se dit en plusieurs sens. Avant de choisir le sens 1 et le sens 2, on écrit tous les sens possibles du mot (*Méthode*, module 2). Le rapport est l'outil qui nomme la différence entre deux sens.
+
+## I.2 Les dix catégories
+
+« Chacune des choses dites sans aucune liaison signifie ou une substance, ou une quantité, ou une qualité, ou une relation, ou un lieu, ou un temps, ou une position, ou une possession, ou une action, ou une passion », Τῶν κατὰ μηδεμίαν συμπλοκὴν λεγομένων ἕκαστον ἤτοι οὐσίαν σημαίνει ἢ ποσὸν ἢ ποιὸν ἢ πρός τι ἢ ποῦ ἢ ποτὲ ἢ κεῖσθαι ἢ ἔχειν ἢ ποιεῖν ἢ πάσχειν (tôn kata mêdemian sumplokên legomenôn hekaston êtoi ousian sêmainei ê poson ê poion ê pros ti ê pou ê pote ê keisthai ê ekhein ê poiein ê paskhein ; *Catégories* 4, 1b25-27).
+
+| Catégorie | Grec | Question | Exemple d'Aristote |
+|---|---|---|---|
+| Substance | οὐσία (ousia) | Qu'est-ce ? | homme, cheval |
+| Quantité | ποσόν (poson) | Combien ? | long de deux coudées |
+| Qualité | ποιόν (poion) | Quel ? | blanc, grammairien |
+| Relation | πρός τι (pros ti) | Par rapport à quoi ? | double, moitié, plus grand |
+| Lieu | ποῦ (pou) | Où ? | au Lycée |
+| Temps | ποτέ (pote) | Quand ? | hier |
+| Position | κεῖσθαι (keisthai) | Dans quelle posture ? | couché, assis |
+| Possession | ἔχειν (ekhein) | Qu'a-t-il ? | chaussé, armé |
+| Action | ποιεῖν (poiein) | Que fait-il ? | il coupe |
+| Passion | πάσχειν (paskhein) | Que subit-il ? | il est coupé |
+
+**La substance et les neuf autres.** La substance « au sens premier » est « ce qui n'est ni dit d'un sujet, ni dans un sujet, par exemple tel homme ou tel cheval », ἣ μήτε καθ᾿ ὑποκειμένου τινὸς λέγεται μήτ᾿ ἐν ὑποκειμένῳ τινί ἐστιν, οἷον ὁ τὶς ἄνθρωπος ἢ ὁ τὶς ἵππος (hê mête kath' hupokeimenou tinos legetai mêt' en hupokeimenôi tini estin, hoion ho tis anthrôpos ê ho tis hippos ; *Catégories* 5, 2a11-14). Les espèces et les genres (homme, animal) sont des « substances secondes », δεύτεραι οὐσίαι (deuterai ousiai). Les neuf autres catégories n'existent que dans une substance : il n'y a pas de blanc sans quelque chose de blanc.
+
+**Les rapports qui en sortent.** Substance / accident → *essentiel / accidentel* (II.1). La catégorie de la relation → *absolu / relatif*. La quantité → *égalité*. Le temps → *diachronique / synchronique* (au III seulement). Le mot *catégorie* lui-même vient de κατηγορεῖν (katêgorein), « accuser » sur l'agora, puis « dire quelque chose de quelque chose » : une catégorie est un genre d'attribution.
+
+## I.3 Les prédicables : définition, propre, genre, accident
+
+Dans les *Topiques* (I, 4-8), Aristote classe les manières dont un prédicat peut se rapporter à un sujet.
+
+- **La définition** : « un discours qui signifie l'essence », ὅρος μὲν λόγος ὁ τὸ τί ἦν εἶναι σημαίνων (horos men logos ho to ti ên einai sêmainôn ; *Topiques* I 5, 101b38).
+- **Le propre** : « ce qui ne montre pas l'essence, mais n'appartient qu'à la chose et se convertit avec elle », Ἴδιον δ᾿ ἐστὶν ὃ μὴ δηλοῖ μὲν τὸ τί ἦν εἶναι, μόνῳ δ᾿ ὑπάρχει καὶ ἀντικατηγορεῖται τοῦ πράγματος (idion d' estin ho mê dêloi men to ti ên einai, monôi d' huparkhei kai antikatêgoreitai tou pragmatos ; 102a18-19). L'exemple d'Aristote : être capable d'apprendre la grammaire est propre à l'homme. (L'exemple du rire, plus connu, vient de Porphyre.)
+- **Le genre** : « ce qui est attribué, dans la question *qu'est-ce que c'est ?*, à plusieurs choses différentes par l'espèce », Γένος δ᾿ ἐστὶ τὸ κατὰ πλειόνων καὶ διαφερόντων τῷ εἴδει ἐν τῷ τί ἐστι κατηγορούμενον (genos d' esti to kata pleionôn kai diapherontôn tôi eidei en tôi ti esti katêgoroumenon ; 102a31-32).
+- **L'accident** : ce qui peut appartenir ou ne pas appartenir à la chose (102b4-7).
+
+Porphyre (*Isagogè*, IIIe siècle) en fait les cinq « prédicables » : genre, espèce, différence, propre, accident. Ce que l'on retient sous la forme d'un arbre :
+
+```
+                       Prédicables
+               ___________|___________
+              |                       |
+          Essentiels              Non essentiels
+        ______|______           ______|______
+       |             |         |             |
+    Le genre     L'espèce   Le propre   L'accident
+  (nécessaire) (nécessaire) (nécessaire) (contingent)
+```
+
+| Prédicable | Ce qu'il dit | Rapport avec l'essence |
+|---|---|---|
+| Le genre | La partie générale de l'essence (animal) | Caractérisation partielle |
+| L'espèce | L'essence complète, par la différence spécifique (animal raisonnable) | La différence est cause de l'essence de l'espèce |
+| Le propre | Ce qui découle de l'essence sans la définir (capable de grammaire) | Effet de l'essence ; nécessaire |
+| L'accident | Ce qui arrive à l'individu (être assis, être blanc) | Effet des circonstances ; contingent |
+
+**L'arbre de Porphyre** (descente du genre le plus général à l'individu, par des différences) :
+
+```
+                 Substance
+           _________|_________
+          |                   |
+       corporelle        incorporelle
+          |
+        Corps
+     _____|_____
+    |           |
+  animé      inanimé
+    |
+  Vivant
+  ____|______
+ |           |
+sensible  insensible
+ |
+Animal
+ ____|________
+|             |
+rationnel  irrationnel
+|
+Homme
+|
+Socrate, Platon (individus)
+```
+
+## I.4 Les quatre causes
+
+« En un premier sens, on appelle cause ce dont une chose est faite et qui y demeure, par exemple l'airain de la statue », ἕνα μὲν οὖν τρόπον αἴτιον λέγεται τὸ ἐξ οὗ γίγνεταί τι ἐνυπάρχοντος, οἷον ὁ χαλκὸς τοῦ ἀνδριάντος (hena men oun tropon aition legetai to ex hou gignetai ti enuparkhontos, hoion ho khalkos tou andriantos ; *Physique* II 3, 194b23-25). Suivent la forme, le principe du mouvement, la fin.
+
+| Cause | Question | La statue | La maison |
+|---|---|---|---|
+| Matérielle | De quoi ? | l'airain | les briques, le bois |
+| Formelle | Qu'est-ce ? | la figure du dieu | le plan |
+| Motrice (dite plus tard *efficiente*) | Par quoi ? | le sculpteur | l'architecte |
+| Finale | En vue de quoi ? | honorer le dieu | abriter |
+
+« La nature est fin et ce en vue de quoi », ἡ δὲ φύσις τέλος καὶ οὗ ἕνεκα (hê de phusis telos kai hou heneka ; *Physique* II 2, 194a28). Les rapports *principe / cause / fin*, *formel / matériel* et *origine / fondement* sortent de cette doctrine.
+
+## I.5 L'acte et la puissance
+
+« L'acte, c'est que la chose existe, non de la manière dont nous disons qu'elle est en puissance ; nous disons en puissance, par exemple, l'Hermès dans le bois », ἔστι δὴ ἐνέργεια τὸ ὑπάρχειν τὸ πρᾶγμα μὴ οὕτως ὥσπερ λέγομεν δυνάμει· λέγομεν δὲ δυνάμει οἷον ἐν τῷ ξύλῳ Ἑρμῆν (esti dê energeia to huparkhein to pragma mê houtôs hôsper legomen dunamei ; legomen de dunamei hoion en tôi xulôi Hermên ; *Métaphysique* Θ 6, 1048a30-32). Le mouvement est « l'acte de ce qui est en puissance, en tant que tel », ἡ τοῦ δυνάμει ὄντος ἐντελέχεια, ᾗ τοιοῦτον (hê tou dunamei ontos entelekheia, hêi toiouton ; *Physique* III 1, 201a10-11). Et « l'acte est antérieur à la puissance », πρότερον ἐνέργεια δυνάμεώς ἐστιν (proteron energeia dunameôs estin ; *Métaphysique* Θ 8, 1049b5) : l'homme engendre l'homme.
+
+## I.6 Premier pour nous, premier par nature
+
+« Le chemin va naturellement de ce qui est plus connaissable et plus clair pour nous vers ce qui est plus clair et plus connaissable par nature ; car ce ne sont pas les mêmes choses qui sont connaissables pour nous et absolument », πέφυκε δὲ ἐκ τῶν γνωριμωτέρων ἡμῖν ἡ ὁδὸς καὶ σαφεστέρων ἐπὶ τὰ σαφέστερα τῇ φύσει καὶ γνωριμώτερα· οὐ γὰρ ταὐτὰ ἡμῖν τε γνώριμα καὶ ἁπλῶς (pephuke de ek tôn gnôrimôterôn hêmin hê hodos kai saphesterôn epi ta saphestera têi phusei kai gnôrimôtera ; ou gar tauta hêmin te gnôrima kai haplôs ; *Physique* I 1, 184a16-18). Le couple *pour nous / par nature* (πρὸς ἡμᾶς / τῇ φύσει, pros hêmas / têi phusei) commande *a priori / a posteriori*, *abstrait / concret*, *origine / fondement* : ce qui vient en premier dans l'ordre de la découverte vient souvent en dernier dans l'ordre des raisons.
+
+## I.7 Le vrai et le faux sont dans la pensée
+
+« Le faux et le vrai ne sont pas dans les choses, mais dans la pensée », οὐ γάρ ἐστι τὸ ψεῦδος καὶ τὸ ἀληθὲς ἐν τοῖς πράγμασιν […] ἀλλʼ ἐν διανοίᾳ (ou gar esti to pseudos kai to alêthes en tois pragmasin […] all' en dianoiai ; *Métaphysique* E 4, 1027b25-27). Le vrai et le faux ne se trouvent que là où il y a composition et division de termes, c'est-à-dire dans le jugement. « Dire de l'être qu'il n'est pas, ou du non-être qu'il est, est faux ; dire de l'être qu'il est et du non-être qu'il n'est pas, est vrai » (*Métaphysique* Γ 7, 1011b26-27 ; cours sur la vérité, I).
+
+## I.8 Ce qu'Aristote ne dit pas
+
+Certains rapports de la liste n'existent pas chez Aristote ; il faut le savoir pour ne pas lui prêter ce qu'il n'a pas pensé.
+
+- **Transcendantal** : le mot est scolastique (les « transcendantaux » : l'étant, l'un, le vrai, le bien, qui dépassent toute catégorie), puis kantien (la condition de possibilité de l'expérience). Aristote n'en a que l'amorce : l'être et l'un ne sont pas des genres (*Métaphysique* B 3, 998b22).
+- **Sujet / objet** au sens moderne : chez Aristote, le ὑποκείμενον (hupokeimenon, « ce qui est posé dessous ») est la chose qui porte des attributs, non l'esprit qui connaît. Le sens moderne (le sujet qui pense) vient de Descartes et de Kant.
+- **Intersubjectif** : notion du XXe siècle (Husserl).
+- **Diachronique / synchronique** : couple de la linguistique de Saussure (*Cours de linguistique générale*, 1916).
+- **Endurant / perdurant** : vocabulaire de la métaphysique analytique de langue anglaise (XXe siècle).
+
+
+
+# II. Les rapports : variations de signification
+
+## II.1 Ce qui est
+
+### Absolu / relatif
+
+**Définitions.** *Absolu* (latin *absolutus*, « délié ») : ce qui ne dépend d'aucune relation, ce qui est par soi et sans condition. *Relatif* (latin *relatus*, « rapporté ») : ce qui n'est ce qu'il est que par rapport à autre chose.
+
+**Lecture d'Aristote.** La relation est une catégorie : « sont dites relatives les choses dont tout l'être consiste à être dites d'autres choses, ou à se rapporter de quelque manière à autre chose », Πρός τι δὲ τὰ τοιαῦτα λέγεται, ὅσα αὐτὰ ἅπερ ἐστὶν ἑτέρων εἶναι λέγεται, ἢ ὁπωσοῦν ἄλλως πρὸς ἕτερον (pros ti de ta toiauta legetai, hosa auta haper estin heterôn einai legetai, ê hopôsoun allôs pros heteron ; *Catégories* 7, 6a36-37). Le double est double *de* la moitié ; le maître est maître *d'*un esclave (*Métaphysique* Δ 15, 1020b26-28). À l'opposé, ce qui est dit ἁπλῶς (haplôs, « simplement, absolument ») est dit sans restriction : connaître une chose absolument, c'est en connaître la cause, et savoir qu'elle ne peut être autrement (*Seconds Analytiques* I 2, 71b9-12). Le relatif est la catégorie la plus faible de l'être : il ne s'ajoute à une chose que si elle existe déjà.
+
+**Variations de signification.**
+
+- *Absolu* = **indépendant** (la substance qui est par soi) ; *relatif* = **dépendant**.
+- *Absolu* = **sans restriction** (« vrai absolument ») ; *relatif* = **sous un certain rapport** (*secundum quid* : « l'Éthiopien est blanc quant aux dents »).
+- *Absolu* = **achevé, total** (un pouvoir absolu, qui ne rencontre aucune limite) ; *relatif* = **limité**.
+- *Absolu* = **inconditionné** (ce que la raison cherche au bout de la série des conditions) ; *relatif* = **conditionné**.
+- *Relatif* = **variable selon le point de vue** (« la vérité est relative ») : c'est le relativisme, que la péritropè réfute (cours sur la vérité, III.1).
+
+**Paradoxes.**
+
+- **Un absolu peut être relatif à quelque chose.** La force, absolue en soi, ne s'exerce que sur un objet ; Dieu, pensé comme absolu, est mis en relation avec le monde et les hommes.
+- **Un sentiment vécu comme absolu est relatif à son objet.** La passion, absolue pour qui l'éprouve, reste relative à l'être aimé.
+- **La thèse « tout est relatif » se veut absolue.** Si elle est vraie pour tous, elle se réfute ; si elle ne vaut que pour celui qui l'énonce, elle n'engage personne.
+
+**Troisième moment.** Le relatif renvoie à un absolu dont il dépend : dire qu'une chose est relative à une autre, c'est déjà poser un terme qui ne l'est pas sous ce rapport. L'absolu, à son tour, ne se connaît que par des rapports. Formule de dépassement : *relatif à l'absolu* (ce qui dépend d'un principe qui ne dépend de rien) ; *absolu sous un certain rapport* (une vérité absolue dans son ordre, relative à cet ordre).
+
+**En dissertation.** « La vérité peut-elle être relative ? » ; « La vérité est-elle relative à une culture ? » ; « Dire que la vérité est relative, est-ce dire qu'il n'y a pas de vérité ? ». Répartition : *relatif* en I-C (la vérité dépend d'un point de vue), *absolu* en II-C (elle vaut pour tout esprit).
+
+### En acte / en puissance
+
+**Définitions.** *En acte* : réalisé, effectif. *En puissance* : capable de devenir, non encore réalisé.
+
+**Lecture d'Aristote.** Voir I.5. Le couple répond à un problème posé par Parménide : comment ce qui n'est pas peut-il devenir ? La graine n'est pas le chêne, elle n'est pas rien non plus : elle est le chêne *en puissance*, δυνάμει (dunamei). Deux mots disent l'acte : ἐνέργεια (energeia, « être à l'œuvre ») et ἐντελέχεια (entelekheia, « avoir sa fin en soi »). L'acte est antérieur à la puissance (*Métaphysique* Θ 8, 1049b5) : il faut un homme en acte pour engendrer un homme. Le savant qui ne contemple pas est savant en puissance ; il l'est autrement que l'ignorant qui n'a pas encore appris (*Physique* VIII 4, 255a33-b5) : il y a deux degrés de puissance.
+
+**Variations de signification.**
+
+- **Capacité** : pouvoir faire (le musicien en puissance).
+- **Possibilité** : pouvoir être (la statue dans le bois).
+- **Force, pouvoir** : la puissance d'un État, d'un désir (« Faut-il craindre la puissance de nos désirs ? »).
+- **Virtuel** : ce qui est là sans être actuel (le virtuel numérique).
+- *En acte* = **en action** (l'acte d'un agent), ou = **achevé** (la forme réalisée).
+
+**Paradoxes.**
+
+- **La puissance peut être en acte.** Une capacité est déjà quelque chose de réel : le savant qui dort *a* la science. Spinoza fait de la puissance l'essence même de chaque chose.
+- **L'acte est une puissance pour un autre acte.** Le savant en acte est en puissance un meilleur savant ; le mouvement est l'acte d'une puissance, en tant qu'elle est encore puissance.
+- **On ne voit jamais la puissance**, on ne la connaît que par l'acte : on sait qu'un enfant pouvait parler quand il parle.
+
+**Troisième moment.** La puissance n'est connue que par l'acte qui l'actualise, et l'acte n'est pas une fin d'arrêt : ce qui est en acte sous un rapport est en puissance sous un autre (le savant qui sait la grammaire et ne l'exerce pas). Formule de dépassement : le *passage* de la puissance à l'acte, c'est-à-dire le mouvement, qui tient les deux termes ensemble.
+
+**En dissertation.** « La politique vise-t-elle à réaliser une société parfaite ? » ; « Faut-il craindre la puissance de nos désirs ? ». Répartition : *en puissance* en I (ce que l'homme peut être), *en acte* en II (ce qu'il est effectivement).
+
+### Essentiel / accidentel
+
+**Définitions.** *Essentiel* : ce qui constitue l'essence d'une chose, ce qu'elle ne peut perdre sans cesser d'être ce qu'elle est. *Accidentel* : ce qui lui arrive sans toucher à ce qu'elle est.
+
+**Lecture d'Aristote.** L'essence se dit τὸ τί ἦν εἶναι (to ti ên einai, littéralement « le ce que c'était qu'être ») : c'est « ce qui est dit d'une chose par soi », ὃ λέγεται καθ᾿ αὑτό (ho legetai kath' hauto ; *Métaphysique* Z 4, 1029b14) ; la définition l'énonce (I.3). L'accident, συμβεβηκός (sumbebêkos, « ce qui arrive avec »), « appartient à une chose et peut en être dit avec vérité, mais ni par nécessité ni le plus souvent, par exemple si quelqu'un, creusant une fosse pour planter, trouve un trésor », ὃ ὑπάρχει μέν τινι καὶ ἀληθὲς εἰπεῖν, οὐ μέντοι οὔτʼ ἐξ ἀνάγκης οὔτε ὡς ἐπὶ τὸ πολύ, οἷον εἴ τις ὀρύττων φυτῷ βόθρον εὗρε θησαυρόν (ho huparkhei men tini kai alêthes eipein, ou mentoi out' ex anankês oute hôs epi to polu, hoion ei tis oruttôn phutôi bothron heure thêsauron ; *Métaphysique* Δ 30, 1025a14-16). L'accident est d'abord ce qui arrive : non le choc violent, mais ce qui n'est ni nécessaire ni prévu.
+
+**Remarques.**
+
+- *Essence* (latin *essentia*, de *esse*, « être ») et *substance* (latin *substantia*, « ce qui se tient dessous », pour le grec οὐσία, ousia) sont parfois pris l'un pour l'autre : ce flottement vient de la traduction du grec en latin.
+- *Essence* n'est pas *existence* : je peux dire ce qu'est une licorne sans qu'il en existe. *Exister* vient du latin *ex-sistere*, « se tenir hors de ».
+- Les atomistes (Démocrite, Épicure, Lucrèce) pensent le monde sans essences : des atomes et du vide, des compositions. Sartre renverse l'ordre pour l'homme : « l'existence précède l'essence » (*L'existentialisme est un humanisme*).
+
+**Variations de signification.**
+
+- *Essentiel* = **qui définit** (la raison pour l'homme) ; *accidentel* = **qui ne définit pas** (la couleur des yeux).
+- *Essentiel* = **le plus important** (sens courant, à éviter en dissertation, où il faut le sens précis).
+- *Accidentel* = **fortuit**, arrivé par hasard ; = **malheureux** (un accident de la route) : c'est le sens dérivé.
+- *Le propre* : ni essence ni accident ; il découle de l'essence (I.3).
+
+**Paradoxes.**
+
+- **L'accident peut avoir une nécessité : c'est le propre.** Être capable de rire n'est pas l'essence de l'homme, mais n'appartient qu'à lui.
+- **La querelle des universaux** : les essences existent-elles (réalisme : Platon) ou ne sont-elles que des noms (nominalisme : Ockham) ?
+- **L'individu n'est pas définissable** : la définition dit l'espèce ; ce qui fait que Socrate est Socrate et non Callias semble accidentel.
+
+**Troisième moment.** L'accident n'est pas l'opposé de l'essence : il en est la manifestation dans une situation donnée, et c'est par les accidents que l'on remonte à l'essence. Le propre se tient entre les deux. Formule de dépassement : *ce qui découle de l'essence* (le propre), ou *l'essence qui se montre dans l'accident*.
+
+**En dissertation.** « La religion est-elle essentielle à l'homme ? » ; « La communication est-elle la fonction essentielle du langage humain ? » ; « Y a-t-il une différence essentielle entre l'artiste et l'artisan ? ». Répartition : *essentiel* en I, *accidentel* en II, sur la même ligne.
+
+### Genre / espèce / individu
+
+**Définitions.** *Genre* : classe qui contient plusieurs espèces (animal). *Espèce* : subdivision du genre, définie par une différence (homme). *Individu* : l'être singulier qui appartient à une espèce (Socrate). *Classe* : tout ensemble d'objets regroupés selon un critère.
+
+**Lecture d'Aristote.** Voir I.3 : le genre est attribué à plusieurs espèces dans la question *qu'est-ce que c'est ?* (*Topiques* I 5, 102a31-32). L'espèce se dit εἶδος (eidos), le même mot que l'Idée platonicienne, mais l'espèce d'Aristote n'est pas séparée : elle n'existe que dans les individus. L'individu, τόδε τι (tode ti, « ce quelque chose-ci »), est la substance première (*Catégories* 5, 2a11-14) : c'est lui qui existe au sens fort. La définition se fait par le genre prochain et la différence spécifique (animal + raisonnable).
+
+**Variations de signification.**
+
+- Du point de vue de l'**extension** (combien d'êtres ?) : le genre contient plus que l'espèce.
+- Du point de vue de la **compréhension** ou intension (combien de caractères ?) : l'espèce contient plus que le genre (animal + raisonnable).
+- *Genre* = **genre grammatical**, **genre littéraire**, *gender* (identité sociale) : sens dérivés à distinguer.
+- *Espèce* = **espèce biologique** (depuis Linné, puis Darwin : une population qui se reproduit), non plus une essence fixe.
+- *Le genre humain* = l'humanité tout entière, non une classe logique.
+
+**Paradoxes.**
+
+- **Plus on précise l'espèce, plus elle contient peu d'individus.** La compréhension croît quand l'extension décroît.
+- **Chaque homme est unique en son espèce.** Si l'espèce dit ce qui est commun, ce qui fait l'individu échappe à la définition.
+- **L'espèce biologique évolue** : ce qui était pensé comme une essence fixe a une histoire.
+
+**Troisième moment.** Le genre n'existe que dans ses espèces, et l'espèce que dans des individus ; l'individu ne se dit et ne se connaît que par l'espèce et le genre. Formule de dépassement : *l'individu comme membre d'une espèce* (le genre humain présent en chacun), ou la différence spécifique, qui fait passer du genre à l'espèce.
+
+**En dissertation.** « La diversité des cultures fait-elle obstacle à l'unité du genre humain ? » ; « La société n'est-elle qu'un regroupement d'individus ? ». Répartition : *genre* (ce qui est commun) en I, *individu* (ce qui est singulier) en II.
+
+### Formel / matériel
+
+**Définitions.** *Formel* : qui concerne la forme, la structure. *Matériel* : qui concerne la matière, ce dont une chose est faite.
+
+**Lecture d'Aristote.** Toute chose qui devient est un composé de forme (εἶδος, eidos, ou μορφή, morphê) et de matière (ὕλη, hulê, d'abord « le bois ») : l'airain et la figure font la statue (*Métaphysique* Z 8 ; *Physique* II 3, 194b23-25). La forme n'existe pas à part : il n'y a pas de sphère en soi hors des sphères d'airain. L'âme est la forme du corps vivant (*De l'âme* II 1). Aristote critique ici Platon : dire que les Idées sont des modèles et que les choses y participent, « c'est parler pour ne rien dire et faire des métaphores poétiques », τὸ δὲ λέγειν παραδείγματα αὐτὰ εἶναι καὶ μετέχειν αὐτῶν τἆλλα κενολογεῖν ἐστὶ καὶ μεταφορὰς λέγειν ποιητικάς (to de legein paradeigmata auta einai kai metekhein autôn talla kenologein esti kai metaphoras legein poiêtikas ; *Métaphysique* A 9, 991a20-22).
+
+**Variations de signification.**
+
+- *Formel* = **logique** : la validité d'un syllogisme tient à sa forme, sa vérité à sa matière (le contenu des prémisses).
+- *Formel* = **officiel, conventionnel** (une politesse formelle) : la forme sans le fond.
+- *Matériel* = **physique, corporel** ; = **économique** (les conditions matérielles d'existence).
+- *Formel / matériel* en droit : le vice de forme et le fond de l'affaire.
+- *La forme* d'une œuvre d'art : sa composition ; *la matière* : le marbre, les couleurs, les mots.
+
+**Paradoxes.**
+
+- **La forme peut être pensée sans la matière**, elle n'existe pas sans elle : on conçoit un cube sans bois, on ne trouve pas de cube sans quelque chose de cubique.
+- **La matière est déjà formée** : les briques, matière de la maison, sont la forme donnée à l'argile.
+- **Un raisonnement formellement valide peut conclure au faux** si ses prémisses sont fausses.
+
+**Troisième moment.** Il n'y a pas de matière sans forme ni de forme sans matière dans les choses sensibles : la matière est ce qui peut recevoir une forme, la forme ce qui détermine une matière. Formule de dépassement : le *composé* (σύνολον), ou la matière *en tant qu'informée*.
+
+**En dissertation.** « En transformant la matière, l'homme forme-t-il son esprit ? » ; « La matière est-elle un obstacle à l'expression de l'esprit ? ».
+
+### Principe / cause / fin
+
+**Définitions.** *Principe* : ce qui vient en premier et d'où le reste procède. *Cause* : ce qui produit un effet, ou ce qui en rend raison. *Fin* : ce en vue de quoi une chose est ou se fait.
+
+**Lecture d'Aristote.** « Le commun à tous les principes, c'est d'être le premier point à partir duquel une chose est, devient ou est connue », πασῶν μὲν οὖν κοινὸν τῶν ἀρχῶν τὸ πρῶτον εἶναι ὅθεν ἢ ἔστιν ἢ γίγνεται ἢ γιγνώσκεται (pasôn men oun koinon tôn arkhôn to prôton einai hothen ê estin ê gignetai ê gignôsketai ; *Métaphysique* Δ 1, 1013a17-19). Trois principes, donc : de l'être, du devenir, de la connaissance. Les causes sont quatre (I.4). La fin, τέλος (telos), est aussi une cause : « tout art et toute recherche visent un bien », Πᾶσα τέχνη καὶ πᾶσα μέθοδος… ἀγαθοῦ τινὸς ἐφίεσθαι δοκεῖ (pasa tekhnê kai pasa methodos… agathou tinos ephiesthai dokei ; *Éthique à Nicomaque* I 1, 1094a1-2).
+
+**Variations de signification.**
+
+- *Principe* = **commencement** (le principe du mouvement) ; = **fondement d'une science** (les axiomes, indémontrables) ; = **règle d'action** (un homme de principes).
+- *Cause* = **ce qui produit** (cause efficiente, seule retenue par la science moderne) ; = **raison** (pourquoi) ; = **ce que l'on défend** (une cause juste).
+- *Fin* = **but** (fin visée) ; = **terme** (la fin d'un trajet) ; = **achèvement** (la fin comme perfection).
+- *Principe / conséquence* : en logique, ce qui pose et ce qui suit ; en morale, la règle et ses effets (éthique de conviction, éthique de responsabilité).
+
+**Paradoxes.**
+
+- **La fin est première dans l'intention, dernière dans l'exécution.** Ce qui vient en dernier (la maison achevée) commande ce qui vient en premier (les fondations).
+- **La fin justifie-t-elle les moyens ?** Les moyens peuvent compromettre la fin qu'ils servent.
+- **Les principes sont indémontrables** (*Seconds Analytiques* I 3) : ce qui fonde toute démonstration ne se démontre pas.
+- **Un principe moral peut être suspendu** en cas de nécessité.
+
+**Troisième moment.** La fin est cause sous un rapport (cause finale) et principe sous un autre (ce par quoi l'action commence, comme visée). Ce qui est premier dans l'intention est dernier dans l'exécution. Formule de dépassement : *la fin comme principe* de l'action.
+
+**En dissertation.** « Dans quel but les hommes se donnent-ils des lois ? » ; « La beauté est-elle la seule fin de l'art ? » ; « La morale est-elle affaire de principes ou d'expérience ? ».
+
+### Origine / fondement
+
+**Définitions.** *Origine* : le point de départ, ce d'où une chose naît, dans le temps. *Fondement* : ce sur quoi elle repose, ce qui la justifie et lui donne sa valeur.
+
+**Lecture d'Aristote.** Le grec ἀρχή (arkhê) dit les deux : le commencement et le commandement. « Principe se dit d'abord du point de la chose d'où l'on peut partir en premier », ἀρχὴ λέγεται ἡ μὲν ὅθεν ἄν τις τοῦ πράγματος κινηθείη πρῶτον (arkhê legetai hê men hothen an tis tou pragmatos kinêtheiê prôton ; *Métaphysique* Δ 1, 1012b34-35). La *Politique* distingue nettement les deux sens à propos de la cité : elle « naît pour vivre, mais existe pour bien vivre », γινομένη μὲν τοῦ ζῆν ἕνεκεν, οὖσα δὲ τοῦ εὖ ζῆν (ginomenê men tou zên heneken, ousa de tou eu zên ; *Politique* I 2, 1252b29-30). L'origine de la cité est le besoin ; son fondement est la vie bonne. C'est pourquoi « la cité est par nature antérieure à la famille », πρότερον δὲ τῇ φύσει πόλις ἢ οἰκία (proteron de têi phusei polis ê oikia ; 1253a19) : antérieure non dans le temps, mais en raison.
+
+**Variations de signification.**
+
+- *Origine* = **commencement dans le temps** (l'origine de l'univers) ; = **provenance** (l'origine sociale) ; = **cause** (l'origine d'une maladie).
+- *Fondement* = **base matérielle** (les fondations) ; = **justification** (le fondement d'un droit) ; = **principe premier** (le fondement de la morale).
+- L'origine **se constate** (en fait) ; le fondement **se justifie** (en droit).
+
+**Paradoxes.**
+
+- **Le fondement peut être la négation de l'origine.** Nietzsche montre, dans la *Généalogie de la morale*, que des valeurs qui se donnent pour éternelles ont une origine basse.
+- **Ce qui est premier dans le temps est dernier dans l'ordre des raisons** (I.6) : la cité vient après la famille, elle la fonde pourtant.
+- **Chercher l'origine ne donne pas le fondement** : savoir d'où vient une loi ne dit pas si elle est juste.
+
+**Troisième moment.** L'origine dit d'où vient une chose, le fondement ce qui la justifie ; mais une origine peut devenir fondement quand ce qui est né pour une raison subsiste pour une autre (la cité naît pour vivre et existe pour bien vivre). Formule de dépassement : *ce qui est né d'une origine trouve son fondement dans sa fin*.
+
+**En dissertation.** « La force peut-elle fonder le droit ? » ; « La morale peut-elle se passer d'un fondement religieux ? » ; « Est-ce le désir de vivre ensemble qui est au fondement des sociétés ? ». Le couple est souvent le **rapport nouveau du III** : il distingue ce que le I et le II confondaient (exemple : « La vérité dépend-elle de nous ? », *Méthode*, 7.5).
+
+### Transcendant / immanent
+
+**Définitions.** *Transcendant* (latin *transcendere*, « passer au-delà ») : ce qui est au-delà, séparé, d'un autre ordre. *Immanent* (latin *immanere*, « demeurer dans ») : ce qui est intérieur à une chose ou au monde. *Transcendantal* (Kant) : ce qui est condition de possibilité de la connaissance, sans venir de l'expérience.
+
+**Lecture d'Aristote.** Le mot grec est χωριστόν (khôriston, « séparé »). Aristote reproche à Platon d'avoir séparé les Idées des choses (I.3, *Formel / matériel*) ; il garde pourtant une substance séparée : « une substance éternelle, immobile et séparée des choses sensibles », κεχωρισμένη τῶν αἰσθητῶν (kekhôrismenê tôn aisthêtôn ; *Métaphysique* Λ 7, 1073a3-5). Ce premier moteur meut le monde sans être mû : « il meut comme ce qui est aimé », κινεῖ δὴ ὡς ἐρώμενον (kinei dê hôs erômenon ; Λ 7, 1072b3). Il agit sur le monde comme une fin, non comme une poussée. La forme, au contraire, est immanente : elle est dans la chose.
+
+**Variations de signification.**
+
+- *Transcendant* = **séparé, d'un autre ordre** (Dieu par rapport au monde) ; *immanent* = **intérieur** (Dieu *dans* la nature, chez Spinoza).
+- *Transcendant* = **qui dépasse l'expérience** (une Idée de la raison chez Kant) ; *immanent* = **qui reste dans les limites de l'expérience**.
+- *Transcendant* = **qui dépasse la conscience** (chez Husserl, l'objet perçu « transcende » ma perception).
+- *Transcendantal* ≠ *transcendant* : le transcendantal n'est pas au-delà de l'expérience, il la rend possible.
+- *La transcendance de la justice* : une exigence qui dépasse les lois positives (II.4, *Légal / légitime*).
+
+**Paradoxes.**
+
+- **Comment un transcendant peut-il agir dans le monde ?** Aristote répond : comme une fin aimée.
+- **La connaissance, transcendantale, s'applique au monde immanent** : ce qui ne vient pas de l'expérience vaut pour toute expérience (Kant).
+- **L'immanence absolue se dépasse elle-même** : une nature qui est cause de soi a les attributs que l'on donnait au Dieu transcendant (Spinoza).
+
+**Troisième moment.** Le transcendant ne se donne que dans l'immanent (on ne pense ce qui dépasse le monde qu'à partir du monde), et l'immanent porte en lui un principe qui le dépasse. Formule de dépassement : le *transcendantal* (condition de l'expérience, qui n'est ni hors d'elle ni une de ses parties), ou *le transcendant présent dans l'immanent*.
+
+**En dissertation.** « Faut-il chercher la vérité au-delà des apparences ? » (le rapport n'est pas nommé, il est dans « au-delà »).
+
+### Identité / égalité / différence
+
+**Définitions.** *Identité* : le fait d'être le même (que soi, ou qu'un autre). *Égalité* : le fait d'être égal selon une mesure (quantité, droits). *Différence* : le fait d'être autre, par un caractère déterminé.
+
+**Lecture d'Aristote.** Le même se dit en plusieurs sens : même par l'espèce, même par le genre, même par le nombre (*Métaphysique* Δ 9). L'égalité est une relation de quantité : « sont égales les choses dont la quantité est une », ἴσα δὲ ὧν τὸ ποσὸν ἕν (isa de hôn to poson hen ; *Métaphysique* Δ 15, 1021a12). En politique, « le juste semble être l'égal, et il l'est, mais non pour tous : pour les égaux », δοκεῖ ἴσον τὸ δίκαιον εἶναι, καὶ ἔστιν, ἀλλʼ οὐ πᾶσιν ἀλλὰ τοῖς ἴσοις (dokei ison to dikaion einai, kai estin, all' ou pasin alla tois isois ; *Politique* III 9, 1280a11-12). La différence, διαφορά (diaphora), est ce par quoi une espèce se distingue dans un genre (la différence spécifique).
+
+**Variations de signification.**
+
+- *Identité numérique* (une seule et même chose) / *identité qualitative* (deux choses semblables en tout).
+- *Identité personnelle* : rester le même à travers le temps.
+- *Identité* = **appartenance** (identité nationale, culturelle).
+- *Égalité arithmétique* (à chacun la même part) / *égalité géométrique* ou proportionnelle (à chacun selon son mérite : *Éthique à Nicomaque* V 3).
+- *Égalité des droits* / *égalité des conditions*.
+- *Différence* = **distinction** (logique) ; = **inégalité** (sociale) ; = **altérité** (l'autre en tant qu'autre).
+
+**Paradoxes.**
+
+- **L'égalité repose sur la différence.** Il n'y a d'égalité qu'entre des êtres distincts ; l'égalité n'est pas l'uniformité.
+- **L'égalité arithmétique peut être injuste** : donner la même chose à ceux qui n'ont pas les mêmes besoins.
+- **L'identité suppose la réduction de l'autre au même** (Levinas, *Totalité et infini*).
+
+**Troisième moment.** L'égalité est une identité sous un rapport (même quantité, même droit) qui laisse subsister les différences sous un autre. L'équité tient l'égalité de la loi et la différence des cas. Formule de dépassement : *égaux en droit, différents en fait* ; *l'identité qui se maintient à travers les différences*.
+
+**En dissertation.** « La justice suppose-t-elle l'égalité ? » ; « Des inégalités peuvent-elles être justes ? » ; « Est-ce l'égalité des droits qui assure l'égalité des hommes ? ».
+
+### Rapports complémentaires : identité et changement ; unité / multiplicité
+
+**Identité et changement.** Rester le même à travers le temps. *Paradoxe* : tout change (Héraclite : on ne se baigne pas deux fois dans le même fleuve) ; comment une chose qui change reste-t-elle la même ? Le bateau de Thésée, dont on remplace toutes les planches, est-il encore le même bateau (Plutarque, *Vie de Thésée*, 23) ? Aristote répond par la substance : ce qui demeure sous le changement, ce sont les accidents qui changent.
+
+**Unité / multiplicité.** *Unité* : le caractère de ce qui est un ; *multiplicité* : de ce qui est plusieurs. L'un se dit en plusieurs sens (I.1) : un par continuité, par le genre, par la définition, par le nombre. L'un n'est pas un genre (*Métaphysique* B 3). *Paradoxe* : comment l'un devient-il multiple, et le multiple forme-t-il une unité ? Une substance est une, elle est pourtant faite de matière et de forme ; la forme fait son unité. Plotin et Frege ont donné deux réponses opposées : l'Un au-delà de l'être ; le nombre comme propriété d'un concept.
+
+
+
+## II.2 Connaître
+
+### Abstrait / concret
+
+**Définitions.** *Abstrait* (latin *abstrahere*, « tirer hors de ») : ce que l'esprit sépare par la pensée de ce qui n'est pas séparé dans la réalité. *Concret* (latin *concretus*, « formé par agrégation ») : ce qui est donné tout ensemble, dans sa réalité singulière et sensible.
+
+**Lecture d'Aristote.** Les êtres mathématiques sont dits ἐξ ἀφαιρέσεως (ex aphaireseôs, « par abstraction » ; *De l'âme* III 7, 431b12). Le mathématicien considère les surfaces et les nombres à part du mouvement : « il les sépare ; car ils sont séparables du mouvement par la pensée », χωρίζει· χωριστὰ γὰρ τῇ νοήσει κινήσεώς ἐστι (khôrizei ; khôrista gar têi noêsei kinêseôs esti ; *Physique* II 2, 193b33-34) — séparables par la pensée, non dans l'être. Et la connaissance part du concret : le chemin va de ce qui est connaissable pour nous à ce qui est connaissable par nature (I.6).
+
+**Variations de signification.**
+
+- *Abstrait* = **séparé par la pensée** (sens logique, neutre) ; = **général** (le concept) ; = **difficile, coupé du réel** (sens courant, péjoratif).
+- *Concret* = **sensible, matériel** ; = **singulier, complet** (Hegel : le concret est le résultat, la synthèse de multiples déterminations) ; = **pratique** (« soyez concret »).
+- *Art abstrait* : qui ne représente pas d'objet.
+
+**Paradoxes.**
+
+- **L'abstrait se tire du concret, le concret ne se comprend que par l'abstrait.**
+- **Le concret, pour la pensée, est un point d'arrivée** : il faut beaucoup de concepts pour saisir un être singulier dans toutes ses déterminations.
+- **Le concret peut être la manifestation de l'abstrait** : une loi physique se lit dans la chute d'une pomme.
+
+**Troisième moment.** L'abstrait est tiré du concret (on sépare par la pensée ce qui n'est pas séparé dans la chose), et le concret n'est compris qu'une fois analysé. Formule de dépassement : le *concret pensé*, qui revient à la chose après l'abstraction, enrichi des déterminations qu'elle a séparées.
+
+**En dissertation.** « Que peut nous apprendre une image ? » ; « Est-il raisonnable d'opposer théorie et expérience ? ».
+
+### Analyse / synthèse
+
+**Définitions.** *Analyse* (ἀνάλυσις, analusis, « déliement ») : décomposer un tout en ses éléments, ou remonter d'une conclusion à ses principes. *Synthèse* (σύνθεσις, sunthesis, « composition ») : composer des éléments en un tout, ou descendre des principes aux conséquences.
+
+**Lecture d'Aristote.** Les traités de logique s'intitulent *Analytiques* : analyser un raisonnement, c'est le résoudre en ses figures. La délibération est une analyse : « celui qui délibère semble chercher et analyser de la manière qu'on a dite, comme une figure de géométrie », ὁ γὰρ βουλευόμενος ἔοικε ζητεῖν καὶ ἀναλύειν τὸν εἰρημένον τρόπον ὥσπερ διάγραμμα (ho gar bouleuomenos eoike zêtein kai analuein ton eirêmenon tropon hôsper diagramma ; *Éthique à Nicomaque* III 3, 1112b20-21) : on part de la fin voulue et l'on remonte aux moyens, jusqu'au premier, que l'on fait en premier. Le jugement est une synthèse : le vrai et le faux sont « dans la composition et la division » (I.7).
+
+**Variations de signification.**
+
+- Analyse **régressive** (des conséquences aux principes : méthode des géomètres) / synthèse **progressive** (des principes aux conséquences).
+- Analyse = **décomposition** (chimie) ; synthèse = **recomposition** (synthèse d'une molécule).
+- *Jugement analytique / synthétique* (Kant) : le prédicat est contenu dans le sujet, ou lui ajoute quelque chose (*Méthode*, 1.3).
+- *Synthèse* = **résumé** (sens scolaire, à éviter) ; = **dépassement** d'une opposition (sens dialectique).
+- *Psychanalyse* : délier les représentations.
+
+**Paradoxes.**
+
+- **Pour analyser un tout, il faut déjà l'avoir saisi comme tout** : la synthèse précède l'analyse qu'elle permet.
+- **L'analyse et la synthèse sont complémentaires** : Descartes en fait deux préceptes de la méthode (diviser chaque difficulté ; conduire par ordre ses pensées).
+- **Le jugement analytique est certain mais n'apprend rien ; le synthétique apprend, mais d'où tire-t-il sa certitude ?** (Kant).
+
+**Troisième moment.** L'analyse remonte aux principes, la synthèse redescend vers les conséquences : l'une ne vaut que vérifiée par l'autre. Formule de dépassement : la *méthode*, qui fait l'aller et le retour, ou l'analyse comme *chemin de découverte* et la synthèse comme *ordre d'exposition*.
+
+**En dissertation.** « Faut-il séparer les choses pour les comprendre ? » (sujet d'entraînement) ; « Connaître est-ce nécessairement expliquer ? ».
+
+### Croire / savoir
+
+**Définitions.** *Croire* : tenir pour vrai sans preuve suffisante ; faire confiance. *Savoir* : tenir pour vrai avec des raisons suffisantes, que l'on peut donner.
+
+**Lecture d'Aristote.** La science, ἐπιστήμη (epistêmê), connaît la cause et ce qui ne peut être autrement : « nous pensons savoir une chose absolument […] quand nous pensons connaître la cause par laquelle elle est, que c'est bien sa cause, et qu'il n'est pas possible qu'elle soit autrement » (*Seconds Analytiques* I 2, 71b9-12). L'opinion, δόξα (doxa), porte sur ce qui peut être autrement ; elle s'accompagne d'une croyance, πίστις (pistis) : « à l'opinion s'attache la croyance (il n'est pas possible d'avoir une opinion sans croire à ce qui nous semble) », δόξῃ μὲν ἕπεται πίστις (οὐκ ἐνδέχεται γὰρ δοξάζοντα οἷς δοκεῖ μὴ πιστεύειν) (doxêi men hepetai pistis ; ouk endekhetai gar doxazonta hois dokei mê pisteuein ; *De l'âme* III 3, 428a20-21).
+
+**Variations de signification.**
+
+- *Croire que* (une opinion) / *croire en* (une confiance, une foi) / *croire quelqu'un* (un témoignage).
+- *Savoir que* (un fait) / *savoir pourquoi* (la cause) / *savoir faire* (une compétence).
+- *Croyance* = **opinion faible** ; = **foi religieuse** ; = **assentiment** (Kant : le tenir pour vrai, *Fürwahrhalten*, a trois degrés : opinion, foi, savoir).
+
+**Paradoxes.**
+
+- **Tout savoir présuppose une croyance** : on croit à l'existence du monde, à la régularité de la nature, au témoignage des savants.
+- **La croyance peut guider la recherche** : le savant croit qu'il y a quelque chose à trouver.
+- **On ne peut pas croire à volonté** : je ne décide pas de croire que deux et deux font cinq.
+- **On peut savoir sans savoir que l'on sait** (Socrate : l'esclave du *Ménon* ne sait pas qu'il sait).
+
+**Troisième moment.** Tout savoir suppose des croyances qu'il n'a pas démontrées (les principes, le témoignage d'autrui), et une croyance peut avoir des raisons. Formule de dépassement : la *croyance fondée* (une croyance qui rend raison d'elle-même sans être démonstration), ou *savoir ce que l'on croit*.
+
+**En dissertation.** « Choisit-on de croire ? » ; « Peut-on combattre une croyance par le raisonnement ? » ; « Avoir de l'expérience, est-ce suffisant pour savoir ce qui est vrai ? ».
+
+### Expliquer / comprendre
+
+**Définitions.** *Expliquer* (latin *explicare*, « déplier ») : rendre raison d'un phénomène par ses causes. *Comprendre* (latin *comprehendere*, « prendre ensemble ») : saisir le sens, la raison d'être, l'intention.
+
+**Lecture d'Aristote.** Aristote distingue savoir *que* et savoir *pourquoi* : « les hommes d'expérience savent que, ils ne savent pas pourquoi », οἱ μὲν γὰρ ἔμπειροι τὸ ὅτι μὲν ἴσασι, διότι δʼ οὐκ ἴσασιν (hoi men gar empeiroi to hoti men isasi, dioti d' ouk isasin ; *Métaphysique* A 1, 981a28-29). Connaître le fait (τὸ ὅτι, to hoti) n'est pas connaître la cause (τὸ διότι, to dioti ; *Seconds Analytiques* I 13). Expliquer, chez lui, c'est déjà comprendre : la cause finale dit à la fois pourquoi et en vue de quoi.
+
+**Variations de signification.**
+
+- *Expliquer* = **donner la cause efficiente** (sciences de la nature) ; *comprendre* = **saisir le sens** (sciences humaines : Dilthey : « nous expliquons la nature, nous comprenons la vie psychique »).
+- *Expliquer un texte* = le déplier ; *comprendre quelqu'un* = entrer dans ses raisons, voire l'excuser.
+- *Comprendre* = **contenir** (« la France comprend treize régions ») : sens logique d'extension.
+
+**Paradoxes.**
+
+- **On peut comprendre sans pouvoir expliquer, et expliquer sans comprendre.** On comprend un ami sans connaître les causes de ses actes ; on explique la chute des corps sans savoir ce qu'est la gravitation.
+- **Expliquer une œuvre d'art peut la défaire** ; ne pas l'expliquer, c'est renoncer à la comprendre.
+
+**Troisième moment.** Expliquer par les causes prépare la compréhension, et comprendre le sens oriente la recherche des causes. Formule de dépassement : *expliquer pour mieux comprendre* (l'herméneutique qui intègre l'explication comme moment de la compréhension).
+
+**En dissertation.** « Expliquer une œuvre d'art, est-ce la comprendre ? » ; « Connaître est-ce nécessairement expliquer ? » ; « Comprend-on mieux ce dont on connaît l'histoire ? ».
+
+### Intuitif / discursif
+
+**Définitions.** *Intuitif* (latin *intueri*, « regarder ») : saisi d'un coup, sans intermédiaire. *Discursif* (latin *discurrere*, « courir çà et là ») : atteint par un parcours, de proposition en proposition.
+
+**Lecture d'Aristote.** Les principes de la démonstration ne se démontrent pas ; ils sont saisis par l'intellect, νοῦς (nous) : « l'intellect serait <la saisie> des principes », νοῦς ἂν εἴη τῶν ἀρχῶν (nous an eiê tôn arkhôn ; *Seconds Analytiques* II 19, 100b12). La science (ἐπιστήμη), au contraire, est discursive : elle démontre, elle passe des principes aux conclusions par la pensée qui parcourt, διάνοια (dianoia).
+
+**Variations de signification.**
+
+- *Intuition intellectuelle* (saisie des principes : Aristote, Descartes) / *intuition sensible* (Kant : la seule que nous ayons).
+- *Intuition* = **pressentiment** (sens courant : une impression non justifiée).
+- *Discursif* = **qui procède par raisonnement** ; = **qui relève du discours** (le langage).
+
+**Paradoxes.**
+
+- **Le raisonnement suppose l'intuition des principes**, et l'intuition non contrôlée trompe.
+- **L'intuition guide la recherche** ; le raisonnement vérifie ce qu'elle a trouvé.
+- **L'intuition des principes est la connaissance la plus certaine et la plus difficile à justifier.**
+
+**Troisième moment.** Le raisonnement discursif part de principes saisis intuitivement, et s'achève quand la conclusion est vue d'un seul regard. Formule de dépassement : *l'intuition des principes et de la conclusion, le discours entre les deux*.
+
+**En dissertation.** « La rigueur d'un raisonnement suffit-elle pour garantir la vérité ? » ; « Peut-on combattre une croyance par le raisonnement ? ».
+
+### Médiat / immédiat
+
+**Définitions.** *Médiat* : qui a lieu par un intermédiaire. *Immédiat* : sans intermédiaire, direct.
+
+**Lecture d'Aristote.** Le mot grec est le même que celui du syllogisme : le moyen terme se dit μέσον (meson). Une prémisse immédiate, ἄμεσος (amesos), est une proposition sans moyen terme : « le principe d'une démonstration est une proposition immédiate, et immédiate est celle qui n'en a pas d'autre avant elle », Ἀρχὴ δ᾿ ἐστὶν ἀποδείξεως πρότασις ἄμεσος, ἄμεσος δὲ ἧς μή ἐστιν ἄλλη προτέρα (arkhê d' estin apodeixeôs protasis amesos, amesos de hês mê estin allê protera ; *Seconds Analytiques* I 2, 72a7-8). Le médiat est le démontré, l'immédiat l'indémontrable.
+
+**Variations de signification.**
+
+- *Immédiat* = **sans moyen terme** (logique) ; = **sans délai** (temps) ; = **spontané** (sans réflexion).
+- *Médiat* = **par un instrument** (le téléphone, l'outil, le langage) ; = **par un détour** (la réflexion).
+- *Médias* : ce qui se tient entre nous et les événements.
+
+**Paradoxes.**
+
+- **La conscience est immédiate mais médiatisée par son objet** : elle est toujours conscience de quelque chose.
+- **L'immédiat est ce qu'il y a de plus difficile à atteindre** : il faut un long détour pour revenir à la perception naïve.
+- **Le langage, médiation, donne l'impression de l'immédiat** : on croit dire les choses mêmes.
+
+**Troisième moment.** L'immédiat est ce qui n'a pas de moyen terme ; mais une connaissance acquise par médiation peut devenir immédiate par l'habitude (le musicien qui lit d'un regard). Formule de dépassement : *l'immédiateté conquise*, une immédiateté qui a traversé la médiation.
+
+**En dissertation.** « Connaissons-nous immédiatement le réel ? » ; « La perception est-elle immédiate ? » (sujet d'entraînement).
+
+### Objectif / subjectif / intersubjectif
+
+**Définitions.** *Objectif* : qui vaut indépendamment du sujet qui connaît. *Subjectif* : qui dépend du sujet, de sa perception, de ses sentiments. *Intersubjectif* : qui vaut pour une communauté de sujets capables de s'accorder.
+
+**Lecture d'Aristote.** Le couple n'est pas aristotélicien. Le ὑποκείμενον (hupokeimenon, « ce qui est posé dessous », latin *subjectum*) est chez Aristote **la chose**, le support des attributs (I.2) ; *objectum* (« ce qui est jeté devant ») est un mot latin médiéval. Le renversement est moderne : depuis Descartes et Kant, le *sujet* est l'esprit qui connaît, l'*objet* ce qu'il connaît. Aristote donne pourtant le fond du problème : « l'âme est en quelque manière tous les êtres », ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα (hê psukhê ta onta pôs esti panta ; *De l'âme* III 8, 431b21) — elle reçoit la forme des choses sans leur matière.
+
+**Variations de signification.**
+
+- *Subjectif* = **propre au sujet** (une sensation) ; = **partial, arbitraire** (péjoratif) ; = **qui vient du sujet en droit**, sans être arbitraire (le goût selon Kant, qui prétend pourtant valoir pour tous).
+- *Objectif* = **indépendant de l'esprit** (réaliste) ; = **valable pour tout esprit** (Kant) ; = **impartial** (un historien objectif) ; = **but** (un objectif).
+- *Intersubjectif* = **vérifiable par tous** (Popper : un énoncé scientifique est objectif en ce qu'il peut être soumis au contrôle de tous).
+
+**Paradoxes.**
+
+- **L'objectif peut être une construction du sujet** (Hegel ; Kant : les objets se règlent sur notre connaissance).
+- **Le subjectif n'est pas l'arbitraire** : le jugement de goût est subjectif et prétend à l'universel.
+- **L'objectivité scientifique est intersubjective** : elle ne se passe pas des sujets, elle exige qu'ils puissent tous refaire l'épreuve.
+
+**Troisième moment.** Le troisième terme du rapport est déjà un dépassement : l'intersubjectif est l'objectivité qui se constitue entre des sujets (le contrôle par la communauté savante, l'accord des jugements de goût). Formule de dépassement : *une objectivité construite par l'accord des sujets*.
+
+**En dissertation.** « Ce qui est subjectif est-il nécessairement faux ? » ; « La connaissance objective exclut-elle toute forme de subjectivité ? » ; « Ai-je besoin d'autrui pour être objectif ? ». Répartition : *subjectif* en I, *objectif* en II ; *intersubjectif* peut nommer le III s'il n'a pas servi avant.
+
+### Vrai / probable / certain
+
+**Définitions.** *Vrai* : ce qui s'accorde avec ce qui est. *Probable* : ce qui a des raisons de l'emporter sans exclure le contraire. *Certain* : ce dont l'esprit n'a plus de raison de douter.
+
+**Lecture d'Aristote.** Le vrai est dans le jugement (I.7). Le probable, εἰκός (eikos), est « ce qui arrive le plus souvent », τὸ μὲν γὰρ εἰκός ἐστι τὸ ὡς ἐπὶ τὸ πολὺ γινόμενον (to men gar eikos esti to hôs epi to polu ginomenon ; *Rhétorique* I 2, 1357a34) : la rhétorique raisonne sur le probable, la science sur le nécessaire. Chaque domaine a son degré de certitude : « il appartient à l'homme cultivé de ne chercher la précision, dans chaque genre, que dans la mesure où la nature de la chose l'admet », πεπαιδευμένου γάρ ἐστιν ἐπὶ τοσοῦτον τἀκριβὲς ἐπιζητεῖν καθʼ ἕκαστον γένος, ἐφʼ ὅσον ἡ τοῦ πράγματος φύσις ἐπιδέχεται (pepaideumenou gar estin epi tosouton takribes epizêtein kath' hekaston genos, eph' hoson hê tou pragmatos phusis epidekhetai ; *Éthique à Nicomaque* I 3, 1094b23-25). On ne demande pas des démonstrations à l'orateur, ni des vraisemblances au mathématicien.
+
+**Variations de signification.**
+
+- *Vrai* = **adéquat** (la phrase et la chose) ; = **cohérent** (avec un système) ; = **démontré** ; = **authentique** (un vrai ami) — cours sur la vérité, I.
+- *Probable* = **vraisemblable** (rhétorique) ; = **mesurable** (calcul des probabilités, Pascal) ; = **ce qui a des preuves** (sens ancien : *probabilis*, « digne d'approbation »).
+- *Certain* = **état subjectif** (je suis certain) ; = **propriété d'une connaissance** (une démonstration certaine).
+
+**Paradoxes.**
+
+- **On peut être certain du faux** (Javert, *Les Misérables* ; cours sur la vérité, IX.2).
+- **Le vrai peut n'être que probable pour nous** : sur les faits, nous n'avons pas de démonstration (Hume).
+- **Le probable peut devenir nécessaire une fois réalisé** : ce qui est arrivé ne peut plus ne pas avoir été.
+- **L'opinion peut être vraie, elle n'est jamais certaine.**
+
+**Troisième moment.** Le certain est un état de l'esprit, le vrai une propriété du jugement ; le probable relie les deux en mesurant le degré d'assentiment que mérite un jugement. Formule de dépassement : *proportionner sa certitude aux raisons* (le probable comme mesure du vrai pour nous).
+
+**En dissertation.** « Ce qui est indémontrable est-il pour autant incertain ? » ; « Ce qui est évident est-il toujours vrai ? » ; « Ce qui est vrai est-il toujours vérifiable ? ».
+
+### Rapport complémentaire : a priori / a posteriori
+
+**Définitions.** *A priori* : connu indépendamment de l'expérience. *A posteriori* : connu par l'expérience.
+
+**Lecture d'Aristote.** Les mots latins traduisent le couple aristotélicien *antérieur / postérieur*, πρότερον / ὕστερον (proteron / husteron). Le sens médiéval est celui d'Aristote : connaître *a priori*, c'est connaître par la cause, qui est antérieure ; *a posteriori*, par l'effet, qui est postérieur. Le sens moderne (Kant) est autre : *a priori* veut dire indépendant de toute expérience. Ne pas confondre les deux.
+
+**Paradoxe.** Toute connaissance commence avec l'expérience ; il ne s'ensuit pas qu'elle dérive toute de l'expérience (Kant, *Critique de la raison pure*, Introduction).
+
+
+
+## II.3 Logique et langage
+
+### Contingent / nécessaire
+
+**Définitions.** *Nécessaire* : ce qui ne peut pas ne pas être, ou être autrement. *Contingent* : ce qui est, mais aurait pu ne pas être.
+
+**Lecture d'Aristote.** « Ce qui ne peut pas être autrement, nous disons qu'il est nécessaire qu'il soit ainsi », τὸ μὴ ἐνδεχόμενον ἄλλως ἔχειν ἀναγκαῖόν φαμεν οὕτως ἔχειν (to mê endekhomenon allôs ekhein anankaion phamen houtôs ekhein ; *Métaphysique* Δ 5, 1015a34-35). Le contingent, ἐνδεχόμενον (endekhomenon), est ce qui peut être autrement. Le chapitre 9 du *De l'interprétation* pose le problème des futurs contingents : s'il est vrai dès aujourd'hui qu'il y aura demain une bataille navale, la bataille est nécessaire ; si ce n'est ni vrai ni faux, la logique a une exception. Aristote refuse la première conclusion : sinon, « il faudrait que la bataille navale n'ait ni lieu ni pas lieu demain », δέοι γὰρ ἂν μήτε γενέσθαι ναυμαχίαν αὔριον μήτε μὴ γενέσθαι (deoi gar an mête genesthai naumakhian aurion mête mê genesthai), ce qui est absurde ; il est nécessaire que la bataille ait lieu ou n'ait pas lieu, non que l'un des deux soit nécessaire.
+
+**Variations de signification.**
+
+- Nécessité **logique** (le contraire est contradictoire) / **physique** (le contraire est contraire aux lois de la nature) / **morale** (le contraire est interdit : *il faut*).
+- Nécessité **absolue** / **hypothétique** : *si* l'on veut une maison, il faut des fondations (*Physique* II 9).
+- *Contingent* = **fortuit, accidentel** ; = **libre** (ce qui dépend de notre choix) ; = **historique** (ce qui aurait pu tourner autrement).
+- *Nécessaire* = **indispensable** (sens courant) : à distinguer.
+
+**Paradoxes.**
+
+- **Le nécessaire est possible** (ce qui ne peut pas ne pas être n'est pas impossible), **le possible n'est pas nécessaire.**
+- **Le passé, contingent quand il était futur, devient nécessaire** : ce qui a été ne peut plus ne pas avoir été.
+- **Si tout est nécessaire, la délibération est vaine ; si rien ne l'est, la science est impossible.**
+
+**Troisième moment.** Le contingent peut être pensé selon une nécessité conditionnelle (s'il pleut, le sol est mouillé), et le nécessaire se manifeste dans des événements contingents. Formule de dépassement : la *nécessité hypothétique*, ou *ce qui est contingent en soi, nécessaire sous une condition*.
+
+**En dissertation.** Le mot porte souvent le sujet : « Désirer, est-ce nécessairement souffrir ? » ; « Ce qui est subjectif est-il nécessairement faux ? » (*Méthode*, 2.12). Répartition : *nécessaire* en I (le lien vaut en droit), *contingent* en II (il ne vaut qu'en fait).
+
+### Impossible / possible
+
+**Définitions.** *Impossible* : ce qui ne peut pas être. *Possible* : ce qui peut être, ce qui n'implique pas contradiction.
+
+**Lecture d'Aristote.** « Est possible ce dont, si l'acte dont on dit qu'il a la puissance se réalise, rien d'impossible ne s'ensuivra », ἔστι δὲ δυνατὸν τοῦτο ᾧ ἐὰν ὑπάρξῃ ἡ ἐνέργεια οὗ λέγεται ἔχειν τὴν δύναμιν, οὐθὲν ἔσται ἀδύνατον (esti de dunaton touto hôi ean huparxêi hê energeia hou legetai ekhein tên dunamin, outhen estai adunaton ; *Métaphysique* Θ 3, 1047a24-26). L'impossible absolu est le contradictoire. La *Poétique* donne un paradoxe : en poésie, « il faut préférer l'impossible vraisemblable au possible invraisemblable », προαιρεῖσθαί τε δεῖ ἀδύνατα εἰκότα μᾶλλον ἢ δυνατὰ ἀπίθανα (proaireisthai te dei adunata eikota mallon ê dunata apithana ; *Poétique* 24, 1460a26-27).
+
+**Variations de signification.**
+
+- Impossible **logique** (contradictoire) / **physique** (contraire aux lois de la nature) / **pratique** (hors de nos forces) / **moral** (« je ne peux pas faire cela »).
+- *Possible* = **pensable** ; = **réalisable** ; = **permis**.
+- *Le possible et le réel* : pour Bergson, on projette après coup la possibilité de ce qui est arrivé.
+
+**Paradoxes.**
+
+- **L'impossible vraisemblable vaut mieux que le possible invraisemblable** (en art, et souvent en politique).
+- **Désirer l'impossible** est-il absurde, ou est-ce le propre du désir ?
+- **Ce qui est techniquement possible n'est pas pour autant permis.**
+
+**Troisième moment.** Le possible se définit par la non-contradiction ; mais il y a des possibles logiques impossibles en fait, et des impossibles d'aujourd'hui possibles demain. Formule de dépassement : distinguer le *possible logique*, le *possible réel* et le *possible pour nous*, et penser le possible comme ce que l'action rend réel.
+
+**En dissertation.** « Est-il absurde de désirer l'impossible ? » ; « Ce qui est techniquement possible est-il toujours souhaitable ? ».
+
+### Universel / général / particulier / singulier
+
+**Définitions.** *Universel* : ce qui vaut pour tous, partout et toujours. *Général* : ce qui vaut pour la plupart. *Particulier* : ce qui vaut pour certains. *Singulier* : ce qui ne vaut que pour un seul.
+
+**Lecture d'Aristote.** « J'appelle universel ce qui, par nature, s'attribue à plusieurs, singulier ce qui ne le peut pas : homme est universel, Callias singulier », λέγω δὲ καθόλου μὲν ὃ ἐπὶ πλειόνων πέφυκε κατηγορεῖσθαι, καθ᾿ ἕκαστον δὲ ὃ μή (legô de katholou men ho epi pleionôn pephuke katêgoreisthai, kath' hekaston de ho mê ; *De l'interprétation* 7, 17a39-40). Dans la science, l'universel au sens strict est « ce qui appartient à tout sujet, par soi et en tant que tel », ὃ ἂν κατὰ παντός τε ὑπάρχῃ καὶ καθ᾿ αὑτὸ καὶ ᾗ αὐτό (ho an kata pantos te huparkhêi kai kath' hauto kai hêi auto ; *Seconds Analytiques* I 4, 73b26-27). Entre l'universel et l'accidentel se trouve **le plus souvent**, ὡς ἐπὶ τὸ πολύ (hôs epi to polu) : c'est le général. La poésie, enfin, « est plus philosophique que l'histoire : elle dit plutôt l'universel, l'histoire le singulier », διὸ καὶ φιλοσοφώτερον καὶ σπουδαιότερον ποίησις ἱστορίας ἐστίν· ἡ μὲν γὰρ ποίησις μᾶλλον τὰ καθόλου, ἡ δ’ ἱστορία τὰ καθ’ ἕκαστον λέγει (dio kai philosophôteron kai spoudaioteron poiêsis historias estin ; hê men gar poiêsis mallon ta katholou, hê d' historia ta kath' hekaston legei ; *Poétique* 9, 1451b5-7).
+
+**Variations de signification.**
+
+- En logique : **universelle** (A, E : tout, aucun) / **particulière** (I, O : quelque) / **singulière** (Socrate) — *Méthode*, 9.1.
+- *Universel* = **valable pour tout esprit** (la vérité) ; = **commun à toutes les cultures** (les droits de l'homme).
+- *Général* = **le plus souvent** (statistique) ; = **commun** (l'intérêt général) ; *général* ≠ *universel* : le général admet des exceptions.
+- *Particulier* = **partiel** (intérêt particulier) ; = **propre à un groupe** (une culture particulière).
+- *Singulier* = **unique** ; = **étrange, remarquable** (sens courant).
+
+**Paradoxes.**
+
+- **Le singulier au regard de l'universel : l'exception ou l'impossible** (un homme immortel contredirait « tous les hommes sont mortels »).
+- **Le singulier au regard du général : l'unique** (chaque homme, unique, partage les traits de son espèce).
+- **Le singulier au regard du particulier : le banal** (ce qui m'arrive d'unique arrive à beaucoup).
+- **Le général s'induit du particulier, mais l'induction ne prouve pas l'universel** (tous les cygnes observés étaient blancs).
+- **La loi est universelle, le cas est singulier** : d'où l'équité (II.4, *Légal / légitime*).
+
+**Troisième moment.** Le singulier n'est pensé que par l'universel, et l'universel ne s'applique qu'à des singuliers. Le jugement tient les deux. Formule de dépassement : *l'universel concret* (une règle qui vaut pour tous, appliquée au cas), ou *le singulier exemplaire* (l'œuvre d'art, l'exemple moral).
+
+**En dissertation.** « La morale suppose-t-elle des valeurs universelles ? » ; « Le droit n'est-il que l'expression d'une culture particulière ? » ; « La poursuite de l'intérêt général exige-t-elle le sacrifice de l'intérêt particulier ? ».
+
+### Exemple / preuve
+
+**Définitions.** *Exemple* : cas particulier qui illustre une règle ou la rend sensible. *Preuve* : ce qui établit la vérité d'une proposition (démonstration, expérience, témoignage).
+
+**Lecture d'Aristote.** La rhétorique a deux preuves : « j'appelle enthymème le syllogisme rhétorique, et exemple l'induction rhétorique », ἐνθύμημα μὲν ῥητορικὸν συλλογισμόν, παράδειγμα δὲ ἐπαγωγὴν ῥητορικήν (enthumêma men rhêtorikon sullogismon, paradeigma de epagôgên rhêtorikên ; *Rhétorique* I 2, 1356b4-5). L'induction est « le passage des cas singuliers à l'universel », ἐπαγωγὴ δὲ ἡ ἀπὸ τῶν καθ᾿ ἕκαστον ἐπὶ τὰ καθόλου ἔφοδος (epagôgê de hê apo tôn kath' hekaston epi ta katholou ephodos ; *Topiques* I 12, 105a13-14). La preuve au sens fort est la démonstration, ἀπόδειξις (apodeixis) : un syllogisme à partir de prémisses vraies et premières.
+
+**Variations de signification.**
+
+- *Exemple* = **illustration** ; = **modèle à imiter** (donner l'exemple) ; = **cas** (« par exemple »).
+- *Preuve* = **démonstration** (mathématique) ; = **indice, témoignage** (judiciaire) ; = **épreuve** (« faire ses preuves ») ; = **preuve expérimentale** (sciences).
+
+**Paradoxes.**
+
+- **Mille exemples ne prouvent pas une universelle, une seule instance la réfute.**
+- **Un exemple peut convaincre sans être représentatif.**
+- **Une preuve valide peut ne pas persuader.**
+- Kant : les exemples sont « les roulettes de la faculté de juger », *der Gängelwagen der Urteilskraft* (*Critique de la raison pure*, A 134 / B 173-174) : ils n'apprennent rien de la règle, ils apprennent à l'appliquer.
+
+**Troisième moment.** L'exemple ne prouve pas, mais il montre que la proposition est possible et en donne l'intelligence ; la preuve démontre, mais demande des exemples pour être comprise. Formule de dépassement : *l'exemple qui illustre la preuve*, ou l'*instance*, le cas particulier qui à lui seul réfute une proposition universelle.
+
+**En dissertation.** « Les faits sont-ils des preuves ? » ; « N'y a-t-il de preuve que par la démonstration ? » ; « Peut-on prouver qu'une œuvre d'art est belle ? ».
+
+### Hypothèse / conséquence / conclusion
+
+**Définitions.** *Hypothèse* : proposition posée sans être démontrée, pour en tirer des conséquences. *Conséquence* : ce qui suit d'une proposition. *Conclusion* : la proposition établie au terme d'un raisonnement.
+
+**Lecture d'Aristote.** Le syllogisme est « un discours dans lequel, certaines choses étant posées, quelque chose d'autre que ces données en résulte nécessairement par le seul fait de ces données », Συλλογισμὸς δέ ἐστι λόγος ἐν ᾧ τεθέντων τινῶν ἕτερόν τι τῶν κειμένων ἐξ ἀνάγκης συμβαίνει τῷ ταῦτα εἶναι (sullogismos de esti logos en hôi tethentôn tinôn heteron ti tôn keimenôn ex anankês sumbainei tôi tauta einai ; *Premiers Analytiques* I 1, 24b18-20). La conclusion se dit συμπέρασμα (sumperasma, « ce qui achève »). L'hypothèse, ὑπόθεσις (hupothesis, « ce qui est posé dessous »), est un principe que l'on pose sans le démontrer, en affirmant qu'une chose est ou n'est pas (*Seconds Analytiques* I 2, 72a18-20).
+
+**Variations de signification.**
+
+- *Hypothèse* = **supposition** (sens courant) ; = **principe posé** (mathématique : « par hypothèse ») ; = **conjecture à vérifier** (sciences expérimentales).
+- *Conséquence* = **suite logique** ; = **effet** (les conséquences d'un acte).
+- *Conclusion* = **fin d'un raisonnement** ; = **fin d'un discours** ; = **décision** (conclure un accord).
+
+**Paradoxes.**
+
+- **Une conséquence vraie ne prouve pas l'hypothèse ; une conséquence fausse la réfute** (Claude Bernard, Popper ; cours sur la vérité, VI et VII).
+- **Une conclusion valide peut être fausse** si les prémisses le sont : la validité tient à la forme, la vérité à la matière.
+- **L'hypothèse est nécessaire à la démonstration sans être démontrée.**
+
+**Troisième moment.** L'hypothèse ne vaut que par les conséquences qu'on en tire, et la conclusion vérifiée confirme l'hypothèse sans la démontrer. Formule de dépassement : la *méthode hypothético-déductive*, qui fait circuler la valeur de l'hypothèse aux conséquences et des conséquences à l'hypothèse.
+
+**En dissertation.** « L'hypothèse de l'inconscient a-t-elle une valeur scientifique ? » ; « La science est-elle en mesure de dicter des conclusions morales ? » ; « Peut-on prouver une hypothèse scientifique ? ».
+
+### Concept / image / métaphore
+
+**Définitions.** *Concept* : représentation générale et abstraite, définie par ses caractères. *Image* : représentation sensible et particulière. *Métaphore* : transport d'un mot d'un domaine à un autre, sur une ressemblance.
+
+**Lecture d'Aristote.** « L'âme ne pense jamais sans image », οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή (oudepote noei aneu phantasmatos hê psukhê ; *De l'âme* III 7, 431a16-17) : le concept s'appuie sur l'image sans se confondre avec elle. Les mots sont des symboles : « les sons émis par la voix sont les symboles des états de l'âme », Ἔστι μὲν οὖν τὰ ἐν τῇ φωνῇ τῶν ἐν τῇ ψυχῇ παθημάτων σύμβολα (esti men oun ta en têi phônêi tôn en têi psukhêi pathêmatôn sumbola ; *De l'interprétation* 1, 16a3-4). « La métaphore est le transport à une chose d'un nom qui en désigne une autre, transport du genre à l'espèce, de l'espèce au genre, de l'espèce à l'espèce, ou selon l'analogie », μεταφορὰ δέ ἐστιν ὀνόματος ἀλλοτρίου ἐπιφορὰ ἢ ἀπὸ τοῦ γένους ἐπὶ εἶδος ἢ ἀπὸ τοῦ εἴδους ἐπὶ τὸ γένος ἢ ἀπὸ τοῦ εἴδους ἐπὶ εἶδος ἢ κατὰ τὸ ἀνάλογον (metaphora de estin onomatos allotriou epiphora ê apo tou genous epi eidos ê apo tou eidous epi to genos ê apo tou eidous epi eidos ê kata to analogon ; *Poétique* 21, 1457b6-9).
+
+**Variations de signification.**
+
+- *Concept* = **notion définie** (philosophie) ; = **idée générale** ; = **projet commercial** (« un concept de restaurant ») : sens à éviter.
+- *Image* = **représentation mentale** ; = **reproduction visible** (peinture, photographie) ; = **figure de style** ; = **réputation** (l'image de quelqu'un).
+- *Métaphore* = **figure de style** ; = **transfert de sens** qui crée du sens (Ricœur, *La Métaphore vive*).
+
+**Paradoxes.**
+
+- **Le mot *concept* est une métaphore** : *concipere*, « prendre ensemble » ; *Begriff*, de *greifen*, « saisir ».
+- **On ne pense pas sans image, l'image trompe la pensée.**
+- **La métaphore fait voir plus que le concept** ; Aristote reproche pourtant à Platon de philosopher par métaphores (II.1, *Formel / matériel*).
+
+**Troisième moment.** Le concept naît souvent d'une métaphore usée, et une métaphore vive fait penser ce que le concept ne saisit pas encore. Formule de dépassement : *la métaphore qui donne à penser* (elle ouvre la voie au concept), ou *le concept illustré par l'image*.
+
+**En dissertation.** « Que peut nous apprendre une image ? » ; « Le temps est-il un fleuve qui nous emporte ? » (*Méthode*, 2.7).
+
+### Ressemblance / analogie
+
+**Définitions.** *Ressemblance* : le fait d'avoir des caractères communs. *Analogie* (ἀναλογία, analogia, « proportion ») : égalité de rapports entre des termes différents (A est à B ce que C est à D).
+
+**Lecture d'Aristote.** « Je parle d'analogie quand le deuxième terme est au premier ce que le quatrième est au troisième », τὸ δὲ ἀνάλογον λέγω, ὅταν ὁμοίως ἔχῃ τὸ δεύτερον πρὸς τὸ πρῶτον καὶ τὸ τέταρτον πρὸς τὸ τρίτον (to de analogon legô, hotan homoiôs ekhêi to deuteron pros to prôton kai to tetarton pros to triton ; *Poétique* 21, 1457b16-18) : la coupe est à Dionysos ce que le bouclier est à Arès. L'analogie permet de penser l'unité de ce qui n'a pas de genre commun : « comme la vue dans le corps, l'intellect dans l'âme », ὡς γὰρ ἐν σώματι ὄψις, ἐν ψυχῇ νοῦς (hôs gar en sômati opsis, en psukhêi nous ; *Éthique à Nicomaque* I 6, 1096b28-29). Bien métaphoriser, « c'est voir le semblable », τὸ γὰρ εὖ μεταφέρειν τὸ τὸ ὅμοιον θεωρεῖν ἐστιν (to gar eu metapherein to to homoion theôrein estin ; *Poétique* 22, 1459a7-8).
+
+**Variations de signification.**
+
+- *Ressemblance* = **similitude visible** (un portrait ressemblant) ; = **parenté** (un air de famille).
+- *Analogie* = **proportion** (mathématique) ; = **raisonnement par analogie** (d'un cas connu à un cas inconnu) ; = **analogie de l'être** (scolastique : parler de Dieu à partir des créatures).
+
+**Paradoxes.**
+
+- **L'analogie permet de parler de l'inconnaissable** (Dieu, l'infini) à partir de rapports connus.
+- **Deux choses analogues peuvent ne pas se ressembler du tout** (la vue et l'intellect).
+- **La ressemblance trompe** : ce qui se ressemble n'est pas toujours de même nature.
+
+**Troisième moment.** L'analogie est une ressemblance de rapports, non de choses : elle corrige la ressemblance trompeuse et étend la connaissance à ce qui n'est pas visible. Formule de dépassement : *penser par analogie ce que la ressemblance ne montre pas* (A est à B ce que C est à D).
+
+**En dissertation.** « Est-ce en imitant qu'on devient artiste ? » ; « L'analogie est-elle un outil de connaissance fiable ? » (sujet d'entraînement).
+
+### Persuader / convaincre
+
+**Définitions.** *Persuader* : amener quelqu'un à croire ou à faire, par tous moyens, y compris les passions. *Convaincre* (latin *convincere*, « vaincre entièrement, prouver ») : amener à reconnaître une vérité par des raisons.
+
+**Lecture d'Aristote.** « La rhétorique est la faculté de considérer, pour chaque question, ce qui est propre à persuader », ἔστω δὴ ἡ ῥητορικὴ δύναμις περὶ ἕκαστον τοῦ θεωρῆσαι τὸ ἐνδεχόμενον πιθανόν (estô dê hê rhêtorikê dunamis peri hekaston tou theôrêsai to endekhomenon pithanon ; *Rhétorique* I 2, 1355b25-26). Les preuves sont de trois sortes : le caractère de l'orateur (ἦθος, êthos), les dispositions de l'auditeur (πάθος, pathos), le discours lui-même, en ce qu'il démontre ou paraît démontrer (λόγος, logos ; 1356a1-4). Le grec n'a qu'un verbe, πείθειν (peithein) : la distinction française entre persuader et convaincre n'existe pas chez lui, elle est dans ces trois preuves.
+
+**Variations de signification.**
+
+- *Persuader* = **toucher** (le cœur, les passions) ; *convaincre* = **prouver** (à la raison) — Pascal, *De l'art de persuader*.
+- *Convaincre* = **confondre un coupable** (« convaincu de mensonge ») : sens juridique ancien.
+- *Persuasion* = **conviction intime** (« je suis persuadé que… »).
+
+**Paradoxes.**
+
+- **La conviction peut avoir besoin de la persuasion** : la raison seule ne suffit pas toujours à emporter l'adhésion.
+- **La rhétorique peut défendre le faux** ; refuser la rhétorique, c'est laisser la parole aux seuls habiles.
+- **La vérité convainc, elle ne persuade pas toujours.**
+
+**Troisième moment.** Convaincre sans persuader laisse l'auditeur inactif, persuader sans convaincre le trompe. La rhétorique d'Aristote joint les deux par l'argument (λόγος) et le caractère de l'orateur (ἦθος). Formule de dépassement : *persuader par des raisons*.
+
+**En dissertation.** « Suffit-il de démontrer pour convaincre ? » ; « Suffit-il d'avoir raison pour convaincre ? » ; « Peut-on convaincre autrui qu'une œuvre d'art est belle ? ».
+
+
+
+## II.4 Agir
+
+### Idéal / réel
+
+**Définitions.** *Idéal* : ce qui est conçu comme parfait, ce qui doit être. *Réel* : ce qui est effectivement, avec ses limites.
+
+**Lecture d'Aristote.** Aristote refuse un idéal séparé (II.1, *Formel / matériel*) : la forme est dans les choses, la perfection d'un être est sa fin, qu'il réalise plus ou moins. La *Poétique* donne pourtant la distinction en termes précis : Sophocle disait représenter les hommes « tels qu'il faut qu'ils soient », Euripide « tels qu'ils sont », οἵους δεῖ ποιεῖν, Εὐριπίδην δὲ οἷοι εἰσίν (hoious dei poiein, Euripidên de hoioi eisin ; *Poétique* 25, 1460b33-34). L'art n'est pas un calque : il montre ce qui pourrait arriver selon le vraisemblable ou le nécessaire (*Poétique* 9).
+
+**Variations de signification.**
+
+- *Idéal* = **modèle de perfection** (l'idéal du sage) ; = **ce qui n'existe qu'en idée** (« la démocratie n'est qu'un idéal ») ; = **norme qui oriente l'action** (idée régulatrice, chez Kant).
+- *Réel* = **ce qui existe** ; = **ce qui résiste** (le réel contre les désirs) ; = **le monde extérieur** opposé à l'imaginaire.
+- *Idéalisme* (doctrine) ≠ *idéal* (valeur).
+
+**Paradoxes.**
+
+- **L'idéal peut motiver le progrès ou nier le réel** : il est moteur ou fuite.
+- **Le réel paraît absurde sans idéal**, et l'idéal sans réel est vide.
+- **Un idéal réalisé cesse d'être un idéal.**
+
+**Troisième moment.** L'idéal oriente l'action qui transforme le réel, et le réel donne à l'idéal sa mesure. Formule de dépassement : l'idéal comme *idée régulatrice* (Kant : ce vers quoi on tend sans l'atteindre), ou *l'idéal réalisé en partie*.
+
+**En dissertation.** « La politique a-t-elle affaire à l'idéal ou au réel ? » ; « La justice n'est-elle qu'un idéal ? » ; « La démocratie n'est-elle qu'un idéal ? ».
+
+### Théorie / pratique
+
+**Définitions.** *Théorie* (θεωρία, theôria, « contemplation ») : connaissance qui vise le vrai pour lui-même. *Pratique* (πρᾶξις, praxis, « action ») : activité qui vise une action, ou l'application d'un savoir.
+
+**Lecture d'Aristote.** « Toute pensée est pratique, productive ou théorétique », πᾶσα διάνοια ἢ πρακτικὴ ἢ ποιητικὴ ἢ θεωρητική (pasa dianoia ê praktikê ê poiêtikê ê theôrêtikê ; *Métaphysique* E 1, 1025b25). Trois choses, donc, non deux : la *praxis* (l'action, dont la fin est l'action même : bien agir), la *poièsis* (la production, dont la fin est l'œuvre), la *théôria* (la contemplation, dont la fin est le vrai). Les vertus pratiques s'acquièrent par la pratique : « ce qu'il faut avoir appris pour le faire, c'est en le faisant que nous l'apprenons ; c'est en bâtissant qu'on devient bâtisseur », ἃ γὰρ δεῖ μαθόντας ποιεῖν, ταῦτα ποιοῦντες μανθάνομεν, οἷον οἰκοδομοῦντες οἰκοδόμοι γίνονται (ha gar dei mathontas poiein, tauta poiountes manthanomen, hoion oikodomountes oikodomoi ginontai ; *Éthique à Nicomaque* II 1, 1103a32-34).
+
+**Variations de signification.**
+
+- *Théorie* = **contemplation** (sens grec) ; = **système d'hypothèses** (théorie scientifique) ; = **spéculation coupée du réel** (« c'est de la théorie »).
+- *Pratique* = **action morale et politique** (praxis) ; = **application** (pratique d'une théorie) ; = **habitude, exercice** (la pratique d'un art) ; = **commode** (sens courant).
+- *Théorie / pratique* ≠ *en théorie / en pratique* : la seconde expression oppose ce qui vaut en principe et ce qui arrive en fait (voir *En fait / en droit*).
+
+**Paradoxes.**
+
+- **La pratique peut ne pas vérifier la théorie sans que la théorie soit fausse**, et une théorie vraie peut être inapplicable.
+- **Pour agir, il faut savoir ; pour savoir agir, il faut agir** (la vertu s'apprend en la pratiquant).
+- **La théorie est la plus haute des pratiques** pour Aristote (*Éthique à Nicomaque* X 7) : la contemplation est une activité.
+
+**Troisième moment.** La pratique applique une théorie et la met à l'épreuve ; la théorie naît de problèmes que pose la pratique. Formule de dépassement : la *prudence* (φρόνησις), savoir pratique qui n'est ni science théorique ni simple habitude.
+
+**En dissertation.** « La valeur d'une théorie se mesure-t-elle à son efficacité pratique ? » ; « La théorie permet-elle de négliger l'expérience ? » ; « Est-il raisonnable d'opposer théorie et expérience ? ».
+
+### En fait / en droit
+
+**Définitions.** *En fait* : selon ce qui est, ce qui se constate. *En droit* : selon ce qui doit être, ce qui est légitime ou justifié.
+
+**Lecture d'Aristote.** Le couple n'est pas nommé chez Aristote, mais il en a les termes : le *fait* (τὸ ὅτι, to hoti) et la *raison* (τὸ διότι, to dioti ; II.2) ; ce qui est juste par la loi et ce qui est juste par nature (voir *Légal / légitime*). Le latin a fixé le couple : *quid facti* (qu'en est-il en fait ?) / *quid juris* (de quel droit ?). Kant l'emprunte aux juristes pour poser la question de la légitimité de nos concepts (*Critique de la raison pure*, A 84 / B 116).
+
+**Variations de signification.**
+
+- *En droit* = **selon la loi** (juridique) ; = **en principe, légitimement** (philosophique) ; = **par essence, en théorie** (« en droit, tout homme peut penser »).
+- *En fait* = **réellement, empiriquement** ; = **en pratique**.
+- *Question de fait / question de droit* : ce qui s'est passé, et ce qui est justifié.
+
+**Paradoxes.**
+
+- **Le droit peut s'opposer au fait** : une situation peut être légale et injuste, illégale et juste.
+- **Un fait ne fonde jamais un droit** : que la force l'emporte ne la rend pas légitime (Rousseau : « force ne fait pas droit », *Du contrat social* I, 3).
+- **Le droit devient un fait** : une loi votée est un fait social.
+
+**Troisième moment.** Le droit juge le fait, mais un droit qui ne passe jamais dans les faits reste sans effet ; un fait qui dure peut produire du droit (la coutume). Formule de dépassement : *faire passer le droit dans le fait*, ou *le fait reconnu en droit*.
+
+**En dissertation.** Le rapport n'est presque jamais nommé dans le sujet ; il est la clé de beaucoup de sujets : « La force peut-elle fonder le droit ? » ; « Le droit n'est-il que l'expression d'une culture particulière ? ». Répartition : *en droit* en I-C, *en fait* en II-C (ou l'inverse) ; c'est un pivot de transition fréquent.
+
+### Légal / légitime
+
+**Définitions.** *Légal* : conforme à la loi en vigueur. *Légitime* : conforme à ce qui est juste, fondé en raison.
+
+**Lecture d'Aristote.** « Le juste politique est en partie naturel, en partie légal », τοῦ δὲ πολιτικοῦ δικαίου τὸ μὲν φυσικόν ἐστι τὸ δὲ νομικόν (tou de politikou dikaiou to men phusikon esti to de nomikon ; *Éthique à Nicomaque* V 7, 1134b18-19) : le naturel a partout la même force, le légal dépend de la convention. La loi, universelle, ne peut prévoir tous les cas : l'équité, ἐπιείκεια (epieikeia), est « un correctif de la loi, là où elle fait défaut en raison de son universalité », ἐπανόρθωμα νόμου, ᾗ ἐλλείπει διὰ τὸ καθόλου (epanorthôma nomou, hêi elleipei dia to katholou ; V 10, 1137b26-27). La *Rhétorique* cite Antigone : il existe « un juste et un injuste communs par nature, que tous devinent, même sans communauté ni convention entre eux », ὃ μαντεύονται πάντες, φύσει κοινὸν δίκαιον καὶ ἄδικον, κἂν μηδεμία κοινωνία πρὸς ἀλλήλους ᾖ μηδὲ συνθήκη (ho manteuontai pantes, phusei koinon dikaion kai adikon, kan mêdemia koinônia pros allêlous êi mêde sunthêkê ; *Rhétorique* I 13, 1373b6-9).
+
+**Variations de signification.**
+
+- *Légal* = **conforme au droit positif** ; *légitime* = **conforme au droit naturel**, à la morale, ou à l'idée de justice.
+- *Légitime* = **reconnu, accepté** (un pouvoir légitime aux yeux des citoyens : sens sociologique, Weber) ; = **justifié** (une colère légitime).
+- *Enfant légitime* : né dans le mariage (sens juridique ancien).
+
+**Paradoxes.**
+
+- **Le légal peut être illégitime** (une loi injuste) ; **le légitime peut être illégal** (la désobéissance civile, Antigone).
+- **La loi juste est injuste dans le cas qu'elle n'a pas prévu** : d'où l'équité.
+- **Le pouvoir légitime a besoin d'être légal**, sans quoi chacun se fait juge de la justice.
+
+**Troisième moment.** La loi positive cherche à être légitime, et la légitimité demande des lois pour être effective. L'équité corrige la loi là où sa généralité la rend injuste. Formule de dépassement : *la loi légitime* (légale et juste), ou l'*équité* comme correctif du légal par le légitime.
+
+**En dissertation.** « Dans une démocratie, la désobéissance à la loi peut-elle être légitime ? » ; « La punition est-elle la forme légale de la vengeance ? ». Répartition : *légal* en I-A, *légitime* en II-A (*Méthode*, 7.4, « Qu'est-ce que la loi ? »).
+
+### Obligation / contrainte
+
+**Définitions.** *Obligation* (latin *obligare*, « lier ») : ce que l'on doit faire et que l'on peut ne pas faire ; un lien moral ou juridique. *Contrainte* : une force qui s'exerce de l'extérieur, contre la volonté.
+
+**Lecture d'Aristote.** « Est forcé ce dont le principe est extérieur, un principe tel que l'agent ou le patient n'y contribue en rien », βίαιον δὲ οὗ ἡ ἀρχὴ ἔξωθεν, τοιαύτη οὖσα ἐν ᾗ μηδὲν συμβάλλεται ὁ πράττων ἢ ὁ πάσχων (biaion de hou hê arkhê exôthen, toiautê ousa en hêi mêden sumballetai ho prattôn ê ho paskhôn ; *Éthique à Nicomaque* III 1, 1110a1-3), comme le vent qui emporte le navire. Les actes accomplis par crainte sont mixtes : le capitaine qui jette sa cargaison à la mer dans la tempête agit volontairement. La loi, elle, « a une force contraignante, étant une parole qui procède d'une certaine prudence et d'un certain intellect », νόμος ἀναγκαστικὴν ἔχει δύναμιν, λόγος ὢν ἀπό τινος φρονήσεως καὶ νοῦ (nomos anankastikên ekhei dunamin, logos ôn apo tinos phronêseôs kai nou ; X 9, 1180a21-22) : elle contraint, et elle donne des raisons.
+
+**Variations de signification.**
+
+- *Obligation* = **devoir moral** (interne) ; = **obligation juridique** (sanctionnée) ; = **dette** (être l'obligé de quelqu'un).
+- *Contrainte* = **violence physique** ; = **pression sociale** ; = **nécessité naturelle** (les contraintes du corps) ; = **règle** (les contraintes d'un genre poétique).
+
+**Paradoxes.**
+
+- **On n'est obligé que si l'on est libre** : la contrainte supprime l'obligation qu'elle impose.
+- **Le courage est une obligation face à la contrainte.**
+- **La contrainte peut libérer** : la règle du poème, l'apprentissage, la loi qui protège.
+
+**Troisième moment.** Une contrainte acceptée et comprise devient obligation ; l'obligation se donne des contraintes pour durer (la discipline, la règle). Formule de dépassement : *la contrainte que l'on s'impose* (l'autonomie), ou *l'obligation intériorisée*.
+
+**En dissertation.** « Le travail n'est-il qu'une contrainte ? » ; « Faut-il se plaindre des contraintes que le langage impose à la pensée ? » ; « La justice peut-elle se passer de contraindre ? ».
+
+### Public / privé
+
+**Définitions.** *Public* : ce qui concerne tous, la communauté politique, ce qui se fait au vu de tous. *Privé* (latin *privatus*, « mis à part ») : ce qui relève de l'individu ou de la famille, soustrait au regard des autres.
+
+**Lecture d'Aristote.** La cité, πόλις (polis), et la maison, οἶκος (oikos), sont deux communautés de nature différente (*Politique* I). L'homme est « un animal politique par nature », ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον (ho anthrôpos phusei politikon zôion ; *Politique* I 2, 1253a2-3) ; celui qui ne peut vivre en communauté, ou n'en a pas besoin, « est une bête ou un dieu », ἢ θηρίον ἢ θεός (ê thêrion ê theos ; 1253a29). Contre la communauté des biens chez Platon, Aristote défend la propriété privée : « ce qui est commun au plus grand nombre est l'objet du moindre soin », ἥκιστα γὰρ ἐπιμελείας τυγχάνει τὸ πλείστων κοινόν (hêkista gar epimeleias tunkhanei to pleistôn koinon ; *Politique* II 3, 1261b33-34).
+
+**Variations de signification.**
+
+- *Public* = **politique, étatique** (la chose publique, *res publica*) ; = **ouvert à tous** (un lieu public) ; = **connu de tous** (une information publique) ; = **le public** (des spectateurs).
+- *Privé* = **domestique, familial** ; = **intime** (la vie privée) ; = **qui appartient à un particulier** (propriété privée) ; = **qui est privé de** (Arendt : la vie seulement privée est privée du monde commun).
+- *Usage public / privé de la raison* (Kant) : le savant devant le public est libre ; le fonctionnaire dans sa fonction obéit.
+
+**Paradoxes.**
+
+- **La liberté privée a pour condition l'ordre public**, qui la limite.
+- **Le privé est politique** : la famille, l'éducation, le travail relèvent de lois communes.
+- **Pour Kant, l'usage « privé » de la raison est celui que l'on fait dans une fonction publique.**
+
+**Troisième moment.** Le privé a besoin d'un espace public qui le protège, et l'espace public vit d'initiatives privées. Formule de dépassement : *l'usage public de la raison* (Kant), ou *le privé reconnu et garanti par le public*.
+
+**En dissertation.** « La religion peut-elle n'être qu'une affaire privée ? » ; « Le bonheur est-il affaire privée ? ».
+
+## II.5 Le temps : deux rapports à part
+
+### Diachronique / synchronique — réservé au III
+
+**Définitions.** *Synchronique* (σύν, sun, « avec », et χρόνος, khronos, « temps ») : considéré à un moment donné, comme un état. *Diachronique* (διά, dia, « à travers ») : considéré à travers le temps, comme une évolution.
+
+**Origine.** Le couple vient de la linguistique : Saussure distingue l'étude d'une langue comme système à un moment donné et l'étude de son évolution (*Cours de linguistique générale*, 1916). Aristote en pose le problème sans les mots : le temps est « le nombre du mouvement selon l'avant et l'après » (*Physique* IV 11, 219b1-2).
+
+**Usage.** Ce couple est réservé au III. Le I et le II ont dû figer les concepts pour les penser : ils sont synchroniques. Le III pense le sujet dans le temps : il est toujours diachronique (*Méthode*, 6.4).
+
+**Paradoxes.**
+
+- **Le diachronique est une succession de synchroniques** : une évolution se décrit par des états.
+- **Un système synchronique a une histoire** : chaque état d'une langue sort du précédent.
+
+### Endurant / perdurant — définition seulement
+
+**Ces termes ne sont pas français.** Ils transposent les mots *endurance* / *perdurance* de la métaphysique contemporaine de langue anglaise (débat sur la persistance des objets dans le temps). On en connaît la définition ; on ne les emploie pas dans une copie.
+
+**Définitions.** Un objet *endurant* demeure tout entier présent à chaque instant, identique à lui-même (un diamant). Un objet *perdurant* demeure à travers ses changements, comme une suite de phases (un organisme, une ville).
+
+**Ce qu'on écrit à la place.** *Demeurer le même sans changer* ; *demeurer le même à travers ses changements*. Le problème est celui de l'identité et du changement (II.1) : le bateau de Thésée.
+
+
+
+# III. Les rapports dans la dissertation
+
+## III.1 Où les placer
+
+| Moment | Ce que fait le rapport | Exemple |
+|---|---|---|
+| Analyse des mots du sujet | Il nomme la différence entre deux sens d'un terme. | *Dépendre* : avoir pour condition / avoir pour fondement → **origine / fondement**. |
+| Problème | Il donne la forme du problème : comment X peut-il être à la fois A et B ? | « Comment la vérité peut-elle être **relative** à nous et valoir **absolument** ? » |
+| I et II | Un terme du couple en I, l'autre en II, sur la même ligne. | *Légal* en I-A, *légitime* en II-A. |
+| Transition | Il sert de pivot : le second terme du couple ouvre le sens absent du I. | « Le rapport légal / légitime fait apparaître que… » |
+| III | Un rapport **nouveau**, et le temps (diachronique). | *En acte / en puissance* : le droit en acte dans les codes, en puissance dans ses applications futures. |
+
+## III.2 Trois erreurs
+
+- **Plaquer un rapport** : « Il faut distinguer l'absolu et le relatif » sans que les mots du sujet y conduisent.
+- **Nommer sans définir** : écrire « relatif » sans avoir dit relatif à quoi.
+- **Confondre les sens** : *essentiel* au sens de « très important » ; *subjectif* au sens d'« arbitraire » ; *objectif* au sens de « but ».
+
+## III.3 Un exemple complet : « Qu'est-ce que la loi ? »
+
+| | I | II | III (diachronique) |
+|--|--------|--------|--------|
+| **A** | **Légal** : la loi est le rapport à la justice par le texte de loi. | **Légitime** : l'idée de justice n'est pas contrainte par la norme positive. | **Diachronique ; absolu / relatif** : la loi s'impose et ne dépend que d'elle, mais elle est relative aux situations concrètes. |
+| **B** | **Discursif** : la loi est un raisonnement. | **Intuitif** : elle dépend d'une idée de la justice donnée dans l'intuition. | **Idéal / réel** : un idéal de justice toujours questionné, qui juge les cas particuliers. |
+| **C** | **En droit** : un rapport rationnel aux autres lois. | **En fait** : une expérience concrète de l'injustice nous donne, par négation, la justice. | **En acte / en puissance** : le droit est en acte dans les codes, en puissance dans sa qualification *a posteriori* et son évolution. |
+
+Lecture : *Méthode de la dissertation*, 7.4.
+
+# Glossaire
+
+| Terme | Grec ou latin | Définition |
+|---|---|---|
+| Absolu | ἁπλῶς (haplôs) ; *absolutus* | Ce qui ne dépend d'aucune relation ; ce qui est dit sans restriction. |
+| Abstrait | ἐξ ἀφαιρέσεως (ex aphaireseôs) | Séparé par la pensée de ce qui n'est pas séparé dans la réalité. |
+| Accident | συμβεβηκός (sumbebêkos) | Ce qui appartient à une chose sans nécessité ni le plus souvent. |
+| Acte | ἐνέργεια, ἐντελέχεια (energeia, entelekheia) | La chose réalisée, à l'œuvre. |
+| Analogie | ἀναλογία (analogia) | Égalité de rapports : A est à B ce que C est à D. |
+| Analyse | ἀνάλυσις (analusis) | Décomposer un tout ; remonter aux principes. |
+| Cause | αἰτία, αἴτιον (aitia, aition) | Ce qui rend raison : matière, forme, moteur, fin. |
+| Certain | — | Ce dont l'esprit n'a plus de raison de douter. |
+| Concept | λόγος, ὅρος (logos, horos) | Représentation générale définie par ses caractères. |
+| Concret | *concretus* | Donné tout ensemble, singulier et sensible. |
+| Contingent | ἐνδεχόμενον (endekhomenon) | Ce qui est, mais pourrait être autrement. |
+| Contrainte | βίαιον (biaion) | Force dont le principe est extérieur. |
+| Croire | πιστεύειν (pisteuein) | Tenir pour vrai sans raisons suffisantes. |
+| Diachronique | — | Considéré à travers le temps (réservé au III). |
+| Différence | διαφορά (diaphora) | Ce par quoi une chose est autre ; la différence spécifique. |
+| Discursif | διάνοια (dianoia) | Qui procède par raisonnement. |
+| En droit | *quid juris* | Selon ce qui est justifié. |
+| En fait | τὸ ὅτι (to hoti) ; *quid facti* | Selon ce qui se constate. |
+| Égalité | ἴσον (ison) | Même quantité ; mêmes droits. |
+| Équité | ἐπιείκεια (epieikeia) | Correctif de la loi là où son universalité la rend injuste. |
+| Espèce | εἶδος (eidos) | Subdivision d'un genre, définie par une différence. |
+| Essence | τὸ τί ἦν εἶναι (to ti ên einai) | Ce qui est dit d'une chose par soi. |
+| Exemple | παράδειγμα (paradeigma) | Cas qui illustre ; induction rhétorique. |
+| Fin | τέλος (telos) | Ce en vue de quoi. |
+| Fondement | — | Ce qui justifie une chose et lui donne sa valeur. |
+| Forme | εἶδος, μορφή (eidos, morphê) | Ce qui fait qu'une chose est ce qu'elle est. |
+| Général | ὡς ἐπὶ τὸ πολύ (hôs epi to polu) | Ce qui vaut le plus souvent. |
+| Genre | γένος (genos) | Ce qui est attribué à plusieurs espèces. |
+| Hypothèse | ὑπόθεσις (hupothesis) | Ce qui est posé sans être démontré. |
+| Immédiat | ἄμεσος (amesos) | Sans moyen terme ; sans intermédiaire. |
+| Immanent | — | Intérieur à une chose ou au monde. |
+| Individu | τόδε τι (tode ti) | La substance première : ce quelque chose-ci. |
+| Intuitif | νοῦς (nous) | Saisi d'un coup, sans intermédiaire. |
+| Légal | νομικόν (nomikon) | Conforme à la loi en vigueur. |
+| Légitime | φυσικὸν δίκαιον (phusikon dikaion) | Conforme à ce qui est juste. |
+| Matière | ὕλη (hulê) | Ce dont une chose est faite. |
+| Métaphore | μεταφορά (metaphora) | Transport d'un nom d'une chose à une autre. |
+| Nécessaire | ἀναγκαῖον (anankaion) | Ce qui ne peut être autrement. |
+| Obligation | — | Ce que l'on doit faire et que l'on peut ne pas faire. |
+| Origine | ἀρχή (arkhê) | Point de départ, dans le temps. |
+| Particulier | κατὰ μέρος (kata meros) | Ce qui vaut pour certains. |
+| Possible | δυνατόν (dunaton) | Ce dont la réalisation n'entraîne rien d'impossible. |
+| Principe | ἀρχή (arkhê) | Le premier point d'où une chose est, devient ou est connue. |
+| Probable | εἰκός (eikos) | Ce qui arrive le plus souvent. |
+| Propre | ἴδιον (idion) | Ce qui n'appartient qu'à la chose sans en être l'essence. |
+| Puissance | δύναμις (dunamis) | Capacité de devenir ou de faire. |
+| Relatif | πρός τι (pros ti) | Ce dont l'être est d'être dit par rapport à autre chose. |
+| Savoir | ἐπιστήμη (epistêmê) | Connaître la cause et que la chose ne peut être autrement. |
+| Singulier | καθ' ἕκαστον (kath' hekaston) | Ce qui ne peut être attribué à plusieurs. |
+| Substance | οὐσία (ousia) | Ce qui n'est ni dit d'un sujet ni dans un sujet. |
+| Synchronique | — | Considéré à un moment donné. |
+| Synthèse | σύνθεσις (sunthesis) | Composer un tout ; descendre des principes aux conséquences. |
+| Théorie | θεωρία (theôria) | Contemplation ; connaissance qui vise le vrai. |
+| Transcendant | χωριστόν (khôriston) | Séparé, d'un autre ordre. |
+| Transcendantal | — | Condition de possibilité de la connaissance (Kant). |
+| Universel | καθόλου (katholou) | Ce qui s'attribue par nature à plusieurs ; ce qui vaut pour tous. |
+| Vrai | ἀληθές (alêthes) | Ce qui dit de ce qui est qu'il est. |
+
+# Bibliographie
+
+**Aristote** (références Bekker ; textes grecs : Perseus Digital Library, First1KGreek).
+
+- *Catégories*, *De l'interprétation*, trad. M. Crubellier, C. Dalimier, P. Pellegrin, GF Flammarion, 2007.
+- *Premiers* et *Seconds Analytiques*, trad. J. Tricot, Vrin.
+- *Topiques*, trad. J. Brunschwig, Les Belles Lettres.
+- *Physique*, trad. P. Pellegrin, GF Flammarion, 2000.
+- *De l'âme*, trad. R. Bodéüs, GF Flammarion, 1993.
+- *Métaphysique*, trad. J. Tricot, Vrin ; trad. M.-P. Duminil et A. Jaulin, GF Flammarion, 2008.
+- *Éthique à Nicomaque*, trad. R. Bodéüs, GF Flammarion, 2004.
+- *Politique*, trad. P. Pellegrin, GF Flammarion, 1990.
+- *Rhétorique*, trad. P. Chiron, GF Flammarion, 2007.
+- *Poétique*, trad. R. Dupont-Roc et J. Lallot, Seuil, 1980.
+
+**Autres.** Porphyre, *Isagogè*, trad. A. de Libera et A.-Ph. Segonds, Vrin, 1998. Kant, *Critique de la raison pure*, trad. A. Tremesaygues et B. Pacaud, PUF. Saussure, *Cours de linguistique générale*, 1916. Ricœur, *La Métaphore vive*, Seuil, 1975. Levinas, *Totalité et infini*, 1961.
+
+
