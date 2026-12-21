@@ -1078,22 +1078,91 @@ Le III ne nie pas le I. Il reprend le I enrichi par la contrainte révélée par
 
 L'article de Thomas d'Aquin est un modèle de cette manière de faire un problème : les objections donnent un premier sens, le *sed contra* un second, le *respondeo* distingue (COURS V, § 8).
 
-**La conclusion.** Elle reprend le mouvement de la dissertation : le I, la transition, le II, le problème, le III. Elle n'apporte aucun argument nouveau. **Sa dernière phrase montre que tout ce que l'on a dit était contenu dans l'ouverture de l'introduction.**
+**La conclusion.** Elle refait le chemin de la dissertation en **une phrase par paragraphe** : neuf phrases pour les neuf paragraphes (I-A à III-C), plus les deux transitions et une phrase de retour à l'ouverture. Elle n'apporte aucun argument nouveau. Ce qu'elle met en avant, c'est **la logique de l'ensemble** : pourquoi B suit A, pourquoi C les réunit, pourquoi le I appelle le II, pourquoi le problème appelle le III. Les transitions sont les phrases qui raisonnent : chacune redonne en une phrase le syllogisme de la limite (une majeure, une mineure, la conclusion). **La dernière phrase montre que tout ce que l'on a dit était contenu dans l'ouverture de l'introduction.**
 
-| Moment | Formule |
-|---|---|
-| I | « Nous avons voulu montrer que [thèse du I]. » |
-| Transition I → II, puis II | « Or [limite du I], en cela [thèse du II]. » |
-| Problème, puis III | « Cependant, [problème], dès lors [thèse du III]. » |
-| Retour à l'ouverture | « [Situation de l'ouverture] contenait déjà tout cela : [en quoi]. » |
+| Moment | Ce que dit la phrase | Formule |
+|---|---|---|
+| I-A | la distinction du premier paragraphe | « Nous avons d'abord distingué [X] et [Y] : [thèse de I-A]. » |
+| I-B | la seconde distinction | « Nous avons ensuite distingué [X'] et [Y'] : [thèse de I-B]. » |
+| I-C | A et B réunis : le sens 1 | « C'est pourquoi [thèse de I-C]. » |
+| **Transition I → II** | le syllogisme de la limite, en une phrase | « **Or** [majeure], tandis que [mineure] ; **en cela**, [conclusion : la limite du I]. » |
+| II-A | la réduction à l'absurde (6.6) | « Supposer [thèse du I] conduisait en effet à [conséquence impossible] : [thèse de II-A]. » |
+| II-B | le second paragraphe replié sur I-B | « Il est apparu que [thèse de II-B]. » |
+| II-C | A et B réunis : le sens 2 | « Il s'ensuivait que [thèse de II-C]. » |
+| **Transition II → III** | le problème repris | « **Cependant**, [problème] ; il fallait dès lors penser [le mot clé] dans le temps. » |
+| III-A | | « [Thèse de III-A]. » |
+| III-B | | « [Thèse de III-B], [lien avec III-A]. » |
+| III-C | la réponse au problème | « Nous pouvons dès lors répondre que [thèse de III-C]. » |
+| Retour à l'ouverture | | « [Situation de l'ouverture] contenait déjà tout cela : [en quoi]. » |
 
-La transition contenue dans la conclusion explique les concepts **logiquement** : « Or… en cela… » est le syllogisme de la limite (une majeure, une mineure, la conclusion), écrit en une phrase.
+**Exemple rédigé — « La vérité dépend-elle de nous ? »** (plan en 7.5)
 
-**Exemple rédigé — « La vérité dépend-elle de nous ? »**
-
-> Nous avons voulu montrer que la vérité dépend de nous, puisqu'il n'y a de vrai que dans un jugement, il n'y a de jugement que dans un esprit, de sorte que le vrai est relatif au sujet qui le pense. Or une vérité vaut pour tout esprit, tandis qu'un énoncé relatif au sujet ne vaut que pour lui ; en cela, la vérité ne dépend pas de nous : elle vaut absolument, c'est la chose qui règle le jugement. Cependant, sans esprit qui juge il n'y a ni vrai ni faux, de sorte que la vérité semblait devoir naître de nous sans se fonder en nous ; dès lors, il fallait la penser dans le temps de la recherche : nous la proposons comme une hypothèse, le réel la confirme ou la réfute ; nous en sommes la condition, non le fondement. La phrase de Javert, « la vérité est la vérité », contenait déjà tout cela : elle était dite par un homme, elle se voulait absolue ; elle était fausse, faute d'avoir été mise à l'épreuve.
+> Nous avons d'abord distingué le vrai et le réel : une chose n'est ni vraie ni fausse, elle est, et seul le jugement d'un sujet est vrai ou faux. Nous avons ensuite distingué être vrai et être tenu pour vrai : ce qu'une époque et une langue tiennent pour vrai varie avec elles. C'est pourquoi la vérité nous est apparue relative au sujet qui la pense. Or toute vérité vaut pour tout esprit, tandis qu'aucun énoncé relatif au sujet ne vaut pour tout esprit ; en cela, ce qui n'était que relatif ne pouvait plus être appelé vérité. Supposer que le vrai dépend de chacun conduisait en effet à une contradiction : la thèse devenait vraie pour celui qui la nie, et se réfutait elle-même. Il est apparu que le vrai vaut universellement, puisque l'esclave du *Ménon* trouve en lui la démonstration que Socrate lui fait voir. Il s'ensuivait que la vérité vaut absolument et que c'est la chose qui règle le jugement. Cependant, sans esprit qui juge il n'y a ni vrai ni faux : il fallait comprendre comment la vérité peut naître de nous sans se fonder en nous, et la penser dès lors dans le temps de la recherche. Nous proposons d'abord la vérité comme une conjecture, une croyance risquée. Cette conjecture devient savoir lorsqu'elle résiste aux tentatives de réfutation. Nous pouvons dès lors répondre que la vérité a son origine en nous et son fondement dans ce qui est : nous en sommes la condition, non le fondement. La phrase de Javert, « la vérité est la vérité », contenait déjà tout cela : elle était dite par un homme, elle se voulait absolue ; elle était fausse, faute d'avoir été mise à l'épreuve.
 
 La fiche à trous est en Annexe (A6).
+
+## 6.6 — I-A et I-B : distinguer ; II-A : réduire à l'absurde
+
+Le I commence par **distinguer**, le II par **réfuter**. Ce sont deux opérations différentes, et chacune a sa forme de syllogisme.
+
+### I-A et I-B : la distinction conceptuelle
+
+Le sujet emploie un mot qui en recouvre deux ; tant qu'on ne les a pas séparés, on raisonne sur un mot à double sens (quatre termes, 9.1). Distinguer, c'est montrer que deux concepts voisins ont quelque chose en commun et qu'une différence les sépare, comme Thomas d'Aquin sépare le vrai et le bien (11.3).
+
+| Étape | Ce que l'on fait | « La vérité dépend-elle de nous ? », I-A |
+|---|---|---|
+| 1. Repérer | le mot du sujet qui recouvre deux concepts | *vrai* : ce qui est vrai, ce qui est |
+| 2. Nommer les deux concepts | X et Y | le vrai et le réel |
+| 3. Le commun | ce qu'ils ont en commun | tous deux se disent de ce dont on parle |
+| 4. La différence | « X…, tandis que Y… » | le réel est dans la chose, tandis que le vrai est dans le jugement |
+| 5. Le syllogisme | 2e figure (*Camestres*, *Cesare*) : M appartient à l'un, il est refusé à l'autre ; les deux ne se confondent pas | voir ci-dessous |
+| 6. La conséquence pour le sujet | la proposition du paragraphe | seul un sujet qui juge peut être dans le vrai |
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce qui est vrai ou faux **[T]** est un jugement **[M]** | A |
+| Mineure | Aucune chose prise en elle-même **[t]** n'est un jugement **[M]** | E |
+| Conclusion | Aucune chose prise en elle-même **[t]** n'est vraie ou fausse **[T]** | E — **Camestres** |
+
+La 2e figure insiste sur M (9.1) : *jugement* est le critère qui sépare. I-B fait la même opération sur un autre couple (être vrai / être tenu pour vrai), et I-C réunit les deux distinctions.
+
+*Dans la copie* : « Il faut distinguer [X] et [Y]. Tous deux [ce qu'ils ont en commun] ; mais [X] [sa différence], tandis que [Y] [la sienne]. C'est pourquoi [conséquence pour le sujet]. »
+
+### II-A : la réduction à l'absurde
+
+La réduction à l'absurde (*reductio ad absurdum*) réfute une thèse en montrant qu'elle conduit à une conséquence impossible. Aristote l'appelle le syllogisme « par l'impossible », διὰ τοῦ ἀδυνάτου, *dia tou adunatou* (*Premiers Analytiques*, I, 23 ; II, 11-14). En II-A, la thèse réfutée est celle du I, **prise sans restriction** : le II ne dit pas que le I était faux, il montre où il cesse d'être vrai.
+
+| Étape | Ce que l'on fait | « La vérité dépend-elle de nous ? », II-A |
+|---|---|---|
+| 1. Poser l'hypothèse | la thèse du I, en universelle (A) | Tout ce que quelqu'un juge vrai est vrai. |
+| 2. Ajouter une prémisse vraie | un fait ou une évidence que personne ne conteste | Quelqu'un juge vrai que cette thèse est fausse. |
+| 3. Tirer la conséquence | un syllogisme valide (*Barbara*), l'hypothèse en majeure | « Cette thèse est fausse » est vrai. |
+| 4. Montrer l'impossible | la conséquence contredit l'hypothèse, un principe ou un fait admis | La thèse serait à la fois vraie et fausse : c'est contraire au principe de non-contradiction. |
+| 5. Conclure | *modus tollens* (9.5) : l'hypothèse est fausse | Il n'est pas vrai que tout ce que l'on juge vrai soit vrai. |
+| 6. Vérifier | l'absurde vient de l'hypothèse, non de la prémisse ajoutée ; si celle-ci est douteuse, on n'a rien réfuté | La prémisse ajoutée est un fait : les adversaires de Protagoras existent. |
+
+*Étape 3, au brouillon :*
+
+| | | |
+|---|---|---|
+| Majeure | Tout ce que quelqu'un juge vrai **[M]** est vrai **[T]** | A |
+| Mineure | « Cette thèse est fausse » **[t]** est une chose que quelqu'un juge vraie **[M]** | A |
+| Conclusion | « Cette thèse est fausse » **[t]** est vrai **[T]** | A — **Barbara** |
+
+*Étapes 4 et 5, au brouillon :*
+
+| | |
+|---|---|
+| Si p, alors q | Si la thèse est vraie, elle est fausse (étape 3). |
+| Or non-q | Or une thèse vraie ne peut être en même temps fausse (principe de non-contradiction). |
+| Conclusion | Il n'est pas vrai que tout ce que quelqu'un juge vrai soit vrai. |
+
+**Ce que l'on a prouvé, et rien de plus.** Réfuter une universelle affirmative (A : « Tout S est P ») établit sa **contradictoire** (O : « Quelque S n'est pas P »), non sa contraire (E : « Aucun S n'est P ») (1.5). La réduction à l'absurde ouvre le II ; elle ne le termine pas. C'est en II-B et II-C que l'on établit la thèse du II.
+
+Les trois sortes d'impossible : la thèse se contredit elle-même (c'est la péritropè de Platon, *Théétète* 170a-171c) ; elle contredit un principe (non-contradiction) ; elle contredit un fait que l'adversaire admet lui-même.
+
+*Dans la copie* : « Admettons que [thèse du I, sans restriction]. Il faudrait admettre aussi que [conséquence]. Or [conséquence] est impossible, puisque [raison]. La thèse, prise sans restriction, se détruit elle-même : [thèse de II-A]. » Le paragraphe rédigé est en 4.8.
+
 
 
 
@@ -1109,8 +1178,8 @@ Le tableau est un outil de brouillon. On le remplit AVANT de rédiger pour véri
 |---|---|
 | **A et B sont dépassés en C** | C tire l'unité de A et de B (6.1). |
 | **Le II se replie entièrement sur le I** | Chaque case du II répond à la case du I de la même ligne, avec le second terme du couple de rapports. |
-| **Distinction conceptuelle obligatoire en I-A et en I-B** | Le I commence par distinguer : c'est l'analyse des mots du sujet (1.2). |
-| **Démonstration par l'absurde recommandée en II-A** | Supposer le sens du I et en tirer une conséquence impossible : c'est la manière la plus nette d'ouvrir la limite. |
+| **Distinction conceptuelle obligatoire en I-A et en I-B** | Le I commence par distinguer : c'est l'analyse des mots du sujet (1.2). Méthode et syllogisme (2e figure) : 6.6. |
+| **Démonstration par l'absurde recommandée en II-A** | Supposer le sens du I et en tirer une conséquence impossible : c'est la manière la plus nette d'ouvrir la limite. Méthode en six étapes et syllogismes : 6.6. |
 | **Les thèses de l'introduction peuvent être en C** | Sens 1 = I-C ; sens 2 = II-C ; leur rencontre donne le problème. |
 | **Le problème peut se formuler avec des rapports** | « Comment la loi peut-elle valoir en droit, si elle ne se connaît qu'en fait ? » |
 | **Le III est toujours diachronique** | Le I et le II ont figé les concepts pour les penser ; le III les pense dans le temps. Le couple diachronique / synchronique est réservé au III. |
@@ -1121,8 +1190,8 @@ Le tableau est un outil de brouillon. On le remplit AVANT de rédiger pour véri
 
 1. Choisir le mot clé du sujet (le terme plurivoque, 1.2) et écrire, en tête de chaque colonne, ce qu'il signifie dans cette partie : sens 1 → I, sens 2 → II, sens nouveau → III.
 2. Écrire **I-C et II-C** : ce sont les deux thèses de l'introduction. Formuler le problème : « Comment peut-on dire à la fois I-C et II-C ? »
-3. Remplir I-A et I-B : une distinction conceptuelle dans chacun, un rapport dans chacun.
-4. Replier le II sur le I : II-A (par l'absurde, de préférence), II-B, avec le second terme de chaque couple.
+3. Remplir I-A et I-B : une distinction conceptuelle dans chacun (6.6), un rapport dans chacun.
+4. Replier le II sur le I : II-A (par l'absurde, de préférence, 6.6), II-B, avec le second terme de chaque couple.
 5. Construire le III : I dans la limite du II, dans le temps, avec des rapports nouveaux.
 6. Écrire au brouillon le syllogisme de chaque transition (5.2).
 7. Ajouter les **auteurs** : un par partie, de préférence. Ils nomment ce que la case démontre (4.1).
@@ -1229,12 +1298,13 @@ Vérifier chaque point avant de rendre la copie.
 - [ ] I-C et II-C sont les deux sens de l'introduction ; leur rencontre donne le problème.
 - [ ] Par ligne : chaque case du II replie la case du I (un terme du couple de rapports en I, l'autre en II).
 - [ ] Par colonne : A et B sont dépassés en C.
-- [ ] Distinction conceptuelle en I-A et I-B ; démonstration par l'absurde en II-A (recommandée).
+- [ ] Distinction conceptuelle en I-A et I-B ; démonstration par l'absurde en II-A (recommandée) (6.6).
 - [ ] Le III pense le I dans la limite du II, dans le temps (diachronique), avec des rapports nouveaux.
 
 **Conclusion**
 
-- [ ] « Nous avons voulu montrer que… Or…, en cela… Cependant…, dès lors… »
+- [ ] Une phrase par paragraphe (neuf phrases), les deux transitions mises en avant, une phrase de retour à l'ouverture (6.5).
+- [ ] Chaque phrase dit pourquoi elle suit la précédente : la logique de l'ensemble est visible.
 - [ ] La dernière phrase montre que tout était contenu dans l'ouverture.
 - [ ] Aucun argument nouveau.
 
@@ -1341,12 +1411,12 @@ Thomas d'Aquin donne le modèle de ce passage (COURS IV ; COURS V, § 3) : ses o
 
 Un **polysyllogisme** est une suite de syllogismes dans laquelle la conclusion de l'un devient prémisse du suivant. On l'emploie quand une prémisse n'est pas évidente : au lieu de l'affirmer, on la redémontre. C'est la forme normale d'un paragraphe argumenté : une thèse, deux ou trois raisons qui s'appuient l'une sur l'autre, une conclusion.
 
-| Terme | Définition | Exemple (12.4, partie III) |
+| Terme | Définition | Exemple (11.4, partie III) |
 |---|---|---|
 | Prosyllogisme | syllogisme dont la conclusion sert de prémisse au syllogisme suivant | le premier syllogisme : sa conclusion devient la mineure du deuxième |
 | Épisyllogisme | syllogisme qui reçoit comme prémisse la conclusion du précédent | le troisième reçoit la conclusion du deuxième |
 | Sorite | polysyllogisme abrégé : on écrit seulement la chaîne des prémisses et la conclusion finale | t est M1, M1 est M2, M2 est M3, M3 est T ; donc t est T |
-| Enthymème | syllogisme dont une prémisse est sous-entendue | Thomas d'Aquin, *Somme de théologie*, Ia, q. 16, a. 1 : la majeure du discours vrai est tue (12.3) |
+| Enthymème | syllogisme dont une prémisse est sous-entendue | Thomas d'Aquin, *Somme de théologie*, Ia, q. 16, a. 1 : la majeure du discours vrai est tue (11.3) |
 
 Le **petit train** visualise la chaîne au brouillon : chaque wagon est un terme, chaque attelage un syllogisme.
 
@@ -1358,7 +1428,7 @@ Le **petit train** visualise la chaîne au brouillon : chaque wagon est un terme
 
 Dans les deux cas, le sorite se décompose en une suite de syllogismes de première figure : chaque maillon est un *Barbara* (ou un *Celarent* quand on atteint le maillon négatif). On contrôle un sorite maillon par maillon : chaque moyen terme garde sa couleur et reparaît mot pour mot dans le maillon suivant (anadiplose, 4.2).
 
-**Au plus trois moyens termes par paragraphe** (9.1, règle 5). Au-delà, le lecteur perd le fil : on coupe en deux paragraphes. Au brouillon : d'abord tous les syllogismes, avec leurs redémonstrations ; ensuite la forme abrégée (le sorite) ; enfin la version rédigée (12.4).
+**Au plus trois moyens termes par paragraphe** (9.1, règle 5). Au-delà, le lecteur perd le fil : on coupe en deux paragraphes. Au brouillon : d'abord tous les syllogismes, avec leurs redémonstrations ; ensuite la forme abrégée (le sorite) ; enfin la version rédigée (11.4).
 
 
 ## 9.5 — Les raisonnements hypothétiques : *modus ponens* et *modus tollens*
@@ -1377,7 +1447,7 @@ Le second indémontrable conclut, selon les termes de Diogène Laërce, par l'op
 
 **Deux fautes à ne pas commettre.** *Affirmer le conséquent* : « s'il fait jour, il y a de la lumière ; or il y a de la lumière ; donc il fait jour » est invalide (la lumière peut venir d'une lampe). *Nier l'antécédent* : « s'il fait jour, il y a de la lumière ; or il ne fait pas jour ; donc il n'y a pas de lumière » est invalide pour la même raison. Une condition suffisante n'est pas une condition nécessaire.
 
-**Où on les rencontre.** Le *modus tollens* est l'arme de la réfutation : les objections 1 et 2 de Thomas d'Aquin sur la vérité en ont la forme (12.3). Dans une transition (module 5), on l'emploie pour montrer qu'une thèse, prise sans restriction, conduit à une conséquence que l'on ne peut accepter. Ces raisonnements n'entrent pas dans la fiche des modes (9.1), qui ne range que les syllogismes catégoriques ; au brouillon, on peut toujours les réécrire en syllogisme catégorique (« Tout moment où il fait jour est un moment où il y a de la lumière… »), ce qui permet de contrôler les termes.
+**Où on les rencontre.** Le *modus tollens* est l'arme de la réfutation : les objections 1 et 2 de Thomas d'Aquin sur la vérité en ont la forme (11.3). Dans une transition (module 5), on l'emploie pour montrer qu'une thèse, prise sans restriction, conduit à une conséquence que l'on ne peut accepter. Ces raisonnements n'entrent pas dans la fiche des modes (9.1), qui ne range que les syllogismes catégoriques ; au brouillon, on peut toujours les réécrire en syllogisme catégorique (« Tout moment où il fait jour est un moment où il y a de la lumière… »), ce qui permet de contrôler les termes.
 
 
 # Module 10 — Les rapports du programme
@@ -1499,42 +1569,14 @@ Index rapide des termes définis dans le cours *Les rapports* — une ligne par 
 
 
 
-# Module 11 — Renvois entre les cours
+# Module 11 — Du syllogisme à la dissertation
 
-La méthode, le *Cours de syllogistique* (COURS I à VI) et le cours sur la vérité se renvoient les uns aux autres. Ce tableau dit où retrouver chaque point ; les exercices sont recensés en annexe (A8).
-
-| Méthode | *Cours de syllogistique* | Cours sur la vérité |
-|---|---|---|
-| 1.2 Analyse des termes | COURS V (« Analyse des termes ») | IX.1 : analyse des mots de cinq sujets |
-| 1.3 Le verbe être | COURS I, § 2-3 | V.0 : vocabulaire du jugement (Aristote, Kant) |
-| 1.5 Contradiction / contraire | COURS I, § 4 (carré logique) | — |
-| 1.6 Les cinq temps ; le doute au brouillon | COURS V (transition rédigée) | — |
-| 1.7 Introduction | COURS V (« Introduction rédigée ») | IX.2 : ouvertures tirées de Victor Hugo |
-| 1.8 Erreurs à ne jamais écrire | COURS I, § 4 (« Aucun S n'est P ») | Introduction (avertissement) ; IX.4 |
-| Module 2 Typologie des sujets | COURS III (corrigé, sujets à « toujours ») | XI : annexe des sujets ; XII : 20 sujets de DST |
-| 4.1 Conceptualisation | COURS V, § 3 | III : thèses des auteurs ; X : glossaire |
-| 4.3-4.4 Paragraphe simple et complexe | COURS V, § 3 ; module 12 | Paragraphes rédigés de chaque section d'auteur |
-| 4.7-4.8 Paragraphes rédigés (vérité) | — | III.1 (péritropè), III.2 (Aristote) |
-| 5.2-5.4 Transition | COURS V (« Transition I → II rédigée » ; niveau 4, ex. 13) | IX.1 (transitions des plans) ; IX.3 (changement de mode) |
-| 6.3 Le III, le I dans la limite du II | COURS V | IX.1 |
-| 6.5 *Sed contra* ; conclusion | COURS IV (Thomas d'Aquin) ; COURS V, § 8 | IV.4 (Thomas d'Aquin) |
-| 7 Tableau avec rapports (exemples : la loi, la vérité) | COURS V (vérification par ligne) | IX.1 (plans en tableau) ; IX.3 (grille des quatre modes) |
-| 9.1 Syllogisme | COURS I, § 2-8 ; COURS II-III (exercices, corrigé) ; COURS VI (synthèse) | Introduction : méthode du syllogisme |
-| 9.2-9.3 Connecteurs | COURS V, § 3 | Introduction : connecteurs de consécution |
-| Module 10 Rapports | — | Introduction : tableau des rapports |
-
-**Les noms des parties citées.** COURS I : Cours · COURS II : Cahier d'exercices · COURS III : Corrigé commenté · COURS IV : La vérité chez Thomas d'Aquin · COURS V : Syllogisme et dissertation · COURS VI : Synthèse. Cours sur la vérité : *La vérité — cours complet* ; cahier : *La vérité — cahier de préparation au DST*.
-
-
-
-# Module 12 — Du syllogisme à la dissertation
-
-Ce module applique toute la méthode à un seul travail, du brouillon à la copie. Il se lit après les modules 4, 5 et 9. Il comprend la méthode en sept étapes (12.1-12.2), un exemple modèle, l'article de Thomas d'Aquin sur la vérité (12.3), l'exemple réalisé sur « La vérité dépend-elle de nous ? » (12.4), un exercice avec ses pistes de correction (12.5-12.6) et huit sujets d'entraînement (12.7).
+Ce module applique toute la méthode à un seul travail, du brouillon à la copie. Il se lit après les modules 4, 5 et 9. Il comprend la méthode en sept étapes (11.1-11.2), un exemple modèle, l'article de Thomas d'Aquin sur la vérité (11.3), l'exemple réalisé sur « La vérité dépend-elle de nous ? » (11.4), un exercice avec ses pistes de correction (11.5-11.6) et huit sujets d'entraînement (11.7).
 
 > **Principe : raisonner par la conclusion**
 >
 Comme au rugby, on passe en arrière. On ne part jamais de la majeure pour voir « ce qui sort ». On écrit d'abord **la conclusion sur la troisième ligne** du brouillon, avec un **crochet rouge** dans la marge ; on place son sujet t dans la mineure, son prédicat T dans la majeure, puis on **cherche le moyen terme M** qui les relie. Aristote : « le moyen terme est la cause, et c'est lui que l'on cherche en toutes choses » (τὸ μὲν γὰρ αἴτιον τὸ μέσον, ἐν ἅπασι δὲ τοῦτο ζητεῖται, *Seconds Analytiques*, II, 2, 90 a 6-7).
-## 12.1 — Du brouillon à la copie : les sept étapes
+## 11.1 — Du brouillon à la copie : les sept étapes
 
 Le syllogisme reste au brouillon ; la copie est rhétorique (Avant de commencer, règle 3). Le travail se fait en deux temps, et le second ne peut pas précéder le premier.
 
@@ -1560,7 +1602,7 @@ Le syllogisme reste au brouillon ; la copie est rhétorique (Avant de commencer,
 | Connecteur de copie | surligné en jaune | dans la copie, à la place des connecteurs de brouillon | c'est pourquoi |
 | Connecteur de brouillon | *gris* | au brouillon seulement : *donc, car, or* | *donc* |
 
-## 12.2 — Le paragraphe et ses prémisses
+## 11.2 — Le paragraphe et ses prémisses
 
 Chaque moment du paragraphe (module 4) correspond à une ligne du syllogisme :
 
@@ -1574,7 +1616,7 @@ Chaque moment du paragraphe (module 4) correspond à une ligne du syllogisme :
 | Conclusion partielle | la conclusion : t est T | **bleu** + **rouge** |
 | [QUESTION SUIVANTE], transition | fait apparaître la limite de la thèse (module 5) | — |
 
-## 12.3 — Exemple modèle : Thomas d'Aquin, *Somme de théologie*, Ia, q. 16, a. 1
+## 11.3 — Exemple modèle : Thomas d'Aquin, *Somme de théologie*, Ia, q. 16, a. 1
 
 Avant de rédiger soi-même, on observe un maître. Le *respondeo* (corps de l'article) de Thomas d'Aquin sur la vérité montre en un paragraphe tout ce que la méthode demande : une conclusion tenue d'un bout à l'autre, une distinction, des syllogismes de première figure, des moyens termes repris mot pour mot, des exemples gradués, des autorités ordonnées. Le dossier complet est dans le *Cours de syllogistique*, COURS IV.
 
@@ -2087,7 +2129,7 @@ Où le voir : *De veritate* q. 1, a. 5, ad 2 ; Ia, q. 16, a. 7, ad 4.
 Pour définir un concept négatif (le faux, le mal, l'injuste), le situer dans les oppositions (contradiction, contrariété, privation), puis chercher ce qu'il pose : le faux n'est pas un simple non-vrai, il pose une saisie non adéquate.
 
 Où le voir : Ia, q. 17, a. 4 ; COURS I.
-## 12.4 — Exemple réalisé : les brouillons de « La vérité dépend-elle de nous ? »
+## 11.4 — Exemple réalisé : les brouillons de « La vérité dépend-elle de nous ? »
 
 Le plan de ce sujet est en 7.5, l'introduction en 1.7, les transitions en 5.4, la conclusion en 6.5. On donne ici ce que ces pages ne montrent pas : **le brouillon complet de chaque partie**, avec un, puis deux, puis trois moyens termes, et le paragraphe qui en sort. Dans la langue de Thomas, être la condition de la vérité sans en être le fondement, c'est en être **le siège, non la mesure**.
 
@@ -2194,9 +2236,9 @@ Autorités : pour la majeure du premier syllogisme, οὐ γὰρ ὁ λίθος
 > **Dans la copie**
 >
 L'opposition n'est qu'apparente : elle tient à deux manières de dépendre. **La vérité de notre pensée** est une **conformité de l'intellect à la chose**. Or cette **conformité de l'intellect à la chose** ne fait pas entrer la pierre dans l'esprit ; elle y fait entrer une **forme de la chose reçue dans l'intellect**, comme le note Aristote : ce n'est pas la pierre qui est dans l'âme, c'est sa forme (*De l'âme* III, 8). Dès lors, une **forme de la chose reçue dans l'intellect** **a l'intellect pour siège et la chose pour modèle** : elle existe en nous, elle se règle sur ce qui est hors de nous. Thomas d'Aquin tire la leçon de cette double relation : la vérité est principalement dans l'intellect, secondairement dans les choses, puisque l'être de la chose cause la vérité de l'intellect (*Somme de théologie*, Ia, q. 16, a. 1). Il s'ensuit que **la vérité de notre pensée** **dépend de nous comme de son siège, non comme de sa mesure** : nous la portons, nous ne la réglons pas. Protagoras confondait le lieu de la vérité avec sa règle.
-## 12.5 — Exercice : « Le bonheur dépend-il de nous ? »
+## 11.5 — Exercice : « Le bonheur dépend-il de nous ? »
 
-Suivez les sept étapes (12.1). Travaillez au brouillon avec les crayons de couleur (bleu, rouge, vert, orange, puis violet pour la partie III). Ne rédigez qu'après avoir colorié vos syllogismes et contrôlé que chaque couleur revient exactement deux fois par syllogisme.
+Suivez les sept étapes (11.1). Travaillez au brouillon avec les crayons de couleur (bleu, rouge, vert, orange, puis violet pour la partie III). Ne rédigez qu'après avoir colorié vos syllogismes et contrôlé que chaque couleur revient exactement deux fois par syllogisme.
 
 **Documents.**
 
@@ -2237,7 +2279,7 @@ Petit train de la partie III : t …………… → M1 …………… → M2 �
 | Introduction, conclusion | 3 | problème formulé ; plan annoncé ; conclusion qui répond par la distinction |
 | **Total** | **20** | |
 
-## 12.6 — Pistes de correction
+## 11.6 — Pistes de correction
 
 Une proposition de plan parmi d'autres. Les syllogismes ci-dessous sont valides ; l'élève peut en construire d'autres, pourvu qu'il les situe dans la fiche.
 
@@ -2277,11 +2319,11 @@ Aristote écrit « impossible, ou difficile ». La majeure du premier syllogisme
 | Mineure | Tout bonheur **[t]** dépend par soi de l'âme et par accident des biens extérieurs **[M]** | A |
 | Conclusion | Tout bonheur **[t]** dépend principalement de nous **[T]** | A — **Barbara** |
 
-Les mineures intermédiaires (M1 → M2 → M3) se redémontrent de la même manière. La règle qui fonde la majeure est celle que Thomas d'Aquin applique à la vérité : on juge d'une chose d'après ce qui lui appartient par soi, non d'après ce qui lui advient par accident (*iudicium de re non sumitur secundum id quod inest ei per accidens, sed secundum id quod inest ei per se*, ST Ia, q. 16, a. 1). L'élève réinvestit la distinction étudiée en 12.3.
+Les mineures intermédiaires (M1 → M2 → M3) se redémontrent de la même manière. La règle qui fonde la majeure est celle que Thomas d'Aquin applique à la vérité : on juge d'une chose d'après ce qui lui appartient par soi, non d'après ce qui lui advient par accident (*iudicium de re non sumitur secundum id quod inest ei per accidens, sed secundum id quod inest ei per se*, ST Ia, q. 16, a. 1). L'élève réinvestit la distinction étudiée en 11.3.
 
-## 12.7 — Huit sujets pour s'entraîner à distinguer comme Thomas
+## 11.7 — Huit sujets pour s'entraîner à distinguer comme Thomas
 
-On traite chacun comme « La vérité dépend-elle de nous ? » en 12.4 : analyse du sujet, problème, trois conclusions posées d'abord, syllogismes au brouillon (1, 2, puis 3 moyens termes), introduction, trois paragraphes, conclusion. Dans chaque partie : une distinction, une autorité citée exactement, un exemple précis.
+On traite chacun comme « La vérité dépend-elle de nous ? » en 11.4 : analyse du sujet, problème, trois conclusions posées d'abord, syllogismes au brouillon (1, 2, puis 3 moyens termes), introduction, trois paragraphes, conclusion. Dans chaque partie : une distinction, une autorité citée exactement, un exemple précis.
 
 | N° | Sujet | Distinction attendue | Autorités possibles |
 |---|---|---|---|
@@ -2296,7 +2338,7 @@ On traite chacun comme « La vérité dépend-elle de nous ? » en 12.4 : analys
 
 Pour chaque sujet, la troisième partie montre que les deux premières parlent de deux sens ou de deux rapports différents : c'est la leçon de Thomas, qui ne réfute pas, mais distingue puis ordonne.
 
-## 12.8 — Sources
+## 11.8 — Sources
 
 **Textes.** Thomas d'Aquin, *Summa theologiae*, Ia, q. 16, a. 1-8 (édition Léonine) ; *Quaestiones disputatae de veritate*, q. 1, a. 1-2 ; ST Ia, q. 5, a. 4 ; Ia, q. 12, a. 4 ; Ia, q. 15 ; Ia, q. 17, a. 1 ; Ia-IIae, q. 90, a. 1 (textes latins : *Corpus Thomisticum*). Aristote : *Métaphysique* Γ 2, Δ 15, Δ 30, E 4, Z 7, Θ 10 ; *Seconds Analytiques* I, 4 ; I, 14 ; II, 2 ; *De l'âme* II, 4 ; III, 4 ; III, 8 ; *Physique* I, 1 ; *Éthique à Nicomaque* I (texte grec : Oxford Classical Texts). Platon, *Théétète* (éd. Burnet). Épictète, *Manuel*. Augustin, *De vera religione* ; Hilaire de Poitiers, *De Trinitate* V ; Anselme, *De veritate* 11 ; Avicenne, *Liber de philosophia prima* VIII, 6 ; Isaac Israëli, *Liber de definitionibus* (attribution traditionnelle de *adaequatio rei et intellectus*). Dossier latin-français complet : *Cours de syllogistique*, COURS IV.
 
@@ -2491,15 +2533,31 @@ Mode : *Celarent* (E, A, E). Figure : 1re, le moyen terme **M** est **sujet** de
 
 ## A6 — Conclusion
 
-**[I]** *Nous avons voulu montrer que* ________________________ [thèse du I].
+Une phrase par paragraphe ; les transitions mises en avant ; aucun argument nouveau (6.5).
 
-**[TRANSITION I → II, PUIS II]** *Or* ________________________ [limite du I : majeure et mineure], *en cela* ________________________ [thèse du II].
+**[I-A]** *Nous avons d'abord distingué* ____________ *et* ____________ *:* ________________________
 
-**[PROBLÈME, PUIS III]** *Cependant,* ________________________ [le problème], *dès lors* ________________________ [thèse du III].
+**[I-B]** *Nous avons ensuite distingué* ____________ *et* ____________ *:* ________________________
 
-**[RETOUR À L'OUVERTURE]** ____________ [la situation de l'ouverture] *contenait déjà tout cela :* ________________________ [en quoi elle montrait le I, le II et le III].
+**[I-C]** *C'est pourquoi* ________________________ [sens 1].
 
-Vérifier : aucun argument nouveau ; la dernière phrase montre que tout ce que l'on a dit était contenu dans l'ouverture de l'introduction.
+**[TRANSITION I → II]** *Or* ________________________ [majeure], *tandis que* ________________________ [mineure] *; en cela,* ________________________ [limite du I].
+
+**[II-A]** *Supposer* ________________________ [thèse du I] *conduisait en effet à* ________________________ [conséquence impossible] *:* ________________________
+
+**[II-B]** *Il est apparu que* ________________________
+
+**[II-C]** *Il s'ensuivait que* ________________________ [sens 2].
+
+**[TRANSITION II → III]** *Cependant,* ________________________ [le problème] *; il fallait dès lors penser* ____________ *dans le temps.*
+
+**[III-A]** ________________________ **[III-B]** ________________________
+
+**[III-C]** *Nous pouvons dès lors répondre que* ________________________
+
+**[RETOUR À L'OUVERTURE]** ____________ [la situation de l'ouverture] *contenait déjà tout cela :* ________________________
+
+Vérifier : douze phrases au plus ; chaque phrase dit pourquoi elle suit la précédente ; la dernière montre que tout était contenu dans l'ouverture.
 
 ---
 
@@ -2581,7 +2639,7 @@ Les exercices restent dans leurs fichiers : chaque cahier suit son cours. Cette 
 | Paragraphe, mode complexe | annexe A3 ; cahier *La vérité*, exercices 23, 25, 26 | Cahier *La vérité*, corrigés série 2 ; 4.8 |
 | Transitions I → II et II → III | annexes A4 et A5 | 5.3 et 5.4 |
 | Conclusion | annexe A6 | 6.5 |
-| Rédaction complète, du brouillon logique au paragraphe | Module 12 (exercice « Le bonheur dépend-il de nous ? », 12.5) | 12.6 |
+| Rédaction complète, du brouillon logique au paragraphe | Module 11 (exercice « Le bonheur dépend-il de nous ? », 11.5) | 11.6 |
 
 ### 2. Le syllogisme : vérifier ce que l'on écrit
 
@@ -2607,5 +2665,32 @@ Les exercices restent dans leurs fichiers : chaque cahier suit son cours. Cette 
 | Ce qu'on travaille | Où |
 |------------|----------------|
 | Les cinq textes et les vingt sujets | Cahier *La vérité*, exercices 34 et 35 ; cours *La vérité*, XII |
+
+---
+
+## A9 — Renvois entre les cours
+
+La méthode, le *Cours de syllogistique* (COURS I à VI) et les cours de l'année (*La vérité*, *L'éthique*, *Les rapports*) se renvoient les uns aux autres. Ce tableau dit où retrouver chaque point ; les exercices sont en A8.
+
+| Méthode | *Cours de syllogistique* | Cours de l'année |
+|---|---|---|
+| 1.2 Analyse des termes | COURS V (« Analyse des termes ») | *La vérité*, IX.1 : analyse des mots de cinq sujets |
+| 1.3 Le verbe être | COURS I, § 2-3 | *La vérité*, V.0 : vocabulaire du jugement (Aristote, Kant) |
+| 1.5 Contradiction / contraire | COURS I, § 4 (carré logique) | — |
+| 1.7 Introduction | COURS V (« Introduction rédigée ») | *La vérité*, IX.2 ; *L'éthique*, IX : ouvertures |
+| 1.8 Erreurs à ne jamais écrire | COURS I, § 4 (« Aucun S n'est P ») | *La vérité*, IX.4 |
+| Module 2 Typologie des sujets | COURS III (corrigé, sujets à « toujours ») | *La vérité*, XI-XII ; *L'éthique*, XI-XII : sujets |
+| 4.1 Conceptualisation | COURS V, § 3 | *La vérité*, III ; *L'éthique*, III : thèses des auteurs ; glossaires (X) |
+| 4.3-4.8 Paragraphes | COURS V, § 3 ; module 11 | *La vérité*, III.1 (péritropè), III.2 (Aristote) |
+| 5.2-5.4 Transition | COURS V (« Transition I → II rédigée » ; niveau 4, ex. 13) | *La vérité*, IX.1 et IX.3 ; *L'éthique*, IX |
+| 6.3 Le III, le I dans la limite du II | COURS V | *La vérité*, IX.1 ; *L'éthique*, IX |
+| 6.5 Introduction et conclusion | COURS IV (Thomas d'Aquin) ; COURS V, § 8 | *La vérité*, IV.4 (Thomas d'Aquin) |
+| 6.6 Distinguer ; réduire à l'absurde | COURS IV (réponses aux objections) | *La vérité*, III.1 (péritropè) |
+| 7 Tableau avec rapports | COURS V (vérification par ligne) | *La vérité*, IX.1 ; *L'éthique*, IX : plans en tableau |
+| 9.1-9.5 Syllogisme, polysyllogisme, raisonnements hypothétiques | COURS I, § 2-8 ; COURS II-III ; COURS VI | Introduction de chaque cours : méthode du syllogisme |
+| Module 10 Rapports | — | *Les rapports* : une fiche par rapport |
+| Module 11 Du syllogisme à la dissertation | COURS IV (dossier latin-français complet) | — |
+
+**Les noms des parties citées.** COURS I : Cours · COURS II : Cahier d'exercices · COURS III : Corrigé commenté · COURS IV : La vérité chez Thomas d'Aquin · COURS V : Syllogisme et dissertation · COURS VI : Synthèse.
 
 
